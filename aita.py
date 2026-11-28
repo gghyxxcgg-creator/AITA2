@@ -24,15 +24,19 @@ THEMES = ["roommates", "neighbors", "the office", "a wedding", "pets", "money be
           "a family holiday", "a road trip", "a shared kitchen", "a gym", "a hobby club",
           "borrowed things", "parking", "gift giving", "moving house", "a group project"]
 
-PROMPT = """Write one ORIGINAL, made-up "Am I the jerk" story for a short video.
-Rules: 190-230 words. First sentence is a question starting "Am I the jerk".
-Second sentence is exactly "This is a fictional story."
-First person, plain spoken English, an everyday dispute where both sides have a point.
-No real people or brands, nothing sexual, violent or hateful, no minors in conflict.
-End by asking viewers to comment YES or NO. Return only the story text.
+PROMPT = """Write one original Reddit-style "Am I the jerk" story for a TikTok video.
+Rules:
+- 170-300 words, designed for 1-2 minutes of narration.
+- First sentence is a question starting "Am I the jerk?"
+- Do NOT include the phrase "This is a fictional story."
+- First person, natural conversational English.
+- An everyday dispute where both sides have a point.
+- Make the story engaging, with enough detail and a satisfying ending.
+- End by asking viewers to comment YES or NO.
+- No real people's names or identifying details, no brands, nothing sexual, violent or hateful.
+- Return only the story text.
 It must be clearly different from stories that open like these:
 """
-
 
 
 def ask_gemini(prompt):
