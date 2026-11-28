@@ -206,7 +206,7 @@ def render(story):
                 clock += span
         write_captions(tmp / "captions.ass", timed, total)
 
-        background = ROOT / "background.mp4"
+        background = ROOT / "v24044gl0000dbdfdlnog65h3a6nmbcg.mp4"
         if background.exists():
             source = ["-stream_loop", "-1", "-i", str(background)]
         else:
