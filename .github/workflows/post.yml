@@ -1,0 +1,61 @@
+
+name: AITA Video Bot
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 0,3,15,18,21 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aita-video-bot
+  cancel-in-progress: false
+
+jobs:
+  generate-video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+      CLOUDINARY_CLOUD_NAME: ${{ secrets.CLOUDINARY_CLOUD_NAME }}
+      CLOUDINARY_UPLOAD_PRESET: ${{ secrets.CLOUDINARY_UPLOAD_PRESET }}
+      POST_LIVE: "no"
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install video tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
+          python -m pip install --upgrade pip
+          pip install piper-tts requests
+
+      - name: Download voice
+        run: |
+          mkdir -p voices stories/used output
+          python -m piper.download_voices en_US-lessac-medium --data-dir voices
+
+      - name: Generate video and save Buffer draft
+        run: |
+          python aita.py --post
+
+      - name: Save story history
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A stories/
+          if ! git diff --cached --quiet; then
+            git commit -m "Save generated story history"
+            git push
+          fi
