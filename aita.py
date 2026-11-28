@@ -39,33 +39,52 @@ It must be clearly different from stories that open like these:
 """
 
 
+
 def ask_gemini(prompt):
     key = os.getenv("GEMINI_API_KEY")
     if not key:
-        sys.exit("No stories left. Add a .txt file to 'stories' or set GEMINI_API_KEY.")
+        sys.exit("Missing GEMINI_API_KEY.")
 
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
-    body = json.dumps({"contents": [{"parts": [{"text": prompt}]}]}).encode()
-    req = urllib.request.Request(
-        url, body,
-        {"Content-Type": "application/json", "x-goog-api-key": key}
-    )
 
-    for attempt in range(4):
+    body = json.dumps({
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {"maxOutputTokens": 1200}
+    }).encode()
+
+    for attempt in range(5):
+        req = urllib.request.Request(
+            url,
+            body,
+            {
+                "Content-Type": "application/json",
+                "x-goog-api-key": key
+            }
+        )
+
         try:
-            with urllib.request.urlopen(req, timeout=180) as r:
+            with urllib.request.urlopen(req, timeout=300) as r:
                 data = json.load(r)
             break
 
         except urllib.error.HTTPError as e:
-            if e.code not in (429, 500, 503) or attempt == 3:
+            if e.code not in (429, 500, 503) or attempt == 4:
                 sys.exit(f"Gemini error {e.code}: {e.read()[:300]}")
-            time.sleep(30 * (attempt + 1))
+            time.sleep(20 * (attempt + 1))
 
         except (TimeoutError, urllib.error.URLError) as e:
-            if attempt == 3:
-                sys.exit(f"Gemini connection failed after 4 attempts: {e}")
+            if attempt == 4:
+                sys.exit(f"Gemini connection failed after 5 attempts: {e}")
             time.sleep(15 * (attempt + 1))
+
+    else:
+        sys.exit("Gemini did not respond.")
+
+    parts = data["candidates"][0]["content"]["parts"]
+
+    return "".join(
+        p.get("text", "") for p in parts if not p.get("thought")
+    ).strip()
 
     parts = data["candidates"][0]["content"]["parts"]
     return "".join(
