@@ -19,7 +19,7 @@ VOICE = os.getenv("PIPER_VOICE", "en_US-lessac-medium")
 MODEL = os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
 FFMPEG = os.getenv("FFMPEG", "ffmpeg")
 MIN_SECONDS = 62
-LABEL = "This is a fictional story."
+LABEL = ""
 THEMES = ["roommates", "neighbors", "the office", "a wedding", "pets", "money between friends",
           "a family holiday", "a road trip", "a shared kitchen", "a gym", "a hobby club",
           "borrowed things", "parking", "gift giving", "moving house", "a group project"]
