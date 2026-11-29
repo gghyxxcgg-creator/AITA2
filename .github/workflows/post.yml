@@ -46,10 +46,15 @@ jobs:
           mkdir -p voices stories/used output
           python -m piper.download_voices en_US-lessac-medium --data-dir voices
 
-      - name: Generate video and save Buffer draft
+            - name: Download Piper Ryan voice
+        run: |
+          mkdir -p voices
+          curl -L --fail --retry 3 "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/ryan/high/en_US-ryan-high.onnx" -o voices/en_US-ryan-high.onnx
+          curl -L --fail --retry 3 "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/ryan/high/en_US-ryan-high.onnx.json" -o voices/en_US-ryan-high.onnx.json
+
+      - name: Generate video and post
         run: |
           python aita.py --post
-
       - name: Save story history
         run: |
           git config user.name "github-actions[bot]"
