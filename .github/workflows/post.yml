@@ -1,11 +1,10 @@
 
-name: AITA Video Bot
+namename: AITA Video Bot
 
 on:
   workflow_dispatch:
   schedule:
-- cron: "0 * * * *"
-
+    - cron: "0 * * * *"
 permissions:
   contents: write
 
