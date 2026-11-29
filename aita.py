@@ -24,7 +24,7 @@ USED_DIR = STORIES_DIR / "used"
 OUTPUT_DIR = ROOT / "output"
 VOICES_DIR = ROOT / "voices"
 
-VOICE_MODEL = VOICES_DIR / "en_US-lessac-medium.onnx"
+VOICE_MODEL = VOICES_DIR / "en_US-ryan-high.onnx"
 
 BACKGROUND_VIDEO = ROOT / "v24044gl0000dbdfdlnog65h3a6nmbcg.mp4"
 
@@ -403,65 +403,108 @@ def get_duration(media_file):
     return float(result.stdout.strip())
 
 
-def make_caption_chunks(story, max_words=8):
+
+def make_caption_chunks(story, max_words=4):
     words = story.split()
     chunks = []
 
     for index in range(0, len(words), max_words):
-        chunks.append(" ".join(words[index:index + max_words]))
+        chunks.append(words[index:index + max_words])
 
     return chunks
 
 
-def timestamp(seconds):
-    milliseconds = int(seconds * 1000)
-
-    hours = milliseconds // 3600000
-    milliseconds %= 3600000
-
-    minutes = milliseconds // 60000
-    milliseconds %= 60000
-
-    secs = milliseconds // 1000
-    milliseconds %= 1000
+def ass_timestamp(seconds):
+    total = max(0, int(seconds * 100))
+    hours = total // 360000
+    minutes = (total // 6000) % 60
+    secs = (total // 100) % 60
+    centiseconds = total % 100
 
     return (
-        f"{hours:02}:"
-        f"{minutes:02}:"
-        f"{secs:02},"
-        f"{milliseconds:03}"
+        f"{hours}:{minutes:02}:"
+        f"{secs:02}.{centiseconds:02}"
     )
 
 
-def create_srt(story, duration, output_srt):
-    chunks = make_caption_chunks(story)
+HIGHLIGHT_WORDS = {
+    "but", "secret", "lied", "lying", "cheated",
+    "caught", "stole", "stolen", "money", "wedding",
+    "divorce", "pregnant", "husband", "wife", "family",
+    "mother", "father", "sister", "brother", "boss",
+    "rent", "birthday", "refused", "invited", "truth",
+    "never", "always", "everyone", "wrong", "angry",
+    "texted", "called", "discovered", "finally", "actually",
+    "betrayed", "ignored", "uninvited"
+}
+
+
+def make_ass_caption(words):
+    output = []
+
+    for word in words:
+        clean = re.sub(r"[^a-zA-Z']", "", word).lower()
+
+        if clean in HIGHLIGHT_WORDS:
+            output.append(
+                r"{\c&H0000FFFF&\b1}" +
+                word.upper() +
+                r"{\c&H00FFFFFF&\b1}"
+            )
+        else:
+            output.append(word.upper())
+
+    return " ".join(output)
+
+
+def create_ass(story, duration, output_ass):
+    chunks = make_caption_chunks(story, max_words=4)
 
     total_words = max(1, word_count(story))
     elapsed = 0.0
 
-    lines = []
+    lines = [
+        "[Script Info]",
+        "Title: AITA Captions",
+        "ScriptType: v4.00+",
+        "PlayResX: 1080",
+        "PlayResY: 1920",
+        "WrapStyle: 2",
+        "",
+        "[V4+ Styles]",
+        "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
+        "Style: Default,DejaVu Sans,76,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,1,0,1,6,2,5,60,60,0,1",
+        "",
+        "[Events]",
+        "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"
+    ]
 
-    for index, chunk in enumerate(chunks, start=1):
-        chunk_words = word_count(chunk)
+    for words in chunks:
+        chunk_text = " ".join(words)
+
+        chunk_words = len(words)
 
         start = elapsed
         end = elapsed + duration * (chunk_words / total_words)
 
         elapsed = end
 
-        lines.extend([
-            str(index),
-            f"{timestamp(start)} --> {timestamp(end)}",
-            chunk,
-            ""
-        ])
+        caption = make_ass_caption(words)
 
-    output_srt.write_text(
+        lines.append(
+            f"Dialogue: 0,"
+            f"{ass_timestamp(start)},"
+            f"{ass_timestamp(end)},"
+            f"Default,,0,0,0,,{caption}"
+        )
+
+    output_ass.write_text(
         "\n".join(lines),
         encoding="utf-8"
     )
 
-    return output_srt
+    return output_ass
+
 
 
 def make_video(story, audio_file, output_file):
@@ -472,9 +515,9 @@ def make_video(story, audio_file, output_file):
     if duration <= 0:
         raise RuntimeError("Audio duration is invalid.")
 
-    subtitle_file = output_file.with_suffix(".srt")
+    subtitle_file = output_file.with_suffix(".ass")
 
-    create_srt(story, duration, subtitle_file)
+create_ass(story, duration, subtitle_file)
 
     subtitle_path = str(subtitle_file.resolve())
     subtitle_path = subtitle_path.replace("\\", "/")
