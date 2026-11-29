@@ -302,7 +302,7 @@ STORY:
 
     for attempt in range(1, 4):
         try:
-            result = ask_groq(prompt, temperature=0, max_tokens=30).strip().upper()
+            result = ask_groq(prompt, temperature=0, max_tokens=500).strip().upper()
             log(f"Safety check response: {result!r}")
             if result == "OK":
                 return True
