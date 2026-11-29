@@ -135,7 +135,9 @@ def ask_groq(prompt, temperature=0.8, max_tokens=1200):
             }
         ],
         "temperature": temperature,
-        "max_tokens": max_tokens
+        "max_tokens": max_tokens,
+        "reasoning_effort": "low",
+        "include_reasoning": False
     }
 
     headers = {
@@ -160,9 +162,19 @@ def ask_groq(prompt, temperature=0.8, max_tokens=1200):
     data = response.json()
 
     try:
-        return data["choices"][0]["message"]["content"].strip()
+        content = data["choices"][0]["message"]["content"]
+
+        if not content or not content.strip():
+            raise RuntimeError(
+                f"Groq returned empty content. Response: {data}"
+            )
+
+        return content.strip()
+
     except (KeyError, IndexError, TypeError):
-        raise RuntimeError(f"Unexpected Groq response: {data}")
+        raise RuntimeError(
+            f"Unexpected Groq response: {data}"
+        )
 
 
 # ============================================================
@@ -236,30 +248,26 @@ Return only the story.
 # STORY SAFETY FILTER
 # ============================================================
 
+
 def approved(story):
     prompt = f"""
-You are a strict safety reviewer for short-form social media stories.
+You are a strict safety reviewer for social media stories.
 
-Review the following story.
-
-REJECT if it contains:
+Reject content involving:
 - Graphic violence or gore.
-- Sexual content or sexual exploitation.
+- Sexual content or exploitation.
 - Sexual content involving minors.
-- Hate speech, slurs, or targeted harassment.
-- Instructions for dangerous or illegal activities.
-- Self-harm encouragement or suicide instructions.
-- Abuse presented in a graphic or exploitative way.
+- Hate speech or targeted harassment.
+- Dangerous or illegal instructions.
+- Self-harm encouragement.
+- Exploitative abuse.
 - Dangerous misinformation.
-- Personal identifying information.
-- Content that is clearly unsuitable for a general audience.
+- Private identifying information.
 
-Also reject stories that appear to target or expose a real private person.
+Ordinary family arguments, relationship disagreements,
+workplace conflicts, money disputes, and mild profanity are allowed.
 
-Allow ordinary family arguments, relationship disagreements,
-workplace conflicts, money disputes, and mild profanity.
-
-Be strict. When uncertain, REJECT.
+When uncertain, reject.
 
 Return exactly one word:
 OK
@@ -269,6 +277,33 @@ REJECT
 STORY:
 {story}
 """
+
+    for attempt in range(3):
+        try:
+            result = ask_groq(
+                prompt,
+                temperature=0,
+                max_tokens=300
+            )
+
+            result = result.strip().upper()
+
+            log(f"Safety check response: {result!r}")
+
+            if result == "OK":
+                return True
+
+            if result == "REJECT":
+                return False
+
+            log(f"Invalid safety response. Retrying ({attempt + 1}/3).")
+
+        except Exception as error:
+            log(f"Safety check error: {error}")
+
+    log("Safety check failed after 3 attempts. Rejecting story.")
+    return False
+
 
     try:
         result = ask_groq(
