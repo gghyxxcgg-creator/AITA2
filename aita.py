@@ -108,16 +108,15 @@ def ask_groq(prompt):
     }).encode("utf-8")
 
     for attempt in range(3):
-        request = urllib.request.Request(
-            url,
-            body,
-            {{
-    "Content-Type": "application/json",
-    "Authorization": f"Bearer {key}",
-    "User-Agent": "AITAStoryGenerator/1.0",
-}
-            },
-        )
+        request = request = urllib.request.Request(
+    url,
+    body,
+    {
+        "Content-Type": "application/json",
+        "Authorization": f"Bearer {key}",
+        "User-Agent": "AITAStoryGenerator/1.0",
+    },
+)
 
         try:
             with urllib.request.urlopen(request, timeout=180) as response:
