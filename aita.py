@@ -517,9 +517,9 @@ def make_video(story, audio_file, output_file):
 
     subtitle_file = output_file.with_suffix(".ass")
 
-create_ass(story, duration, subtitle_file)
+    create_ass(story, duration, subtitle_file)
 
-        subtitle_path = str(subtitle_file.resolve())
+    subtitle_path = str(subtitle_file.resolve())
     subtitle_path = subtitle_path.replace("\\", "/")
     subtitle_path = subtitle_path.replace(":", "\\:")
 
