@@ -4,7 +4,7 @@ name: AITA Video Bot
 on:
   workflow_dispatch:
   schedule:
-    - cron: "17 0,3,15,18,21 * * *"
+- cron: "0 * * * *"
 
 permissions:
   contents: write
