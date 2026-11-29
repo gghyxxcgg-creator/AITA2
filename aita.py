@@ -24,6 +24,7 @@ ROOT = Path(__file__).resolve().parent
 STORIES_DIR = ROOT / "stories"
 USED_DIR = STORIES_DIR / "used"
 OUTPUT_DIR = ROOT / "output"
+LEARNING_FILE = ROOT / "learning_data.json"
 
 TTS_VOICE = os.getenv("TTS_VOICE", "en-US-ChristopherNeural")
 TTS_RATE = os.getenv("TTS_RATE", "+10%")
@@ -112,6 +113,249 @@ def previous_stories():
         except OSError as error:
             log(f"Could not read history file {file.name}: {error}")
     return history
+
+
+# ============================================================
+# SELF-IMPROVING CONTENT SYSTEM
+# ============================================================
+
+STORY_CATEGORIES = {
+    "relationship": ("boyfriend", "girlfriend", "husband", "wife", "partner", "dating", "ex-"),
+    "family": ("mother", "mom", "father", "dad", "sister", "brother", "parents", "in-laws", "cousin"),
+    "workplace": ("boss", "coworker", "manager", "office", "work", "employee", "job"),
+    "friendship": ("friend", "best friend", "roommate", "group chat"),
+    "money": ("money", "rent", "debt", "loan", "inheritance", "pay", "bill", "bank"),
+    "wedding_events": ("wedding", "birthday", "party", "holiday", "vacation", "graduation")
+}
+
+
+def load_learning_data():
+    if not LEARNING_FILE.exists():
+        return {"version": 2, "posts": {}}
+    try:
+        data = json.loads(LEARNING_FILE.read_text(encoding="utf-8"))
+        if not isinstance(data, dict) or not isinstance(data.get("posts"), dict):
+            raise ValueError("Unexpected learning-data format")
+        data.setdefault("version", 2)
+        return data
+    except Exception as error:
+        log(f"Learning data could not be read; starting a clean file: {error}")
+        return {"version": 2, "posts": {}}
+
+
+def save_learning_data(data):
+    temporary = LEARNING_FILE.with_suffix(".tmp")
+    temporary.write_text(json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8")
+    temporary.replace(LEARNING_FILE)
+
+
+def classify_story(story):
+    text = story.lower()
+    scores = {
+        category: sum(1 for term in terms if term in text)
+        for category, terms in STORY_CATEGORIES.items()
+    }
+    best = max(scores, key=scores.get)
+    return best if scores[best] else "general_drama"
+
+
+def story_quality_score(story):
+    """A transparent pre-publication heuristic; platform metrics do the long-term learning."""
+    text = story.strip()
+    words = text.split()
+    score = 0.0
+    first_sentence = re.split(r"(?<=[.!?])\s+", text, maxsplit=1)[0]
+    if 8 <= len(first_sentence.split()) <= 28:
+        score += 2
+    if any(term in text.lower() for term in ("but", "until", "then", "however", "the next day", "found out")):
+        score += 2
+    if '"' in text or "“" in text:
+        score += 2
+    if any(term in text.lower() for term in ("am i wrong", "am i the jerk", "aita")):
+        score += 1
+    if len(words) >= MIN_WORDS:
+        score += 1
+    if len(set(w.lower().strip(".,!?;:") for w in words)) / max(len(words), 1) > 0.38:
+        score += 1
+    return round(score, 2)
+
+
+def detect_hook_style(story):
+    opening = " ".join(re.split(r"(?<=[.!?])\s+", story.strip())[:2]).lower()
+    if any(mark in opening for mark in ('"', "“", "she said", "he said", "they said")):
+        return "dialogue_open"
+    if any(term in opening for term in ("i found out", "i discovered", "i never expected", "the truth")):
+        return "surprising_reveal"
+    if any(term in opening for term in ("i had to choose", "i was forced", "i couldn't decide", "i need advice")):
+        return "dilemma_open"
+    return "direct_confession"
+
+
+def detect_structure(story):
+    text = story.lower()
+    if any(term in text for term in ("later that night", "the next morning", "then i found", "what i didn't know")):
+        return "delayed_reveal"
+    if any(term in text for term in ("each time", "kept happening", "again and again", "every time")):
+        return "escalating_conflict"
+    return "confrontation_build"
+
+
+def length_bucket(story):
+    words = word_count(story)
+    if words < 210:
+        return "short"
+    if words < 240:
+        return "medium"
+    return "long"
+
+
+def metric_performance(metrics):
+    return (
+        metrics.get("views", 0) / 100.0
+        + metrics.get("comments", 0) * 2.0
+        + metrics.get("shares", 0) * 3.0
+        + metrics.get("follows", 0) * 5.0
+        + metrics.get("likes", 0) * 0.25
+        + metrics.get("averageTimeWatched", 0) * 2.0
+    )
+
+
+def learning_dimension_scores(dimension):
+    data = load_learning_data()
+    buckets = {}
+    for record in data["posts"].values():
+        metrics = record.get("metrics") or {}
+        if not metrics:
+            continue
+        label = record.get(dimension)
+        if not label:
+            continue
+        bucket = buckets.setdefault(label, {"total": 0.0, "count": 0})
+        bucket["total"] += metric_performance(metrics)
+        bucket["count"] += 1
+    return {
+        label: {"average": item["total"] / item["count"], "count": item["count"]}
+        for label, item in buckets.items()
+    }
+
+
+def category_learning_guidance():
+    data = load_learning_data()
+    totals = {}
+    for record in data["posts"].values():
+        metrics = record.get("metrics") or {}
+        if not metrics:
+            continue
+        category = record.get("category", "general_drama")
+        bucket = totals.setdefault(category, {"score": 0.0, "count": 0})
+        bucket["score"] += metric_performance(metrics)
+        bucket["count"] += 1
+
+    ranked = sorted(
+        ((name, value["score"] / value["count"], value["count"])
+         for name, value in totals.items() if value["count"]),
+        key=lambda item: item[1], reverse=True
+    )
+    if not ranked:
+        category_text = "Not enough published analytics yet; explore all story categories."
+    else:
+        category_text = "; ".join(
+            f"{name}: average outcome {score:.1f} across {count} post(s)"
+            for name, score, count in ranked
+        )
+
+    dimensions = []
+    for dimension in ("hook_style", "structure", "length_bucket"):
+        scores = learning_dimension_scores(dimension)
+        if scores:
+            ordered = sorted(scores.items(), key=lambda item: item[1]["average"], reverse=True)
+            dimensions.append(dimension + " — " + "; ".join(
+                f"{name}: {stats['average']:.1f} ({stats['count']} post(s))"
+                for name, stats in ordered
+            ))
+    detail = "\n".join(dimensions) if dimensions else "No hook, structure, or length patterns have enough analytics yet."
+    return (
+        f"CATEGORY PERFORMANCE: {category_text}\n"
+        f"FORMAT PERFORMANCE: {detail}\n"
+        "Treat these as early signals, not proof. Keep exploring formats and avoid repeating plots."
+    )
+
+
+def record_published_post(post_id, story):
+    if not post_id:
+        return
+    data = load_learning_data()
+    data["posts"][str(post_id)] = {
+        "story": story,
+        "category": classify_story(story),
+        "hook_style": detect_hook_style(story),
+        "structure": detect_structure(story),
+        "length_bucket": length_bucket(story),
+        "quality_score": story_quality_score(story),
+        "word_count": word_count(story),
+        "published_recorded_at": int(time.time()),
+        "metrics": {}
+    }
+    save_learning_data(data)
+    log(f"Saved learning record for post {post_id} ({classify_story(story)}).")
+
+
+def sync_buffer_analytics(channel_id=None):
+    """Pull Buffer's experimental per-post metrics; never block publishing if unavailable."""
+    try:
+        if not channel_id:
+            channel_id = get_tiktok_channel()
+        organization_id = os.getenv("BUFFER_ORGANIZATION_ID")
+        if not organization_id:
+            org_data = buffer_request("query { account { organizations { id name } } }")
+            organizations = org_data.get("account", {}).get("organizations", [])
+            if not organizations:
+                raise RuntimeError("No Buffer organization found for analytics.")
+            organization_id = organizations[0]["id"]
+
+        query = f"""
+        query GetPostsWithMetrics {{
+          posts(first: 50, input: {{
+            organizationId: {json.dumps(organization_id)},
+            filter: {{ status: [sent], channelIds: [{json.dumps(channel_id)}] }}
+          }}) {{
+            edges {{ node {{
+              id text dueAt channelId
+              metrics {{ type name value unit }}
+              metricsUpdatedAt
+            }} }}
+            pageInfo {{ endCursor hasNextPage }}
+          }}
+        }}
+        """
+        result = buffer_request(query).get("posts", {})
+        edges = result.get("edges", [])
+        data = load_learning_data()
+        updated = 0
+        for edge in edges:
+            post = edge.get("node") or {}
+            post_id = str(post.get("id", ""))
+            if not post_id or post_id not in data["posts"]:
+                continue
+            metrics = {}
+            for item in post.get("metrics") or []:
+                name = item.get("type") or item.get("name")
+                value = item.get("value")
+                if name and value is not None:
+                    try:
+                        metrics[str(name)] = float(value)
+                    except (TypeError, ValueError):
+                        continue
+            if metrics:
+                data["posts"][post_id]["metrics"] = metrics
+                data["posts"][post_id]["metrics_updated_at"] = post.get("metricsUpdatedAt")
+                updated += 1
+        save_learning_data(data)
+        log(f"Buffer analytics sync complete: {updated} tracked posts updated from {len(edges)} sent posts.")
+        if result.get("pageInfo", {}).get("hasNextPage"):
+            log("Buffer returned more than 50 sent posts; only the newest page was checked this run.")
+    except Exception as error:
+        log(f"Analytics sync unavailable (publishing will continue): {error}")
 
 
 # ============================================================
@@ -210,64 +454,104 @@ def ask_groq(prompt, temperature=0.8, max_tokens=1200):
 # STORY GENERATION
 # ============================================================
 
+def candidate_learning_bonus(story):
+    """Small evidence-based bonus for formats with better observed outcomes."""
+    bonus = 0.0
+    for dimension, label in (
+        ("hook_style", detect_hook_style(story)),
+        ("structure", detect_structure(story)),
+        ("length_bucket", length_bucket(story)),
+    ):
+        scores = learning_dimension_scores(dimension)
+        # Require repeated evidence before influencing selection.
+        if label in scores and scores[label]["count"] >= 2 and len(scores) >= 2:
+            values = [item["average"] for item in scores.values()]
+            low, high = min(values), max(values)
+            if high > low:
+                bonus += ((scores[label]["average"] - low) / (high - low)) * 1.5
+    return bonus
+
+
 def new_story():
     old_stories = previous_stories()
     recent_history = old_stories[-10:]
-
-    prompt = f"""
+    variants = [
+        ("dialogue_open", "Open with a short, natural line of dialogue that immediately reveals tension.", "escalating_conflict", "Let a small disagreement grow through two or three believable steps."),
+        ("surprising_reveal", "Open with an unexpected discovery or consequence, without giving away the whole ending.", "delayed_reveal", "Build toward a meaningful detail that changes how the conflict is understood."),
+        ("dilemma_open", "Open by clearly presenting a difficult choice the narrator faces.", "confrontation_build", "Build steadily toward a direct conversation and an unresolved decision."),
+    ]
+    candidates = []
+    for variant_index, (hook_name, hook_instruction, structure_name, structure_instruction) in enumerate(variants, 1):
+        prompt = f"""
 Write one original Reddit-style AITA story.
 
 REQUIREMENTS:
-- Write in first person.
-- Start exactly with: Am I the jerk
-- Sound like a believable Reddit user.
-- Include realistic dialogue and specific details.
+- Write in first person and start exactly with: Am I the jerk
+- Sound like a believable Reddit user, with realistic dialogue and specific details.
 - Include a conflict where both sides have understandable feelings.
-- Build toward a difficult decision or confrontation.
-- End by asking whether the narrator was wrong.
+- Build toward a difficult decision or confrontation and end by asking whether the narrator was wrong.
 - Be between {MIN_WORDS} and {MAX_WORDS} words.
-- Be suitable for a general audience.
-- Avoid graphic violence, sexual content, slurs, hate,
-  self-harm, dangerous instructions, and cruelty toward
-  children or animals.
-- Do not claim to copy a real Reddit user.
-- Do not include a title, explanation, or commentary.
-- Do not say that the story is fictional.
+- Suitable for a general audience. No graphic violence, sexual content, slurs, hate, self-harm, dangerous instructions, or cruelty toward children or animals.
+- Do not claim to copy a real Reddit user. Do not include a title, explanation, commentary, or say the story is fictional.
 
-ORIGINALITY:
-Create a genuinely different situation. Vary relationships,
-locations, family situations, workplace situations, money disputes,
-social situations, conflicts, decisions, and endings.
-Do not reuse the same plot with different names.
+FORMAT EXPERIMENT:
+- Hook style: {hook_name}. {hook_instruction}
+- Story structure: {structure_name}. {structure_instruction}
+- Keep the required first phrase, but make the next sentence follow the requested hook style.
+- This is one experiment; do not combine all three formats.
+
+PERFORMANCE LEARNING:
+{category_learning_guidance()}
+Use analytics as weak guidance only. Do not force a format if it makes the story less believable.
 
 Previously used stories (for originality reference):
 {json.dumps(recent_history, ensure_ascii=False)}
 
 Return only the story.
 """
+        log(f"Generating candidate {variant_index}/3 ({hook_name}, {structure_name})...")
+        try:
+            story = clean_story(ask_groq(prompt, temperature=0.85, max_tokens=1400))
+            words = word_count(story)
+            if not story.lower().startswith("am i the jerk"):
+                log(f"Candidate {variant_index} rejected: incorrect opening.")
+                continue
+            if not MIN_WORDS <= words <= MAX_WORDS:
+                log(f"Candidate {variant_index} rejected: {words} words.")
+                continue
+            if "this is a fictional story" in story.lower() or is_duplicate_story(story, old_stories):
+                log(f"Candidate {variant_index} rejected: fictional disclaimer or duplicate.")
+                continue
+            if not approved(story):
+                log(f"Candidate {variant_index} rejected by safety filter.")
+                continue
+            quality = story_quality_score(story)
+            learned_bonus = candidate_learning_bonus(story)
+            total = quality + learned_bonus
+            candidates.append({"story": story, "quality": quality, "bonus": learned_bonus, "total": total})
+            log(f"Candidate {variant_index} passed: quality {quality:.1f}/9, learning bonus {learned_bonus:.2f}.")
+        except Exception as error:
+            log(f"Candidate {variant_index} failed: {error}")
 
-    for attempt in range(1, MAX_STORY_ATTEMPTS + 1):
-        log(f"Generating story (attempt {attempt}/{MAX_STORY_ATTEMPTS})...")
-        story = clean_story(ask_groq(prompt))
-        words = word_count(story)
+    if not candidates:
+        raise RuntimeError("All three story candidates failed generation, originality, or safety checks.")
 
-        if not story.lower().startswith("am i the jerk"):
-            log("Rejected: incorrect opening.")
-            continue
-        if not MIN_WORDS <= words <= MAX_WORDS:
-            log(f"Rejected: story has {words} words.")
-            continue
-        if "this is a fictional story" in story.lower():
-            log("Rejected: unwanted fictional-story phrase.")
-            continue
-        if is_duplicate_story(story, old_stories):
-            log("Rejected: duplicate or overly similar story.")
-            continue
+    # Small exploration chance prevents the system from always selecting the same format.
+    if len(candidates) > 1 and random.random() < 0.20:
+        selected = random.choice(candidates)
+        log("Optimizer exploration: selected a passing candidate at random.")
+    else:
+        selected = max(candidates, key=lambda item: item["total"])
+        log("Optimizer selected the highest-scoring passing candidate.")
 
-        log("Originality check passed.")
-        return story
-
-    raise RuntimeError("Could not generate a sufficiently original story after all attempts.")
+    log(
+        f"Selected story: quality {selected['quality']:.1f}/9, "
+        f"learning bonus {selected['bonus']:.2f}, "
+        f"hook={detect_hook_style(selected['story'])}, "
+        f"structure={detect_structure(selected['story'])}, "
+        f"length={length_bucket(selected['story'])}."
+    )
+    return selected["story"]
 
 
 # ============================================================
@@ -814,6 +1098,7 @@ def create_one_video(index, args):
 
     story, source_file = get_story()
     log(f"Story length: {word_count(story)} words")
+    log(f"Pre-publication quality score: {story_quality_score(story):.1f}/9; category: {classify_story(story)}")
 
     if not approved(story):
         if source_file:
@@ -837,6 +1122,7 @@ def create_one_video(index, args):
     if args.post:
         video_url = upload_cloudinary(video_file)
         post = post_to_buffer(video_url, story)
+        record_published_post(post.get("id"), story)
         log(f"Post created successfully: {post.get('id')}")
         video_file.unlink(missing_ok=True)
 
@@ -875,6 +1161,10 @@ def main():
                 "Missing required environment variables: " + ", ".join(missing)
             )
 
+    if args.post:
+        # Read any analytics Buffer has refreshed for earlier published videos.
+        sync_buffer_analytics()
+
     successes = 0
     failures = 0
 
@@ -898,4 +1188,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
