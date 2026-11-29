@@ -1,10 +1,11 @@
 
-namename: AITA Video Bot
+name: AITA Video Bot
 
 on:
   workflow_dispatch:
   schedule:
     - cron: "0 * * * *"
+
 permissions:
   contents: write
 
@@ -49,12 +50,12 @@ jobs:
         run: |
           python aita.py --post
 
-      - name: Save story history
+      - name: Save story and learning history
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A stories/
+          git add -A stories/ learning_data.json
           if ! git diff --cached --quiet; then
-            git commit -m "Save generated story history"
+            git commit -m "Save story and learning history"
             git push
           fi
