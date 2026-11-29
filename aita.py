@@ -111,9 +111,11 @@ def ask_groq(prompt):
         request = urllib.request.Request(
             url,
             body,
-            {
-                "Content-Type": "application/json",
-                "Authorization": f"Bearer {key}",
+            {{
+    "Content-Type": "application/json",
+    "Authorization": f"Bearer {key}",
+    "User-Agent": "AITAStoryGenerator/1.0",
+}
             },
         )
 
