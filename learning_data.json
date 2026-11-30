@@ -11,6 +11,17 @@
       "word_count": 235,
       "published_recorded_at": 1795981825,
       "metrics": {}
+    },
+    "6b0cd578ccd88670284ce58d": {
+      "story": "Am I the jerk “You’re never gonna let me use the kitchen for my dinner party again?” my sister shouted as she slammed the pantry door, the clatter echoing through our cramped two‑bedroom apartment.  \n\nI live with Maya in a tiny Brooklyn walk‑up, and she’s been planning a surprise birthday dinner for our mom for weeks. She asked to borrow my portable induction cooktop because our old stove is on the fritz. I told her I needed it for my late‑night freelance design work, which often runs until 2 am, and that I’d be upset if she left a mess I’d have to clean before a client call.  \n\nShe replied, “You always prioritize work over family. Mom’s turning 60, and I’ve already bought the decorations and the cake. If you can’t help, I’ll have to rent a whole kitchen out.” I felt guilty but also worried about missing a deadline that could affect my next payment.  \n\nThe next day Maya tried to set up a makeshift stove on the balcony, but the wind blew the propane canister, causing a small flare that scared our neighbor. She blamed me for the chaos, saying I “forced” her into a dangerous workaround.  \n\nNow she’s considering moving out, and Mom looks disappointed. I offered to buy a cheap electric hot plate, but Maya says it’s too late. AITA for refusing to lend my cooktop and putting my sister’s celebration at risk?",
+      "category": "family",
+      "hook_style": "dialogue_open",
+      "structure": "confrontation_build",
+      "length_bucket": "long",
+      "quality_score": 7.0,
+      "word_count": 251,
+      "published_recorded_at": 1796003192,
+      "metrics": {}
     }
   }
 }
