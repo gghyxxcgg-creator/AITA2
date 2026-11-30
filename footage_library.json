@@ -1,5 +1,36 @@
 {
   "version": 1,
-  "clips": [],
+  "clips": [
+    {
+      "clip_id": "commons-71429951",
+      "creator": "NASA's Goddard Space Flight Center (Goddard Space Flight Center)",
+      "rights_holder": "NASA's Goddard Space Flight Center (Goddard Space Flight Center)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:12051_Forest_Dynamics_UHD.webm",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/12051_Forest_Dynamics_UHD.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_path": null,
+      "license": "Public domain",
+      "permission_granted": true,
+      "permission_reference": "https://commons.wikimedia.org/wiki/File:12051_Forest_Dynamics_UHD.webm",
+      "permission_expires_at": null,
+      "permitted_platforms": [
+        "tiktok",
+        "all_social"
+      ],
+      "categories": [
+        "general",
+        "general"
+      ],
+      "tags": [
+        "asmr",
+        "ambient",
+        "commons"
+      ],
+      "usage_count": 0,
+      "provider": "Wikimedia Commons",
+      "credit_line": "NASA's Goddard Space Flight Center (Goddard Space Flight Center), \"12051 Forest Dynamics UHD.webm\", Public domain, https://commons.wikimedia.org/wiki/File:12051_Forest_Dynamics_UHD.webm",
+      "license_url": "",
+      "source_title": "File:12051 Forest Dynamics UHD.webm"
+    }
+  ],
   "instructions": "Add only footage with explicit written permission covering TikTok and the intended monetization. See FOOTAGE_LIBRARY.md."
 }
