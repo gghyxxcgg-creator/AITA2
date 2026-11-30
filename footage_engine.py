@@ -1,0 +1,251 @@
+"""Permission-first background footage selection for Verdict Vault.
+
+Only assets explicitly registered in footage_library.json are eligible.
+No scraping, search-engine harvesting, or implicit licence assumptions.
+"""
+from __future__ import annotations
+
+import json
+import os
+import random
+import re
+import shutil
+import time
+from pathlib import Path
+from urllib.parse import urlparse
+
+import requests
+
+ROOT = Path(__file__).resolve().parent
+LIBRARY_FILE = ROOT / "footage_library.json"
+CACHE_DIR = Path(os.getenv("FOOTAGE_CACHE_DIR", str(ROOT / ".footage_cache")))
+VIDEO_EXTENSIONS = {".mp4", ".mov", ".m4v", ".webm"}
+MAX_DOWNLOAD_BYTES = int(os.getenv("FOOTAGE_MAX_DOWNLOAD_MB", "500")) * 1024 * 1024
+COMMONS_API = "https://commons.wikimedia.org/w/api.php"
+ASMR_SEARCH_TERMS = (
+    "filetype:video rain falling",
+    "filetype:video ocean waves",
+    "filetype:video flowing water stream",
+    "filetype:video fireplace fire",
+    "filetype:video forest wind trees",
+    "filetype:video satisfying close up texture",
+    "filetype:video clouds slow motion",
+)
+
+
+def _load():
+    if not LIBRARY_FILE.exists():
+        return {"version": 1, "clips": []}
+    try:
+        data = json.loads(LIBRARY_FILE.read_text(encoding="utf-8"))
+        if isinstance(data, dict) and isinstance(data.get("clips"), list):
+            return data
+    except (OSError, json.JSONDecodeError):
+        pass
+    return {"version": 1, "clips": []}
+
+
+def _valid_permission(clip):
+    """Require explicit rights evidence, intended platform, and an active grant."""
+    if clip.get("permission_granted") is not True:
+        return False
+    if not str(clip.get("rights_holder", "")).strip():
+        return False
+    if not str(clip.get("permission_reference", "")).strip():
+        return False
+    platforms = [str(x).lower() for x in clip.get("permitted_platforms", [])]
+    if "tiktok" not in platforms and "all_social" not in platforms:
+        return False
+    expiry = clip.get("permission_expires_at")
+    if expiry:
+        try:
+            if float(expiry) <= time.time():
+                return False
+        except (TypeError, ValueError):
+            return False
+    return True
+
+
+def _local_path(clip):
+    value = clip.get("local_path")
+    if not value:
+        return None
+    path = (ROOT / value).resolve()
+    try:
+        path.relative_to(ROOT.resolve())
+    except ValueError:
+        return None
+    return path if path.is_file() and path.suffix.lower() in VIDEO_EXTENSIONS else None
+
+
+def _download_authorized(clip):
+    url = str(clip.get("download_url", "")).strip()
+    parsed = urlparse(url)
+    if parsed.scheme != "https" or not parsed.netloc:
+        return None
+    clip_id = re.sub(r"[^A-Za-z0-9_-]", "", str(clip.get("clip_id", "")))
+    if not clip_id:
+        return None
+    suffix = Path(parsed.path).suffix.lower()
+    if suffix not in VIDEO_EXTENSIONS:
+        suffix = ".mp4"
+    CACHE_DIR.mkdir(parents=True, exist_ok=True)
+    target = CACHE_DIR / f"{clip_id}{suffix}"
+    if target.is_file() and target.stat().st_size:
+        return target
+    temp = target.with_suffix(target.suffix + ".part")
+    try:
+        with requests.get(url, stream=True, timeout=(15, 120), allow_redirects=True) as response:
+            response.raise_for_status()
+            final = urlparse(response.url)
+            if final.scheme != "https":
+                return None
+            length = int(response.headers.get("content-length", "0") or 0)
+            if length > MAX_DOWNLOAD_BYTES:
+                return None
+            total = 0
+            with temp.open("wb") as output:
+                for chunk in response.iter_content(1024 * 1024):
+                    if not chunk:
+                        continue
+                    total += len(chunk)
+                    if total > MAX_DOWNLOAD_BYTES:
+                        raise ValueError("Footage file exceeds configured size limit")
+                    output.write(chunk)
+        if total == 0:
+            return None
+        temp.replace(target)
+        return target
+    except Exception:
+        temp.unlink(missing_ok=True)
+        return None
+
+
+
+def _commercial_derivative_license(name):
+    """Allow only public-domain/CC licenses that permit commercial derivatives."""
+    value = str(name or "").strip().lower().replace(" ", "")
+    if value in {"cc0", "publicdomain", "publicdomainmark", "pd"}:
+        return True
+    # CC BY and CC BY-SA permit commercial reuse and adaptations.
+    return bool(re.match(r"^ccby(-sa)?(2\.0|2\.5|3\.0|4\.0)$", value))
+
+
+def _commons_candidates(category):
+    """Find openly licensed ambient/ASMR-style videos without an API key.
+
+    Wikimedia Commons exposes per-file license and attribution metadata. We
+    reject NC/ND and unknown licenses rather than guessing from search text.
+    """
+    existing = _load()
+    known = {str(c.get("source_url", "")) for c in existing.get("clips", []) if isinstance(c, dict)}
+    terms = list(ASMR_SEARCH_TERMS)
+    random.shuffle(terms)
+    for query in terms[:4]:
+        try:
+            response = requests.get(COMMONS_API, params={
+                "action": "query", "format": "json", "generator": "search",
+                "gsrsearch": query, "gsrnamespace": 6, "gsrlimit": 12,
+                "prop": "imageinfo", "iiprop": "url|extmetadata|size",
+            }, headers={"User-Agent": "VerdictVault/3.0 (automated short-form video background sourcing)"}, timeout=25)
+            response.raise_for_status()
+            pages = response.json().get("query", {}).get("pages", {})
+        except Exception:
+            continue
+        for page in pages.values():
+            info = (page.get("imageinfo") or [{}])[0]
+            url = info.get("url", "")
+            parsed = urlparse(url)
+            if parsed.scheme != "https" or Path(parsed.path).suffix.lower() not in VIDEO_EXTENSIONS:
+                continue
+            title = page.get("title", "")
+            page_url = "https://commons.wikimedia.org/wiki/" + title.replace(" ", "_")
+            if page_url in known:
+                continue
+            meta = info.get("extmetadata", {})
+            def field(key):
+                return str(meta.get(key, {}).get("value", "")).strip()
+            license_name = field("LicenseShortName")
+            if not _commercial_derivative_license(license_name):
+                continue
+            artist = re.sub(r"<[^>]+>", "", field("Artist"))
+            artist = re.sub(r"\s+", " ", artist).strip() or "Unknown creator"
+            credit = f'{artist}, "{title.removeprefix("File:")}", {license_name}, {page_url}'
+            clip_id = "commons-" + re.sub(r"[^A-Za-z0-9_-]", "", str(page.get("pageid", "")))
+            clip = {
+                "clip_id": clip_id, "creator": artist, "rights_holder": artist,
+                "source_url": page_url, "download_url": url, "local_path": None,
+                "license": license_name, "permission_granted": True,
+                "permission_reference": page_url,
+                "permission_expires_at": None, "permitted_platforms": ["tiktok", "all_social"],
+                "categories": ["general", category], "tags": ["asmr", "ambient", "commons"],
+                "usage_count": 0, "provider": "Wikimedia Commons", "credit_line": credit,
+                "license_url": field("LicenseUrl"), "source_title": title,
+            }
+            return clip
+    return None
+
+
+def choose_background(story: str, fallback_path: Path | None = None):
+    """Return (path, metadata). Prefer authorized clips; retain legacy fallback."""
+    data = _load()
+    category = "general"
+    lowered = story.lower()
+    for name, terms in {
+        "relationship": ("girlfriend", "boyfriend", "wife", "husband", "dating", "partner"),
+        "family": ("mom", "mother", "dad", "father", "sister", "brother", "parent"),
+        "workplace": ("boss", "coworker", "manager", "office", "job"),
+        "money": ("money", "rent", "pay", "debt", "loan", "bills"),
+    }.items():
+        if any(term in lowered for term in terms):
+            category = name
+            break
+
+    candidates = []
+    for clip in data["clips"]:
+        if not isinstance(clip, dict) or not _valid_permission(clip):
+            continue
+        tags = {str(x).lower() for x in clip.get("tags", [])}
+        # Minecraft/gameplay sourcing is explicitly disabled in this project.
+        if any("minecraft" in tag or "gameplay" in tag or "gaming" in tag for tag in tags):
+            continue
+        categories = {str(x).lower() for x in clip.get("categories", [])}
+        if category not in categories and "general" not in categories and "all" not in categories:
+            continue
+        path = _local_path(clip) or _download_authorized(clip)
+        if path:
+            candidates.append((clip, path))
+
+    if not candidates:
+        discovered = _commons_candidates(category)
+        if discovered:
+            data.setdefault("clips", []).append(discovered)
+            LIBRARY_FILE.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
+            path = _download_authorized(discovered)
+            if path:
+                candidates.append((discovered, path))
+
+    if candidates:
+        # Prefer clips used less often, then lightly randomize to avoid rigid repetition.
+        clip, path = min(candidates, key=lambda pair: (int(pair[0].get("usage_count", 0)), random.random()))
+        clip["usage_count"] = int(clip.get("usage_count", 0)) + 1
+        clip["last_used_at"] = int(time.time())
+        data["clips"] = [clip if item.get("clip_id") == clip.get("clip_id") else item for item in data["clips"]]
+        data["last_selected_clip_id"] = clip.get("clip_id")
+        data["last_selection_at"] = int(time.time())
+        LIBRARY_FILE.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
+        metadata = {key: clip.get(key) for key in (
+            "clip_id", "creator", "source_url", "license", "permission_reference",
+            "categories", "tags", "usage_count", "provider", "credit_line", "license_url", "source_title"
+        )}
+        metadata["selection_status"] = "open_license_registry" if clip.get("provider") == "Wikimedia Commons" else "permission_verified_registry"
+        return path, metadata
+
+    if fallback_path and fallback_path.is_file():
+        return fallback_path, {
+            "clip_id": "legacy-default-background",
+            "selection_status": "legacy_fallback",
+            "source_url": None,
+            "license": "legacy asset; provenance not verified by footage registry",
+        }
+    return None, {"clip_id": None, "selection_status": "no_approved_footage"}

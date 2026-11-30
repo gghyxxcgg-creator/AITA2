@@ -14,6 +14,7 @@ from pathlib import Path
 import edge_tts
 import requests
 import whisperx
+from footage_engine import choose_background
 
 
 # ============================================================
@@ -55,6 +56,7 @@ for folder in (STORIES_DIR, USED_DIR, OUTPUT_DIR):
 
 _ALIGNMENT_MODEL = None
 _ALIGNMENT_METADATA = None
+LAST_BACKGROUND_METADATA = {"selection_status": "not_selected"}
 
 
 # ============================================================
@@ -281,7 +283,7 @@ def category_learning_guidance():
     )
 
 
-def record_published_post(post_id, story):
+def record_published_post(post_id, story, background_metadata=None):
     if not post_id:
         return
     data = load_learning_data()
@@ -294,7 +296,8 @@ def record_published_post(post_id, story):
         "quality_score": story_quality_score(story),
         "word_count": word_count(story),
         "published_recorded_at": int(time.time()),
-        "metrics": {}
+        "metrics": {},
+        "background": background_metadata or {"selection_status": "unknown"}
     }
     save_learning_data(data)
     log(f"Saved learning record for post {post_id} ({classify_story(story)}).")
@@ -854,6 +857,7 @@ def create_ass_from_alignment(word_segments, duration, output_ass):
 # ============================================================
 
 def make_video(story, audio_file, output_file):
+    global LAST_BACKGROUND_METADATA
     log("Preparing video and synchronized captions...")
     word_segments, duration = align_story_to_audio(story, audio_file)
 
@@ -865,8 +869,11 @@ def make_video(story, audio_file, output_file):
     # Escape apostrophes for FFmpeg's subtitles filter argument.
     subtitle_path = subtitle_path.replace("'", r"\'")
 
-    if BACKGROUND_VIDEO.exists():
-        video_input = ["-stream_loop", "-1", "-i", BACKGROUND_VIDEO]
+    selected_background, LAST_BACKGROUND_METADATA = choose_background(story, BACKGROUND_VIDEO)
+    log(f"Background selection: {LAST_BACKGROUND_METADATA.get('selection_status')} ({LAST_BACKGROUND_METADATA.get('clip_id')})")
+
+    if selected_background and selected_background.exists():
+        video_input = ["-stream_loop", "-1", "-i", selected_background]
         video_filter = (
             f"scale={VIDEO_WIDTH}:{VIDEO_HEIGHT}:force_original_aspect_ratio=increase,"
             f"crop={VIDEO_WIDTH}:{VIDEO_HEIGHT},"
@@ -1021,7 +1028,7 @@ def get_tiktok_channel():
     )
 
 
-def post_to_buffer(video_url, story):
+def post_to_buffer(video_url, story, background_metadata=None):
     channel_id = get_tiktok_channel()
 
     # No AI disclaimer is inserted here. Add your disclosure in the
@@ -1030,6 +1037,9 @@ def post_to_buffer(video_url, story):
         "Am I the jerk? Let me know what you think. "
         "#aita #redditstories #storytime #reddit"
     )
+    credit_line = (background_metadata or {}).get("credit_line")
+    if credit_line:
+        caption += "\nBackground footage: " + str(credit_line)
 
     if POST_LIVE:
         log("POST_LIVE is yes. Adding post to Buffer queue.")
@@ -1121,8 +1131,8 @@ def create_one_video(index, args):
 
     if args.post:
         video_url = upload_cloudinary(video_file)
-        post = post_to_buffer(video_url, story)
-        record_published_post(post.get("id"), story)
+        post = post_to_buffer(video_url, story, LAST_BACKGROUND_METADATA)
+        record_published_post(post.get("id"), story, LAST_BACKGROUND_METADATA)
         log(f"Post created successfully: {post.get('id')}")
         video_file.unlink(missing_ok=True)
 
