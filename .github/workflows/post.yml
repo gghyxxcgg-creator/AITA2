@@ -3,8 +3,6 @@ name: AITA Video Bot
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "0 * * * *"
 
 permissions:
   contents: write
@@ -23,7 +21,7 @@ jobs:
       BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
       CLOUDINARY_CLOUD_NAME: ${{ secrets.CLOUDINARY_CLOUD_NAME }}
       CLOUDINARY_UPLOAD_PRESET: ${{ secrets.CLOUDINARY_UPLOAD_PRESET }}
-      POST_LIVE: "yes"
+      POST_LIVE: "no"
       GROQ_MODEL: openai/gpt-oss-120b
 
     steps:
@@ -46,7 +44,11 @@ jobs:
         run: |
           mkdir -p stories/used output
 
-      - name: Generate video and post
+      - name: Test Python syntax
+        run: |
+          python -m py_compile aita.py footage_engine.py
+
+      - name: Run video generator
         run: |
           python aita.py --post
 
@@ -54,7 +56,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A stories/ learning_data.json
+          git add -A stories/ learning_data.json footage_library.json
           if ! git diff --cached --quiet; then
             git commit -m "Save story and learning history"
             git push
