@@ -57,6 +57,12 @@ for folder in (STORIES_DIR, USED_DIR, OUTPUT_DIR):
 _ALIGNMENT_MODEL = None
 _ALIGNMENT_METADATA = None
 LAST_BACKGROUND_METADATA = {"selection_status": "not_selected"}
+APPROVED_STORY_CACHE = set()
+
+
+class GroqRateLimitError(RuntimeError):
+    """Temporary Groq throttling; this is not a content-safety rejection."""
+
 
 
 # ============================================================
@@ -426,31 +432,61 @@ def ask_groq(prompt, temperature=0.8, max_tokens=1200):
         "reasoning_effort": "low",
         "include_reasoning": False
     }
-    response = requests.post(
-        GROQ_URL,
-        headers={
-            "Content-Type": "application/json",
-            "Authorization": f"Bearer {key}",
-            "User-Agent": "AITAStoryGenerator/1.0"
-        },
-        json=body,
-        timeout=120
-    )
+    headers = {
+        "Content-Type": "application/json",
+        "Authorization": f"Bearer {key}",
+        "User-Agent": "VerdictVault/3.1"
+    }
 
-    if response.status_code != 200:
-        raise RuntimeError(
-            f"Groq error {response.status_code}: {response.text[:2000]}"
-        )
+    for attempt in range(1, 4):
+        try:
+            response = requests.post(GROQ_URL, headers=headers, json=body, timeout=120)
+        except requests.RequestException as error:
+            if attempt == 3:
+                raise RuntimeError(f"Groq connection failed after 3 attempts: {error}") from error
+            delay = min(5 * attempt, 15)
+            log(f"Groq connection issue; retrying in {delay}s ({attempt}/3).")
+            time.sleep(delay)
+            continue
 
-    data = response.json()
-    try:
-        content = data["choices"][0]["message"]["content"]
-    except (KeyError, IndexError, TypeError):
-        raise RuntimeError(f"Unexpected Groq response: {data}")
+        if response.status_code == 429:
+            detail = response.text[:2000]
+            if attempt == 3:
+                raise GroqRateLimitError(f"Groq rate limit persisted after 3 attempts: {detail}")
+            retry_after = response.headers.get("retry-after")
+            delay = None
+            if retry_after:
+                try:
+                    delay = float(retry_after)
+                except ValueError:
+                    delay = None
+            if delay is None:
+                match = re.search(r"try again in\s*([0-9.]+)\s*(ms|s)", detail, re.I)
+                if match:
+                    delay = float(match.group(1)) / (1000 if match.group(2).lower() == "ms" else 1)
+            # A tokens-per-minute window may stay full even when the error
+            # reports a tiny retry delay, so wait for the minute window to roll.
+            if "tokens per minute" in detail.lower() or "tpm" in detail.lower():
+                delay = 60.0
+            else:
+                delay = max(5.0, min(delay if delay is not None else 10.0, 60.0))
+            log(f"Groq rate limit reached; waiting {delay:.1f}s ({attempt}/3).")
+            time.sleep(delay)
+            continue
 
-    if not content or not content.strip():
-        raise RuntimeError(f"Groq returned empty content: {data}")
-    return content.strip()
+        if response.status_code != 200:
+            raise RuntimeError(f"Groq error {response.status_code}: {response.text[:2000]}")
+
+        data = response.json()
+        try:
+            content = data["choices"][0]["message"]["content"]
+        except (KeyError, IndexError, TypeError):
+            raise RuntimeError(f"Unexpected Groq response: {data}")
+        if not content or not content.strip():
+            raise RuntimeError(f"Groq returned empty content: {data}")
+        return content.strip()
+
+    raise GroqRateLimitError("Groq rate limit prevented the request from completing.")
 
 
 # ============================================================
@@ -481,7 +517,6 @@ def new_story():
     variants = [
         ("dialogue_open", "Open with a short, natural line of dialogue that immediately reveals tension.", "escalating_conflict", "Let a small disagreement grow through two or three believable steps."),
         ("surprising_reveal", "Open with an unexpected discovery or consequence, without giving away the whole ending.", "delayed_reveal", "Build toward a meaningful detail that changes how the conflict is understood."),
-        ("dilemma_open", "Open by clearly presenting a difficult choice the narrator faces.", "confrontation_build", "Build steadily toward a direct conversation and an unresolved decision."),
     ]
     candidates = []
     for variant_index, (hook_name, hook_instruction, structure_name, structure_instruction) in enumerate(variants, 1):
@@ -512,7 +547,7 @@ Previously used stories (for originality reference):
 
 Return only the story.
 """
-        log(f"Generating candidate {variant_index}/3 ({hook_name}, {structure_name})...")
+        log(f"Generating candidate {variant_index}/{len(variants)} ({hook_name}, {structure_name})...")
         try:
             story = clean_story(ask_groq(prompt, temperature=0.85, max_tokens=1400))
             words = word_count(story)
@@ -533,11 +568,13 @@ Return only the story.
             total = quality + learned_bonus
             candidates.append({"story": story, "quality": quality, "bonus": learned_bonus, "total": total})
             log(f"Candidate {variant_index} passed: quality {quality:.1f}/9, learning bonus {learned_bonus:.2f}.")
+        except GroqRateLimitError:
+            raise
         except Exception as error:
             log(f"Candidate {variant_index} failed: {error}")
 
     if not candidates:
-        raise RuntimeError("All three story candidates failed generation, originality, or safety checks.")
+        raise RuntimeError("All story candidates failed generation, originality, or safety checks.")
 
     # Small exploration chance prevents the system from always selecting the same format.
     if len(candidates) > 1 and random.random() < 0.20:
@@ -562,6 +599,11 @@ Return only the story.
 # ============================================================
 
 def approved(story):
+    fingerprint = normalize(story)
+    if fingerprint in APPROVED_STORY_CACHE:
+        log("Safety approval reused from this run; skipping duplicate check.")
+        return True
+
     prompt = f"""
 You are a strict safety reviewer for social media stories.
 
@@ -586,21 +628,25 @@ Return exactly one word: OK or REJECT.
 STORY:
 {story}
 """
-
-    for attempt in range(1, 4):
+    for attempt in range(1, 3):
         try:
-            result = ask_groq(prompt, temperature=0, max_tokens=500).strip().upper()
+            result = ask_groq(prompt, temperature=0, max_tokens=30).strip().upper()
             log(f"Safety check response: {result!r}")
             if result == "OK":
+                APPROVED_STORY_CACHE.add(fingerprint)
                 return True
             if result == "REJECT":
                 return False
-            log(f"Invalid safety response. Retrying ({attempt}/3).")
+            log(f"Invalid safety response. Retrying ({attempt}/2).")
+        except GroqRateLimitError:
+            raise
         except Exception as error:
             log(f"Safety check error: {error}")
+            if attempt == 2:
+                raise
+            time.sleep(2)
 
-    log("Safety check failed. Rejecting story.")
-    return False
+    raise RuntimeError("Safety service returned an invalid response twice; refusing to guess.")
 
 
 # ============================================================
