@@ -45,6 +45,23 @@
         "source_url": null,
         "license": "legacy asset; provenance not verified by footage registry"
       }
+    },
+    "6b0f46c0a547c92df818f262": {
+      "story": "Am I the jerk  \n\"You always take the kitchen when I'm trying to cook,\" Maya shouted as she slammed the pantry door shut.  \n\nI live in a two‑bedroom apartment in Portland with my roommate Maya, a grad student who works nights at the hospital and spends her days studying. Yesterday she asked if she could use my portable induction cooktop for her mom’s birthday dinner because our stove’s burner is broken. I told her I needed it for a client project that night, working until 2 a.m., and that I’d be upset if she left a mess I’d have to clean before a call. She sighed, “Fine, I’ll just set it up on the balcony,” and tried to rig a makeshift stove outside.\n\nThe next morning the balcony was a small disaster—gas canister rattling in the wind, a brief flare that startled the neighbor, and a burnt pan that ruined the sauce she’d prepared. Maya was mortified, saying I forced her into a dangerous workaround and ruined her mom’s surprise. I felt awful, but I also can’t afford to miss that deadline; losing the project would set me back months financially.\n\nNow Maya’s considering moving out, and my mom’s birthday dinner is a mess. AITA for refusing to lend my cooktop and putting her celebration at risk?",
+      "category": "family",
+      "hook_style": "dialogue_open",
+      "structure": "delayed_reveal",
+      "length_bucket": "medium",
+      "quality_score": 9.0,
+      "word_count": 230,
+      "published_recorded_at": 1796163264,
+      "metrics": {},
+      "background": {
+        "clip_id": "legacy-default-background",
+        "selection_status": "legacy_fallback",
+        "source_url": null,
+        "license": "legacy asset; provenance not verified by footage registry"
+      }
     }
   }
 }
