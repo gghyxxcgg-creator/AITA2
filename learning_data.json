@@ -28,6 +28,23 @@
         "source_url": null,
         "license": "legacy asset; provenance not verified by footage registry"
       }
+    },
+    "6b0f3beb07551f3ded54196d": {
+      "story": "Am I the jerk  \n\"You never listen to me!\" my roommate Maya shouted as she slammed the pantry door.  \n\nI live in a tiny two‑bedroom walk‑up in Portland, working nights as a freelance video editor. Maya, a graduate student, has been juggling her thesis and two part‑time jobs. Last week she asked to borrow my desk lamp because her own blew out right before a big presentation. I said I’d let her use it as long as she returned it by Friday, since I need it for a client deadline on Saturday.  \n\nShe promised, but Friday night she called, panicked, saying the presentation was moved to tomorrow morning and she can’t finish without the lamp. I offered to let her keep it a bit longer, but I also have a Zoom call at 8 am that requires the lamp’s exact color temperature. Maya insisted I’m being selfish, that she’d never ask for help otherwise. I tried to find a cheap lamp online, but the store is closed for the holidays.  \n\nThe next morning I woke up to find the lamp missing and Maya’s laptop on my desk, her notes scattered everywhere. She’d taken the lamp, saying she’d bring it back after her call. I’m left without the tool I need and feeling resentful, yet I also understand her pressure.  \n\nAITA for refusing to extend the loan and risking our friendship?",
+      "category": "workplace",
+      "hook_style": "dialogue_open",
+      "structure": "delayed_reveal",
+      "length_bucket": "long",
+      "quality_score": 9.0,
+      "word_count": 242,
+      "published_recorded_at": 1796160491,
+      "metrics": {},
+      "background": {
+        "clip_id": "legacy-default-background",
+        "selection_status": "legacy_fallback",
+        "source_url": null,
+        "license": "legacy asset; provenance not verified by footage registry"
+      }
     }
   }
 }

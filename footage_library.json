@@ -30,6 +30,36 @@
       "credit_line": "NASA's Goddard Space Flight Center (Goddard Space Flight Center), \"12051 Forest Dynamics UHD.webm\", Public domain, https://commons.wikimedia.org/wiki/File:12051_Forest_Dynamics_UHD.webm",
       "license_url": "",
       "source_title": "File:12051 Forest Dynamics UHD.webm"
+    },
+    {
+      "clip_id": "commons-137140549",
+      "creator": "Kingdivine",
+      "rights_holder": "Kingdivine",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_cloudy_sky_during_a_rain_fall_in_Abuja.webm",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/A_cloudy_sky_during_a_rain_fall_in_Abuja.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_path": null,
+      "license": "CC BY-SA 4.0",
+      "permission_granted": true,
+      "permission_reference": "https://commons.wikimedia.org/wiki/File:A_cloudy_sky_during_a_rain_fall_in_Abuja.webm",
+      "permission_expires_at": null,
+      "permitted_platforms": [
+        "tiktok",
+        "all_social"
+      ],
+      "categories": [
+        "general",
+        "workplace"
+      ],
+      "tags": [
+        "asmr",
+        "ambient",
+        "commons"
+      ],
+      "usage_count": 0,
+      "provider": "Wikimedia Commons",
+      "credit_line": "Kingdivine, \"A cloudy sky during a rain fall in Abuja.webm\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:A_cloudy_sky_during_a_rain_fall_in_Abuja.webm",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_title": "File:A cloudy sky during a rain fall in Abuja.webm"
     }
   ],
   "instructions": "Add only footage with explicit written permission covering TikTok and the intended monetization. See FOOTAGE_LIBRARY.md."
