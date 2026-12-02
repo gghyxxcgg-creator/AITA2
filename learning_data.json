@@ -62,6 +62,23 @@
         "source_url": null,
         "license": "legacy asset; provenance not verified by footage registry"
       }
+    },
+    "6b100e13e982dcd4e48090b5": {
+      "story": "Am I the jerk ? I just found out my mom has been using my “secret” stash of cash to pay for her new boyfriend’s rent.  \n\nI’m a 27‑year‑old junior architect living in a two‑bedroom walk‑up in Chicago. My rent is $1,300, and I’ve been squirreling away $200 a month in a hidden envelope behind the laundry detergent because I’m saving for a down‑payment on a condo. Last week I noticed a $700 shortfall in my savings and, after digging through my bank app, saw a series of $350 transfers to a “J. Harris” account over the past three months.  \n\nWhen I confronted Mom, she admitted she’d been helping her boyfriend, Jeff, who just lost his job. She said it was temporary and that I’d never have to know because she’d pay me back once he’s back on his feet. I felt betrayed—my future plans are on hold—and I told her I couldn’t keep covering someone else’s rent. She cried, saying I’m being selfish and that I’ve never supported family in a crisis. I explained that I’ve been working overtime to afford my own mortgage, and that $350 a month is half my emergency fund.  \n\nNow she’s threatening to move out of my apartment and stop calling me, and I’m left wondering if I was too harsh. AITA for refusing to keep funding my mom’s boyfriend’s rent?",
+      "category": "money",
+      "hook_style": "dialogue_open",
+      "structure": "confrontation_build",
+      "length_bucket": "long",
+      "quality_score": 7.0,
+      "word_count": 251,
+      "published_recorded_at": 1796214291,
+      "metrics": {},
+      "background": {
+        "clip_id": "legacy-default-background",
+        "selection_status": "legacy_fallback",
+        "source_url": null,
+        "license": "legacy asset; provenance not verified by footage registry"
+      }
     }
   }
 }

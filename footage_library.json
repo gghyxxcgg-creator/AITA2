@@ -90,6 +90,36 @@
       "credit_line": "Thomas Farley, \"Fern Canyon in Prairie Creek Redwoods State Park.webm\", CC0, https://commons.wikimedia.org/wiki/File:Fern_Canyon_in_Prairie_Creek_Redwoods_State_Park.webm",
       "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source_title": "File:Fern Canyon in Prairie Creek Redwoods State Park.webm"
+    },
+    {
+      "clip_id": "commons-194583974",
+      "creator": "Oliversamson1",
+      "rights_holder": "Oliversamson1",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Flowing_stream_with_rippling_water_in_Bidibidi_Refugee_Settlement_Zone_1,_Uganda.webm",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Flowing_stream_with_rippling_water_in_Bidibidi_Refugee_Settlement_Zone_1%2C_Uganda.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_path": null,
+      "license": "CC BY-SA 4.0",
+      "permission_granted": true,
+      "permission_reference": "https://commons.wikimedia.org/wiki/File:Flowing_stream_with_rippling_water_in_Bidibidi_Refugee_Settlement_Zone_1,_Uganda.webm",
+      "permission_expires_at": null,
+      "permitted_platforms": [
+        "tiktok",
+        "all_social"
+      ],
+      "categories": [
+        "general",
+        "relationship"
+      ],
+      "tags": [
+        "asmr",
+        "ambient",
+        "commons"
+      ],
+      "usage_count": 0,
+      "provider": "Wikimedia Commons",
+      "credit_line": "Oliversamson1, \"Flowing stream with rippling water in Bidibidi Refugee Settlement Zone 1, Uganda.webm\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Flowing_stream_with_rippling_water_in_Bidibidi_Refugee_Settlement_Zone_1,_Uganda.webm",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_title": "File:Flowing stream with rippling water in Bidibidi Refugee Settlement Zone 1, Uganda.webm"
     }
   ],
   "instructions": "Add only footage with explicit written permission covering TikTok and the intended monetization. See FOOTAGE_LIBRARY.md."
