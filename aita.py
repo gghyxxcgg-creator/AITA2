@@ -14,7 +14,8 @@ from pathlib import Path
 import edge_tts
 import requests
 import whisperx
-from footage_engine import choose_background
+from footage_engine import choose_backgrounds
+from video_engine import render_video
 
 
 # ============================================================
@@ -218,13 +219,37 @@ def length_bucket(story):
 
 
 def metric_performance(metrics):
+    """
+    Follower-first score. Rates are normalized per 1,000 views where possible,
+    so a larger-reach video does not automatically beat a better-converting one.
+    Missing metrics are treated as unknown/zero, not as proof of poor performance.
+    """
+    views = max(float(metrics.get("views", 0) or 0), 0.0)
+    likes = max(float(metrics.get("likes", 0) or 0), 0.0)
+    comments = max(float(metrics.get("comments", 0) or 0), 0.0)
+    shares = max(float(metrics.get("shares", 0) or 0), 0.0)
+    follows = max(float(metrics.get("follows", 0) or 0), 0.0)
+    profile_views = max(float(metrics.get("profile_views", 0) or 0), 0.0)
+    avg_watch = max(float(metrics.get("averageTimeWatched", 0) or 0), 0.0)
+
+    if views > 0:
+        per_thousand = 1000.0 / views
+        like_rate = likes * per_thousand
+        comment_rate = comments * per_thousand
+        share_rate = shares * per_thousand
+        follow_rate = follows * per_thousand
+        profile_visit_rate = profile_views * per_thousand
+    else:
+        like_rate = comment_rate = share_rate = follow_rate = profile_visit_rate = 0.0
+
+    # Follows are the primary goal; profile visits are a useful intermediate signal.
     return (
-        metrics.get("views", 0) / 100.0
-        + metrics.get("comments", 0) * 2.0
-        + metrics.get("shares", 0) * 3.0
-        + metrics.get("follows", 0) * 5.0
-        + metrics.get("likes", 0) * 0.25
-        + metrics.get("averageTimeWatched", 0) * 2.0
+        follow_rate * 12.0
+        + profile_visit_rate * 3.0
+        + share_rate * 2.5
+        + comment_rate * 1.5
+        + like_rate * 0.5
+        + min(avg_watch, 60.0) * 0.15
     )
 
 
@@ -285,7 +310,9 @@ def category_learning_guidance():
     return (
         f"CATEGORY PERFORMANCE: {category_text}\n"
         f"FORMAT PERFORMANCE: {detail}\n"
-        "Treat these as early signals, not proof. Keep exploring formats and avoid repeating plots."
+        "Treat these as early signals, not proof. Prioritize formats that generate follows per 1,000 views, then profile visits, shares, comments, and watch time. "
+        "If follower or profile-view metrics are unavailable, do not pretend they were measured; use engagement and retention as temporary proxies. "
+        "Keep exploring formats and avoid repeating plots."
     )
 
 
@@ -352,9 +379,22 @@ def sync_buffer_analytics(channel_id=None):
                 value = item.get("value")
                 if name and value is not None:
                     try:
-                        metrics[str(name)] = float(value)
+                        numeric_value = float(value)
                     except (TypeError, ValueError):
                         continue
+                    raw_name = re.sub(r"[^a-z0-9]", "", str(name).lower())
+                    aliases = {
+                        "view": "views", "views": "views", "videoviews": "views",
+                        "like": "likes", "likes": "likes",
+                        "comment": "comments", "comments": "comments",
+                        "share": "shares", "shares": "shares",
+                        "follow": "follows", "follows": "follows",
+                        "newfollowers": "follows", "followersgained": "follows",
+                        "profileviews": "profile_views", "profileview": "profile_views",
+                        "averagetimewatched": "averageTimeWatched",
+                        "averagesecondswatched": "averageTimeWatched",
+                    }
+                    metrics[aliases.get(raw_name, str(name))] = numeric_value
             if metrics:
                 data["posts"][post_id]["metrics"] = metrics
                 data["posts"][post_id]["metrics_updated_at"] = post.get("metricsUpdatedAt")
@@ -528,6 +568,8 @@ REQUIREMENTS:
 - Sound like a believable Reddit user, with realistic dialogue and specific details.
 - Include a conflict where both sides have understandable feelings.
 - Build toward a difficult decision or confrontation and end by asking whether the narrator was wrong.
+- After the verdict question, add one short, natural final line inviting viewers to follow Verdict Vault for more daily dilemmas and verdicts. Do not sound desperate or repeat the same exact wording every time.
+- The follow invitation must be the final spoken line, and the story itself must still feel complete.
 - Be between {MIN_WORDS} and {MAX_WORDS} words.
 - Suitable for a general audience. No graphic violence, sexual content, slurs, hate, self-harm, dangerous instructions, or cruelty toward children or animals.
 - Do not claim to copy a real Reddit user. Do not include a title, explanation, commentary, or say the story is fictional.
@@ -904,62 +946,22 @@ def create_ass_from_alignment(word_segments, duration, output_ass):
 
 def make_video(story, audio_file, output_file):
     global LAST_BACKGROUND_METADATA
-    log("Preparing video and synchronized captions...")
+    log("Preparing video, multi-clip background sequence, story card, and synchronized captions...")
     word_segments, duration = align_story_to_audio(story, audio_file)
-
     subtitle_file = output_file.with_suffix(".ass")
     create_ass_from_alignment(word_segments, duration, subtitle_file)
 
-    subtitle_path = str(subtitle_file.resolve()).replace("\\", "/")
-    subtitle_path = subtitle_path.replace(":", r"\:")
-    # Escape apostrophes for FFmpeg's subtitles filter argument.
-    subtitle_path = subtitle_path.replace("'", r"\'")
-
-    selected_background, LAST_BACKGROUND_METADATA = choose_background(story, BACKGROUND_VIDEO)
-    log(f"Background selection: {LAST_BACKGROUND_METADATA.get('selection_status')} ({LAST_BACKGROUND_METADATA.get('clip_id')})")
-
-    if selected_background and selected_background.exists():
-        video_input = ["-stream_loop", "-1", "-i", selected_background]
-        video_filter = (
-            f"scale={VIDEO_WIDTH}:{VIDEO_HEIGHT}:force_original_aspect_ratio=increase,"
-            f"crop={VIDEO_WIDTH}:{VIDEO_HEIGHT},"
-            "eq=brightness=-0.20:saturation=0.85,"
-            f"subtitles='{subtitle_path}'"
+    selected_clips, LAST_BACKGROUND_METADATA = choose_backgrounds(
+        story, BACKGROUND_VIDEO, count=5
+    )
+    log(f"Selected {len(selected_clips)} approved background clip(s).")
+    if not selected_clips:
+        raise RuntimeError(
+            "No approved background footage found. Add rights-cleared clips to footage_library.json."
         )
-    else:
-        log("Background video not found. Using dark background.")
-        video_input = [
-            "-f", "lavfi", "-i",
-            f"color=c=0x111111:s={VIDEO_WIDTH}x{VIDEO_HEIGHT}:r={VIDEO_FPS}"
-        ]
-        video_filter = f"subtitles='{subtitle_path}'"
-
-    command = [
-        "ffmpeg", "-y",
-        *video_input,
-        "-i", audio_file,
-        "-vf", video_filter,
-        "-map", "0:v:0",
-        "-map", "1:a:0",
-        "-t", str(duration),
-        "-r", str(VIDEO_FPS),
-        "-c:v", "libx264",
-        "-preset", "medium",
-        "-crf", "22",
-        "-pix_fmt", "yuv420p",
-        "-c:a", "aac",
-        "-b:a", "192k",
-        "-movflags", "+faststart",
-        output_file
-    ]
-
-    log("Rendering vertical video...")
-    run_command(command)
-
-    if not output_file.exists() or output_file.stat().st_size == 0:
-        raise RuntimeError("FFmpeg did not create the video.")
-    log(f"Video created: {output_file.name}")
-    return output_file
+    result = render_video(story, audio_file, subtitle_file, output_file, selected_clips)
+    log(f"Video created: {result.name}")
+    return result
 
 
 # ============================================================
