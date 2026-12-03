@@ -249,3 +249,27 @@ def choose_background(story: str, fallback_path: Path | None = None):
             "license": "legacy asset; provenance not verified by footage registry",
         }
     return None, {"clip_id": None, "selection_status": "no_approved_footage"}
+
+
+def choose_backgrounds(story: str, fallback_path: Path | None = None, count: int = 5):
+    """Return several distinct approved clips; never silently approve unknown assets."""
+    chosen = []
+    metadata = []
+    excluded = set()
+    for _ in range(max(1, min(int(count), 8))):
+        path, info = choose_background(story, fallback_path=None)
+        if not path:
+            break
+        clip_id = info.get("clip_id")
+        if clip_id in excluded:
+            break
+        excluded.add(clip_id)
+        chosen.append(path)
+        metadata.append(info)
+    # The legacy fallback is only used if the permission-checked registry has no clips.
+    if not chosen and fallback_path and Path(fallback_path).is_file():
+        chosen = [Path(fallback_path)]
+        metadata = [{"clip_id": "legacy-default-background",
+                     "selection_status": "legacy_fallback",
+                     "license": "legacy asset; provenance not verified"}]
+    return chosen, metadata
