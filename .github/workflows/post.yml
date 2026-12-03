@@ -47,7 +47,7 @@ jobs:
 
       - name: Test Python syntax
         run: |
-          python -m py_compile aita.py footage_engine.py
+          python -m py_compile aita.py footage_engine.py video_engine.py
 
       - name: Run video generator
         run: |
