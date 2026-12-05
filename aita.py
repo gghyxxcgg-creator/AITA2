@@ -968,22 +968,57 @@ def make_video(story, audio_file, output_file):
 # CLOUDINARY
 # ============================================================
 
+def _compress_for_cloudinary(source_file, target_file, width=1080, crf=28):
+    """Create a smaller H.264/AAC upload copy while preserving vertical video."""
+    command = [
+        "ffmpeg", "-y", "-i", str(source_file),
+        "-vf", f"scale={width}:-2:force_original_aspect_ratio=decrease,pad={width}:{int(width*16/9)}:(ow-iw)/2:(oh-ih)/2",
+        "-c:v", "libx264", "-preset", "veryfast", "-crf", str(crf),
+        "-maxrate", "2500k" if width >= 1080 else "1400k",
+        "-bufsize", "5000k" if width >= 1080 else "2800k",
+        "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k",
+        "-movflags", "+faststart", str(target_file)
+    ]
+    run_command(command)
+    if not target_file.is_file() or target_file.stat().st_size == 0:
+        raise RuntimeError("FFmpeg did not create a compressed Cloudinary upload copy.")
+    return target_file
+
+
 def upload_cloudinary(video_file):
     cloud_name = os.getenv("CLOUDINARY_CLOUD_NAME")
     upload_preset = os.getenv("CLOUDINARY_UPLOAD_PRESET")
     if not cloud_name or not upload_preset:
         raise RuntimeError("CLOUDINARY_CLOUD_NAME or CLOUDINARY_UPLOAD_PRESET is missing.")
 
-    log("Uploading video to Cloudinary...")
+    video_file = Path(video_file)
+    original_size = video_file.stat().st_size
+    log(f"Uploading video to Cloudinary ({original_size / (1024 * 1024):.1f} MB)...")
     url = f"https://api.cloudinary.com/v1_1/{cloud_name}/video/upload"
+    upload_file = video_file
+    compressed_file = video_file.with_name(video_file.stem + "_cloudinary_upload.mp4")
 
-    with open(video_file, "rb") as file:
-        response = requests.post(
-            url,
-            data={"upload_preset": upload_preset},
-            files={"file": (video_file.name, file, "video/mp4")},
-            timeout=300
-        )
+    def send_upload(path):
+        with open(path, "rb") as file:
+            return requests.post(
+                url,
+                data={"upload_preset": upload_preset},
+                files={"file": (path.name, file, "video/mp4")},
+                timeout=300
+            )
+
+    response = send_upload(upload_file)
+    if response.status_code == 413:
+        log("Cloudinary rejected the original file with HTTP 413; compressing and retrying at 1080p...")
+        _compress_for_cloudinary(video_file, compressed_file, width=1080, crf=28)
+        log(f"Compressed upload copy: {compressed_file.stat().st_size / (1024 * 1024):.1f} MB.")
+        response = send_upload(compressed_file)
+
+    if response.status_code == 413:
+        log("Cloudinary still rejected the 1080p copy; creating a smaller 720p upload copy...")
+        _compress_for_cloudinary(video_file, compressed_file, width=720, crf=30)
+        log(f"720p upload copy: {compressed_file.stat().st_size / (1024 * 1024):.1f} MB.")
+        response = send_upload(compressed_file)
 
     if response.status_code not in (200, 201):
         raise RuntimeError(f"Cloudinary error {response.status_code}: {response.text[:2000]}")
