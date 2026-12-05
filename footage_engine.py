@@ -22,14 +22,16 @@ CACHE_DIR = Path(os.getenv("FOOTAGE_CACHE_DIR", str(ROOT / ".footage_cache")))
 VIDEO_EXTENSIONS = {".mp4", ".mov", ".m4v", ".webm", ".ogv"}
 MAX_DOWNLOAD_BYTES = int(os.getenv("FOOTAGE_MAX_DOWNLOAD_MB", "500")) * 1024 * 1024
 COMMONS_API = "https://commons.wikimedia.org/w/api.php"
+# Broad satisfying-footage searches; Wikimedia searches file pages, so avoid
+# relying on the literal "filetype:video" token.
 ASMR_SEARCH_TERMS = (
-    "filetype:video rain falling",
-    "filetype:video ocean waves",
-    "filetype:video flowing water stream",
-    "filetype:video fireplace fire",
-    "filetype:video forest wind trees",
-    "filetype:video satisfying close up texture",
-    "filetype:video clouds slow motion",
+    "woodworking", "carpentry", "pottery wheel", "ceramic making",
+    "cake decorating", "baking preparation", "food preparation",
+    "vegetable cutting", "soap cutting", "pressure washing",
+    "snow plowing", "snow removal", "metalworking", "blacksmithing",
+    "glass blowing", "factory machinery", "industrial production",
+    "waterfall", "ocean waves", "rain falling", "fireplace",
+    "satisfying cleaning", "sanding wood", "lathe turning",
 )
 
 
@@ -139,6 +141,7 @@ def _commons_candidates(category, limit=18):
     random.shuffle(terms)
     found = []
     seen = set(known)
+    print(f"[FOOTAGE] Searching Wikimedia Commons across {len(terms)} satisfying-footage categories...")
     for query in terms:
         try:
             response = requests.get(COMMONS_API, params={
@@ -151,6 +154,7 @@ def _commons_candidates(category, limit=18):
         except Exception as exc:
             print(f"[FOOTAGE] Commons search failed for '{query}': {exc}")
             continue
+        print(f"[FOOTAGE] Search '{query}' returned {len(pages)} file result(s).")
         for page in pages.values():
             info = (page.get("imageinfo") or [{}])[0]
             url = info.get("url", "")
@@ -186,6 +190,7 @@ def _commons_candidates(category, limit=18):
             seen.add(page_url)
             if len(found) >= limit:
                 return found
+    print(f"[FOOTAGE] Commons discovery produced {len(found)} license-eligible video candidate(s).")
     return found
 
 
