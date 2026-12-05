@@ -118,8 +118,9 @@ def _download_authorized(clip):
             return None
         temp.replace(target)
         return target
-    except Exception:
+    except Exception as exc:
         temp.unlink(missing_ok=True)
+        print(f"[FOOTAGE] Download failed for {clip.get('clip_id')}: {type(exc).__name__}: {exc}")
         return None
 
 
@@ -227,14 +228,19 @@ def choose_background(story: str, fallback_path: Path | None = None, exclude_cli
         return results
 
     candidates = available_clips()
-    if not candidates:
-        discovered = _commons_candidates(category, limit=18)
+    # Keep growing the library until there is a healthy pool. Previously discovery
+    # ran only when the registry was completely empty, so a tiny pool stayed tiny.
+    if len(candidates) < 5:
+        discovered = _commons_candidates(category, limit=24)
         if discovered:
             known_ids = {str(c.get("clip_id")) for c in data.get("clips", []) if isinstance(c, dict)}
-            data.setdefault("clips", []).extend(c for c in discovered if c.get("clip_id") not in known_ids)
-            LIBRARY_FILE.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
-            print(f"[FOOTAGE] Discovered {len(discovered)} openly licensed Commons video candidates; validating downloads...")
+            additions = [c for c in discovered if c.get("clip_id") not in known_ids]
+            data.setdefault("clips", []).extend(additions)
+            if additions:
+                LIBRARY_FILE.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
+                print(f"[FOOTAGE] Added {len(additions)} new licensed Commons candidates; validating downloads...")
             candidates = available_clips()
+            print(f"[FOOTAGE] {len(candidates)} downloadable approved clip(s) available after discovery.")
 
     if candidates:
         clip, path = min(candidates, key=lambda pair: (int(pair[0].get("usage_count", 0)), random.random()))
@@ -252,12 +258,8 @@ def choose_background(story: str, fallback_path: Path | None = None, exclude_cli
         return path, metadata
 
     print("[FOOTAGE] No usable licensed video was found after checking the registry and Commons search results.")
-    if fallback_path and fallback_path.is_file():
-        print("[FOOTAGE] Using legacy fallback video; its provenance must be verified before monetized use.")
-        return fallback_path, {
-            "clip_id": "legacy-default-background", "selection_status": "legacy_fallback",
-            "source_url": None, "license": "legacy asset; provenance not verified by footage registry",
-        }
+    # Never silently fall back to the old bundled gameplay clip: that caused
+    # every post to reuse the same background when licensed downloads failed.
     return None, {"clip_id": None, "selection_status": "no_approved_footage"}
 
 
@@ -274,10 +276,6 @@ def choose_backgrounds(story: str, fallback_path: Path | None = None, count: int
         excluded.add(clip_id)
         chosen.append(path)
         metadata.append(info)
-    if not chosen and fallback_path and Path(fallback_path).is_file():
-        chosen = [Path(fallback_path)]
-        metadata = [{"clip_id": "legacy-default-background", "selection_status": "legacy_fallback",
-                     "license": "legacy asset; provenance not verified"}]
-    print(f"[FOOTAGE] Returning {len(chosen)} distinct background clip(s).")
+    print(f"[FOOTAGE] Returning {len(chosen)} distinct approved background clip(s).")
     return chosen, metadata
 
