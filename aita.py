@@ -41,8 +41,8 @@ VIDEO_WIDTH = 1080
 VIDEO_HEIGHT = 1920
 VIDEO_FPS = 30
 
-MIN_WORDS = 180
-MAX_WORDS = 260
+MIN_WORDS = 330
+MAX_WORDS = 500
 MAX_STORY_ATTEMPTS = 8
 
 CAPTION_WORDS = 4
@@ -672,7 +672,7 @@ STORY:
 """
     for attempt in range(1, 3):
         try:
-            result = ask_groq(prompt, temperature=0, max_tokens=30).strip().upper()
+            result = ask_groq(prompt, temperature=0, max_tokens=160).strip().upper()
             log(f"Safety check response: {result!r}")
             if result == "OK":
                 APPROVED_STORY_CACHE.add(fingerprint)
