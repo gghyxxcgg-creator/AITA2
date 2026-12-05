@@ -1,6 +1,7 @@
 """Verdict Vault 4.0 multi-clip vertical renderer."""
 from __future__ import annotations
 import math
+import re
 import subprocess
 from pathlib import Path
 
