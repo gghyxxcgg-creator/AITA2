@@ -22,6 +22,10 @@ CACHE_DIR = Path(os.getenv("FOOTAGE_CACHE_DIR", str(ROOT / ".footage_cache")))
 VIDEO_EXTENSIONS = {".mp4", ".mov", ".m4v", ".webm", ".ogv"}
 MAX_DOWNLOAD_BYTES = int(os.getenv("FOOTAGE_MAX_DOWNLOAD_MB", "500")) * 1024 * 1024
 COMMONS_API = "https://commons.wikimedia.org/w/api.php"
+COMMONS_USER_AGENT = (
+    "VerdictVault/4.1 (licensed background footage downloader; "
+    "https://github.com/gghyxxcgg-creator/AITA2)"
+)
 # Broad satisfying-footage searches; Wikimedia searches file pages, so avoid
 # relying on the literal "filetype:video" token.
 ASMR_SEARCH_TERMS = (
@@ -97,7 +101,16 @@ def _download_authorized(clip):
         return target
     temp = target.with_suffix(target.suffix + ".part")
     try:
-        with requests.get(url, stream=True, timeout=(15, 120), allow_redirects=True) as response:
+        with requests.get(
+            url,
+            stream=True,
+            timeout=(15, 120),
+            allow_redirects=True,
+            headers={
+                "User-Agent": COMMONS_USER_AGENT,
+                "Referer": "https://commons.wikimedia.org/",
+            },
+        ) as response:
             response.raise_for_status()
             final = urlparse(response.url)
             if final.scheme != "https":
@@ -144,16 +157,45 @@ def _commons_candidates(category, limit=18):
     seen = set(known)
     print(f"[FOOTAGE] Searching Wikimedia Commons across {len(terms)} satisfying-footage categories...")
     for query in terms:
-        try:
-            response = requests.get(COMMONS_API, params={
-                "action": "query", "format": "json", "generator": "search",
-                "gsrsearch": query, "gsrnamespace": 6, "gsrlimit": 30,
-                "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime",
-            }, headers={"User-Agent": "VerdictVault/4.0 (automated licensed background sourcing; contact: creator)"}, timeout=30)
-            response.raise_for_status()
-            pages = response.json().get("query", {}).get("pages", {})
-        except Exception as exc:
-            print(f"[FOOTAGE] Commons search failed for '{query}': {exc}")
+        params = {
+            "action": "query", "format": "json", "generator": "search",
+            "gsrsearch": query, "gsrnamespace": 6, "gsrlimit": 30,
+            "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime",
+        }
+        pages = None
+        for attempt in range(4):
+            try:
+                response = requests.get(
+                    COMMONS_API,
+                    params=params,
+                    headers={"User-Agent": COMMONS_USER_AGENT},
+                    timeout=30,
+                )
+                if response.status_code in (429, 500, 502, 503, 504):
+                    if attempt < 3:
+                        retry_after = response.headers.get("Retry-After", "")
+                        try:
+                            delay = max(float(retry_after), 2 ** attempt)
+                        except (TypeError, ValueError):
+                            delay = 2 ** attempt
+                        delay = min(delay, 30)
+                        print(
+                            f"[FOOTAGE] Commons throttled '{query}' "
+                            f"(HTTP {response.status_code}); retrying in {delay:.0f}s."
+                        )
+                        time.sleep(delay)
+                        continue
+                response.raise_for_status()
+                pages = response.json().get("query", {}).get("pages", {})
+                break
+            except requests.RequestException as exc:
+                if attempt == 3:
+                    print(f"[FOOTAGE] Commons search failed for '{query}': {exc}")
+                else:
+                    time.sleep(2 ** attempt)
+        # Keep discovery below Wikimedia's request-rate limits.
+        time.sleep(1.0)
+        if pages is None:
             continue
         print(f"[FOOTAGE] Search '{query}' returned {len(pages)} file result(s).")
         for page in pages.values():
