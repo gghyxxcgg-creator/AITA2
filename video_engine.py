@@ -77,9 +77,13 @@ def render_video(story, audio_file, subtitle_file, output_file, clips):
         f"subtitles='{sub_path}'[outv]"
     )
     filter_complex = ";".join(filters)
+    # Each background clip contributes one FFmpeg input and one video label.
+    # The narration WAV is appended after those clips, so its input index is
+    # the number of labels (not len(inputs) divided by the argument count).
+    narration_input_index = len(labels)
     cmd = ["ffmpeg", "-y", *inputs, "-i", str(audio_file),
            "-filter_complex", filter_complex,
-           "-map", "[outv]", "-map", f"{len(inputs)//3}:a:0",
+           "-map", "[outv]", "-map", f"{narration_input_index}:a:0",
            "-t", f"{duration:.3f}", "-r", str(FPS),
            "-c:v", "libx264", "-preset", "medium", "-crf", "22",
            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
