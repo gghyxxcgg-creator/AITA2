@@ -45,7 +45,7 @@ def render_video(story, audio_file, subtitle_file, output_file, clips):
         label = f"v{i}"
         filters.append(
             f"[{i}:v]scale={WIDTH}:{HEIGHT}:force_original_aspect_ratio=increase,"
-            f"crop={WIDTH}:{HEIGHT},fps={FPS},trim=duration={part:.3f},"
+            f"crop={WIDTH}:{HEIGHT},setsar=1,fps={FPS},trim=duration={part:.3f},"
             f"setpts=PTS-STARTPTS[{label}]"
         )
         labels.append(f"[{label}]")
@@ -56,7 +56,7 @@ def render_video(story, audio_file, subtitle_file, output_file, clips):
         inputs += ["-stream_loop", "-1", "-i", str(clips[-1])]
         filters.append(
             f"[{i}:v]scale={WIDTH}:{HEIGHT}:force_original_aspect_ratio=increase,"
-            f"crop={WIDTH}:{HEIGHT},fps={FPS},trim=duration={remaining:.3f},"
+            f"crop={WIDTH}:{HEIGHT},setsar=1,fps={FPS},trim=duration={remaining:.3f},"
             f"setpts=PTS-STARTPTS[v{i}]"
         )
         labels.append(f"[v{i}]")
