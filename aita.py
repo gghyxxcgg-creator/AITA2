@@ -1120,9 +1120,22 @@ def post_to_buffer(video_url, story, background_metadata=None):
         "Am I the jerk? Let me know what you think. "
         "#aita #redditstories #storytime #reddit"
     )
-    credit_line = (background_metadata or {}).get("credit_line")
-    if credit_line:
-        caption += "\nBackground footage: " + str(credit_line)
+    # choose_backgrounds returns a list of metadata dictionaries (one per clip).
+    # Accept a single dictionary too, for compatibility with older callers.
+    if isinstance(background_metadata, dict):
+        background_items = [background_metadata]
+    elif isinstance(background_metadata, list):
+        background_items = [item for item in background_metadata if isinstance(item, dict)]
+    else:
+        background_items = []
+
+    credit_lines = list(dict.fromkeys(
+        str(item.get("credit_line")).strip()
+        for item in background_items
+        if item.get("credit_line")
+    ))
+    if credit_lines:
+        caption += "\nBackground footage: " + " | ".join(credit_lines)
 
     if POST_LIVE:
         log("POST_LIVE is yes. Adding post to Buffer queue.")
