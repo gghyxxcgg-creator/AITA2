@@ -3,6 +3,7 @@ from __future__ import annotations
 import math
 import re
 import subprocess
+import textwrap
 from pathlib import Path
 
 WIDTH, HEIGHT, FPS = 1080, 1920, 30
@@ -61,19 +62,26 @@ def render_video(story, audio_file, subtitle_file, output_file, clips):
         )
         labels.append(f"[v{i}]")
     filters.append("".join(labels) + f"concat=n={len(labels)}:v=1:a=0[base]")
-    # The top card uses the first 180 words at most, keeping the visual readable.
-    words = re.findall(r"\S+", story)
-    card = " ".join(words[:34])
-    card = card.replace("\\", "").replace(":", "\\:").replace("'", "\\'").replace("%", "\\%")
+    # Keep the opening hook in a compact, manually wrapped card.
+    # FFmpeg drawtext does not reliably wrap long text by itself.
+    words = re.findall(r"\\S+", story)
+    hook_words = words[:26]
+    hook = " ".join(hook_words)
+    if len(words) > len(hook_words):
+        hook += "…"
+    card_lines = textwrap.wrap(hook, width=39, break_long_words=True, break_on_hyphens=False)[:4]
+    card = "\\n".join(card_lines)
+    card = card.replace("\\\\", "").replace(":", "\\\\:").replace("'", "\\\\'").replace("%", "\\\\%")
     card_file = output_file.with_suffix(".card.txt")
     card_file.write_text(card, encoding="utf-8")
-    card_path = str(card_file.resolve()).replace("\\", "/").replace(":", r"\:")
-    sub_path = str(subtitle_file.resolve()).replace("\\", "/").replace(":", r"\:")
+    card_path = str(card_file.resolve()).replace("\\\\", "/").replace(":", r"\\:")
+    sub_path = str(subtitle_file.resolve()).replace("\\\\", "/").replace(":", r"\\:")
+    card_height = 120 + len(card_lines) * 58
     filters.append(
-        "[base]drawbox=x=42:y=70:w=996:h=510:color=black@0.82:t=fill,"
+        f"[base]drawbox=x=48:y=70:w=984:h={card_height}:color=black@0.78:t=fill,"
         f"drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:"
-        f"textfile='{card_path}':fontcolor=white:fontsize=34:line_spacing=12:"
-        f"x=76:y=105:box=0,"
+        f"textfile='{card_path}':fontcolor=white:fontsize=42:line_spacing=14:"
+        f"x=82:y=112:box=0,"
         f"subtitles='{sub_path}'[outv]"
     )
     filter_complex = ";".join(filters)
