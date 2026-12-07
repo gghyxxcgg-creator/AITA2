@@ -22,7 +22,7 @@ jobs:
       BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
       CLOUDINARY_CLOUD_NAME: ${{ secrets.CLOUDINARY_CLOUD_NAME }}
       CLOUDINARY_UPLOAD_PRESET: ${{ secrets.CLOUDINARY_UPLOAD_PRESET }}
-      POST_LIVE: "no"
+      POST_LIVE: "yes"
       GROQ_MODEL: openai/gpt-oss-120b
 
     steps:
