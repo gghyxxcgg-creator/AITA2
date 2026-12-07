@@ -273,11 +273,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 0,
+      "usage_count": 1,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Ocean surface waves 06.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_06.ogv",
       "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "source_title": "File:Ocean surface waves 06.ogv"
+      "source_title": "File:Ocean surface waves 06.ogv",
+      "last_used_at": 1796679409
     },
     {
       "clip_id": "commons-92787577",
@@ -397,11 +398,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 0,
+      "usage_count": 1,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Ocean surface waves 10.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_10.ogv",
       "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "source_title": "File:Ocean surface waves 10.ogv"
+      "source_title": "File:Ocean surface waves 10.ogv",
+      "last_used_at": 1796679409
     },
     {
       "clip_id": "commons-202887352",
@@ -428,11 +430,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 0,
+      "usage_count": 1,
       "provider": "Wikimedia Commons",
       "credit_line": "Jan Kranendonk (https://www.jankranendonk.nl), \"Waves at Hikkaduwa beach, Sri Lanka.webm\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Waves_at_Hikkaduwa_beach,_Sri_Lanka.webm",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source_title": "File:Waves at Hikkaduwa beach, Sri Lanka.webm"
+      "source_title": "File:Waves at Hikkaduwa beach, Sri Lanka.webm",
+      "last_used_at": 1796679409
     },
     {
       "clip_id": "commons-83498413",
@@ -459,11 +462,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 0,
+      "usage_count": 1,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Carpentry 02.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_02.ogv",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source_title": "File:Carpentry 02.ogv"
+      "source_title": "File:Carpentry 02.ogv",
+      "last_used_at": 1796679409
     },
     {
       "clip_id": "commons-83498412",
@@ -614,11 +618,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 0,
+      "usage_count": 1,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Carpentry 08.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_08.ogv",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source_title": "File:Carpentry 08.ogv"
+      "source_title": "File:Carpentry 08.ogv",
+      "last_used_at": 1796679410
     },
     {
       "clip_id": "commons-128970520",
@@ -872,6 +877,6 @@
     }
   ],
   "instructions": "Add only footage with explicit written permission covering TikTok and the intended monetization. See FOOTAGE_LIBRARY.md.",
-  "last_selected_clip_id": "commons-154789213",
-  "last_selection_at": 1796649132
+  "last_selected_clip_id": "commons-83498427",
+  "last_selection_at": 1796679410
 }

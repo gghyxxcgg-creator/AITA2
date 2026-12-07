@@ -99,7 +99,16 @@
       "quality_score": 9.0,
       "word_count": 467,
       "published_recorded_at": 1796649302,
-      "metrics": {},
+      "metrics": {
+        "reactions": 0.0,
+        "comments": 0.0,
+        "engagementRate": 0.0,
+        "views": 0.0,
+        "shares": 0.0,
+        "reach": 0.0,
+        "totalTimeWatched": 0.0,
+        "averageTimeWatched": 0.0
+      },
       "background": [
         {
           "clip_id": "commons-137140549",
@@ -212,6 +221,135 @@
           "credit_line": "ObserveOwl, \"Pressure washing screamer.webm\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Pressure_washing_screamer.webm",
           "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
           "source_title": "File:Pressure washing screamer.webm",
+          "selection_status": "open_license_registry"
+        }
+      ],
+      "metrics_updated_at": "2026-12-07T13:15:02.280Z"
+    },
+    "6b172807cb9b844d87ddcd80": {
+      "story": "Am I the jerk  \n\"You can't just take the car without asking?\" Maya shouted as she slammed the kitchen door, the sound echoing off our tiny two‑bedroom walk‑up in Queens.  \n\nI've been living with Maya for a year now. I work nights as a paramedic, sleeping most of the day, while she does a daytime graduate program in social work and works part‑time at a coffee shop. Our schedules barely overlap, but we’ve managed to keep the peace—most of the time.\n\nTwo weeks ago I finally saved up enough for a decent used Subaru. I bought it on a Saturday, paid cash, and drove it home, thrilled to finally have reliable transport for night shifts. I left the keys on the kitchen counter, figuring I'd grab them before my morning coffee runs.\n\nYesterday Maya came home from a 12‑hour shift, exhausted, and announced she needed to drive her mom to a specialist appointment across town the next morning. \"My mom's got a new doctor, and the only thing that works is the 8 a.m. slot,\" she explained, eyes pleading. \"I don’t have a car, and the bus is a nightmare at that hour. Can I borrow yours just for a few hours? I’ll fill up the tank.\"\n\nI hesitated. My car is my lifeline; without it I can't get to the hospital on time, and I’ve already logged overtime to cover the loan payment. I told her, \"I need it for my shift on Friday night. If I don’t have it, I’m stuck on the bus and could be late getting to the ER.\" Maya's shoulders slumped, and she said, \"I understand, but my mom really needs this. I’ve tried everything else.\"\n\nWe argued a bit. I pointed out that I’ve always let her use my spare bedroom when she needed space for her thesis, and that I’ve never asked for rent help. She reminded me of the countless times I’ve covered her coffee runs when she was short on cash, and that she’s been a solid friend for years. Both of us felt justified.\n\nThe next morning I woke up to a text: \"Maya just left a note on the fridge. She's staying at a friend’s tonight. My mom’s appointment is cancelled, but I’m really upset. You could’ve helped.\" I felt guilty, but also relieved that I wouldn’t have to risk missing my shift.\n\nNow Maya hasn’t spoken to me in three days, and the apartment feels tense. I’ve tried to apologize, saying I understand her frustration, but I still need the car for work. She says I’m being selfish, that I value my job over family, and she’s considering moving out. I’m torn—my career depends on that car, but I also don’t want to lose a roommate and friend who’s been there for me through night shifts and late‑night study sessions.\n\nAITA for refusing to lend my car to Maya when her mom needed it, even though I knew I’d be in trouble without it?  \n\nFollow Verdict Vault for more daily dilemmas and verdicts.",
+      "category": "money",
+      "hook_style": "dialogue_open",
+      "structure": "delayed_reveal",
+      "length_bucket": "long",
+      "quality_score": 7.0,
+      "word_count": 538,
+      "published_recorded_at": 1796679687,
+      "metrics": {},
+      "background": [
+        {
+          "clip_id": "commons-83498413",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Carpentry_02.ogv",
+          "license": "CC BY-SA 4.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Carpentry_02.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 1,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Carpentry 02.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_02.ogv",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_title": "File:Carpentry 02.ogv",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-92787571",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_06.ogv",
+          "license": "CC0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_06.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 1,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Ocean surface waves 06.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_06.ogv",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source_title": "File:Ocean surface waves 06.ogv",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-92787583",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_10.ogv",
+          "license": "CC0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_10.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 1,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Ocean surface waves 10.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_10.ogv",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source_title": "File:Ocean surface waves 10.ogv",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-202887352",
+          "creator": "Jan Kranendonk (https://www.jankranendonk.nl)",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Waves_at_Hikkaduwa_beach,_Sri_Lanka.webm",
+          "license": "CC BY-SA 4.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Waves_at_Hikkaduwa_beach,_Sri_Lanka.webm",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 1,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Jan Kranendonk (https://www.jankranendonk.nl), \"Waves at Hikkaduwa beach, Sri Lanka.webm\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Waves_at_Hikkaduwa_beach,_Sri_Lanka.webm",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_title": "File:Waves at Hikkaduwa beach, Sri Lanka.webm",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-83498427",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Carpentry_08.ogv",
+          "license": "CC BY-SA 4.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Carpentry_08.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 1,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Carpentry 08.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_08.ogv",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_title": "File:Carpentry 08.ogv",
           "selection_status": "open_license_registry"
         }
       ]
