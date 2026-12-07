@@ -64,18 +64,18 @@ def render_video(story, audio_file, subtitle_file, output_file, clips):
     filters.append("".join(labels) + f"concat=n={len(labels)}:v=1:a=0[base]")
     # Keep the opening hook in a compact, manually wrapped card.
     # FFmpeg drawtext does not reliably wrap long text by itself.
-    words = re.findall(r"\\S+", story)
+    words = re.findall(r"\S+", story)
     hook_words = words[:26]
     hook = " ".join(hook_words)
     if len(words) > len(hook_words):
         hook += "…"
     card_lines = textwrap.wrap(hook, width=39, break_long_words=True, break_on_hyphens=False)[:4]
-    card = "\\n".join(card_lines)
-    card = card.replace("\\\\", "").replace(":", "\\\\:").replace("'", "\\\\'").replace("%", "\\\\%")
+    card = "\n".join(card_lines)
+    card = card.replace("\\", "").replace(":", "\\:").replace("'", "\\'").replace("%", "\\%")
     card_file = output_file.with_suffix(".card.txt")
     card_file.write_text(card, encoding="utf-8")
-    card_path = str(card_file.resolve()).replace("\\\\", "/").replace(":", r"\\:")
-    sub_path = str(subtitle_file.resolve()).replace("\\\\", "/").replace(":", r"\\:")
+    card_path = str(card_file.resolve()).replace("\\", "/").replace(":", r"\:")
+    sub_path = str(subtitle_file.resolve()).replace("\\", "/").replace(":", r"\:")
     card_height = 120 + len(card_lines) * 58
     filters.append(
         f"[base]drawbox=x=48:y=70:w=984:h={card_height}:color=black@0.78:t=fill,"
