@@ -55,11 +55,12 @@
         "ambient",
         "commons"
       ],
-      "usage_count": 0,
+      "usage_count": 1,
       "provider": "Wikimedia Commons",
       "credit_line": "Kingdivine, \"A cloudy sky during a rain fall in Abuja.webm\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:A_cloudy_sky_during_a_rain_fall_in_Abuja.webm",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source_title": "File:A cloudy sky during a rain fall in Abuja.webm"
+      "source_title": "File:A cloudy sky during a rain fall in Abuja.webm",
+      "last_used_at": 1796649132
     },
     {
       "clip_id": "commons-90145499",
@@ -115,12 +116,762 @@
         "ambient",
         "commons"
       ],
-      "usage_count": 0,
+      "usage_count": 1,
       "provider": "Wikimedia Commons",
       "credit_line": "Oliversamson1, \"Flowing stream with rippling water in Bidibidi Refugee Settlement Zone 1, Uganda.webm\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Flowing_stream_with_rippling_water_in_Bidibidi_Refugee_Settlement_Zone_1,_Uganda.webm",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source_title": "File:Flowing stream with rippling water in Bidibidi Refugee Settlement Zone 1, Uganda.webm"
+      "source_title": "File:Flowing stream with rippling water in Bidibidi Refugee Settlement Zone 1, Uganda.webm",
+      "last_used_at": 1796649132
+    },
+    {
+      "clip_id": "commons-92787549",
+      "creator": "Mostafameraji",
+      "rights_holder": "Mostafameraji",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_02.ogv",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Ocean_surface_waves_02.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_path": null,
+      "license": "CC0",
+      "permission_granted": true,
+      "permission_reference": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_02.ogv",
+      "permission_expires_at": null,
+      "permitted_platforms": [
+        "tiktok",
+        "all_social"
+      ],
+      "categories": [
+        "general",
+        "relationship"
+      ],
+      "tags": [
+        "asmr",
+        "ambient",
+        "commons",
+        "auto_sourced"
+      ],
+      "usage_count": 0,
+      "provider": "Wikimedia Commons",
+      "credit_line": "Mostafameraji, \"Ocean surface waves 02.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_02.ogv",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source_title": "File:Ocean surface waves 02.ogv"
+    },
+    {
+      "clip_id": "commons-92787550",
+      "creator": "Mostafameraji",
+      "rights_holder": "Mostafameraji",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_03.ogv",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Ocean_surface_waves_03.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_path": null,
+      "license": "CC0",
+      "permission_granted": true,
+      "permission_reference": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_03.ogv",
+      "permission_expires_at": null,
+      "permitted_platforms": [
+        "tiktok",
+        "all_social"
+      ],
+      "categories": [
+        "general",
+        "relationship"
+      ],
+      "tags": [
+        "asmr",
+        "ambient",
+        "commons",
+        "auto_sourced"
+      ],
+      "usage_count": 0,
+      "provider": "Wikimedia Commons",
+      "credit_line": "Mostafameraji, \"Ocean surface waves 03.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_03.ogv",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source_title": "File:Ocean surface waves 03.ogv"
+    },
+    {
+      "clip_id": "commons-92787573",
+      "creator": "Mostafameraji",
+      "rights_holder": "Mostafameraji",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_04.ogv",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Ocean_surface_waves_04.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_path": null,
+      "license": "CC0",
+      "permission_granted": true,
+      "permission_reference": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_04.ogv",
+      "permission_expires_at": null,
+      "permitted_platforms": [
+        "tiktok",
+        "all_social"
+      ],
+      "categories": [
+        "general",
+        "relationship"
+      ],
+      "tags": [
+        "asmr",
+        "ambient",
+        "commons",
+        "auto_sourced"
+      ],
+      "usage_count": 1,
+      "provider": "Wikimedia Commons",
+      "credit_line": "Mostafameraji, \"Ocean surface waves 04.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_04.ogv",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source_title": "File:Ocean surface waves 04.ogv",
+      "last_used_at": 1796649132
+    },
+    {
+      "clip_id": "commons-92787574",
+      "creator": "Mostafameraji",
+      "rights_holder": "Mostafameraji",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_05.ogv",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Ocean_surface_waves_05.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_path": null,
+      "license": "CC0",
+      "permission_granted": true,
+      "permission_reference": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_05.ogv",
+      "permission_expires_at": null,
+      "permitted_platforms": [
+        "tiktok",
+        "all_social"
+      ],
+      "categories": [
+        "general",
+        "relationship"
+      ],
+      "tags": [
+        "asmr",
+        "ambient",
+        "commons",
+        "auto_sourced"
+      ],
+      "usage_count": 0,
+      "provider": "Wikimedia Commons",
+      "credit_line": "Mostafameraji, \"Ocean surface waves 05.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_05.ogv",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source_title": "File:Ocean surface waves 05.ogv"
+    },
+    {
+      "clip_id": "commons-92787571",
+      "creator": "Mostafameraji",
+      "rights_holder": "Mostafameraji",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_06.ogv",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Ocean_surface_waves_06.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_path": null,
+      "license": "CC0",
+      "permission_granted": true,
+      "permission_reference": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_06.ogv",
+      "permission_expires_at": null,
+      "permitted_platforms": [
+        "tiktok",
+        "all_social"
+      ],
+      "categories": [
+        "general",
+        "relationship"
+      ],
+      "tags": [
+        "asmr",
+        "ambient",
+        "commons",
+        "auto_sourced"
+      ],
+      "usage_count": 0,
+      "provider": "Wikimedia Commons",
+      "credit_line": "Mostafameraji, \"Ocean surface waves 06.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_06.ogv",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source_title": "File:Ocean surface waves 06.ogv"
+    },
+    {
+      "clip_id": "commons-92787577",
+      "creator": "Mostafameraji",
+      "rights_holder": "Mostafameraji",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_07.ogv",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Ocean_surface_waves_07.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_path": null,
+      "license": "CC0",
+      "permission_granted": true,
+      "permission_reference": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_07.ogv",
+      "permission_expires_at": null,
+      "permitted_platforms": [
+        "tiktok",
+        "all_social"
+      ],
+      "categories": [
+        "general",
+        "relationship"
+      ],
+      "tags": [
+        "asmr",
+        "ambient",
+        "commons",
+        "auto_sourced"
+      ],
+      "usage_count": 0,
+      "provider": "Wikimedia Commons",
+      "credit_line": "Mostafameraji, \"Ocean surface waves 07.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_07.ogv",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source_title": "File:Ocean surface waves 07.ogv"
+    },
+    {
+      "clip_id": "commons-92787580",
+      "creator": "Mostafameraji",
+      "rights_holder": "Mostafameraji",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_08.ogv",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Ocean_surface_waves_08.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_path": null,
+      "license": "CC0",
+      "permission_granted": true,
+      "permission_reference": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_08.ogv",
+      "permission_expires_at": null,
+      "permitted_platforms": [
+        "tiktok",
+        "all_social"
+      ],
+      "categories": [
+        "general",
+        "relationship"
+      ],
+      "tags": [
+        "asmr",
+        "ambient",
+        "commons",
+        "auto_sourced"
+      ],
+      "usage_count": 0,
+      "provider": "Wikimedia Commons",
+      "credit_line": "Mostafameraji, \"Ocean surface waves 08.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_08.ogv",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source_title": "File:Ocean surface waves 08.ogv"
+    },
+    {
+      "clip_id": "commons-92787576",
+      "creator": "Mostafameraji",
+      "rights_holder": "Mostafameraji",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_09.ogv",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Ocean_surface_waves_09.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_path": null,
+      "license": "CC0",
+      "permission_granted": true,
+      "permission_reference": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_09.ogv",
+      "permission_expires_at": null,
+      "permitted_platforms": [
+        "tiktok",
+        "all_social"
+      ],
+      "categories": [
+        "general",
+        "relationship"
+      ],
+      "tags": [
+        "asmr",
+        "ambient",
+        "commons",
+        "auto_sourced"
+      ],
+      "usage_count": 0,
+      "provider": "Wikimedia Commons",
+      "credit_line": "Mostafameraji, \"Ocean surface waves 09.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_09.ogv",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source_title": "File:Ocean surface waves 09.ogv"
+    },
+    {
+      "clip_id": "commons-92787583",
+      "creator": "Mostafameraji",
+      "rights_holder": "Mostafameraji",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_10.ogv",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Ocean_surface_waves_10.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_path": null,
+      "license": "CC0",
+      "permission_granted": true,
+      "permission_reference": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_10.ogv",
+      "permission_expires_at": null,
+      "permitted_platforms": [
+        "tiktok",
+        "all_social"
+      ],
+      "categories": [
+        "general",
+        "relationship"
+      ],
+      "tags": [
+        "asmr",
+        "ambient",
+        "commons",
+        "auto_sourced"
+      ],
+      "usage_count": 0,
+      "provider": "Wikimedia Commons",
+      "credit_line": "Mostafameraji, \"Ocean surface waves 10.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_10.ogv",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source_title": "File:Ocean surface waves 10.ogv"
+    },
+    {
+      "clip_id": "commons-202887352",
+      "creator": "Jan Kranendonk (https://www.jankranendonk.nl)",
+      "rights_holder": "Jan Kranendonk (https://www.jankranendonk.nl)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Waves_at_Hikkaduwa_beach,_Sri_Lanka.webm",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Waves_at_Hikkaduwa_beach%2C_Sri_Lanka.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_path": null,
+      "license": "CC BY-SA 4.0",
+      "permission_granted": true,
+      "permission_reference": "https://commons.wikimedia.org/wiki/File:Waves_at_Hikkaduwa_beach,_Sri_Lanka.webm",
+      "permission_expires_at": null,
+      "permitted_platforms": [
+        "tiktok",
+        "all_social"
+      ],
+      "categories": [
+        "general",
+        "relationship"
+      ],
+      "tags": [
+        "asmr",
+        "ambient",
+        "commons",
+        "auto_sourced"
+      ],
+      "usage_count": 0,
+      "provider": "Wikimedia Commons",
+      "credit_line": "Jan Kranendonk (https://www.jankranendonk.nl), \"Waves at Hikkaduwa beach, Sri Lanka.webm\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Waves_at_Hikkaduwa_beach,_Sri_Lanka.webm",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_title": "File:Waves at Hikkaduwa beach, Sri Lanka.webm"
+    },
+    {
+      "clip_id": "commons-83498413",
+      "creator": "Mostafameraji",
+      "rights_holder": "Mostafameraji",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Carpentry_02.ogv",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Carpentry_02.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_path": null,
+      "license": "CC BY-SA 4.0",
+      "permission_granted": true,
+      "permission_reference": "https://commons.wikimedia.org/wiki/File:Carpentry_02.ogv",
+      "permission_expires_at": null,
+      "permitted_platforms": [
+        "tiktok",
+        "all_social"
+      ],
+      "categories": [
+        "general",
+        "relationship"
+      ],
+      "tags": [
+        "asmr",
+        "ambient",
+        "commons",
+        "auto_sourced"
+      ],
+      "usage_count": 0,
+      "provider": "Wikimedia Commons",
+      "credit_line": "Mostafameraji, \"Carpentry 02.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_02.ogv",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_title": "File:Carpentry 02.ogv"
+    },
+    {
+      "clip_id": "commons-83498412",
+      "creator": "Mostafameraji",
+      "rights_holder": "Mostafameraji",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Carpentry_04.ogv",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Carpentry_04.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_path": null,
+      "license": "CC BY-SA 4.0",
+      "permission_granted": true,
+      "permission_reference": "https://commons.wikimedia.org/wiki/File:Carpentry_04.ogv",
+      "permission_expires_at": null,
+      "permitted_platforms": [
+        "tiktok",
+        "all_social"
+      ],
+      "categories": [
+        "general",
+        "relationship"
+      ],
+      "tags": [
+        "asmr",
+        "ambient",
+        "commons",
+        "auto_sourced"
+      ],
+      "usage_count": 0,
+      "provider": "Wikimedia Commons",
+      "credit_line": "Mostafameraji, \"Carpentry 04.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_04.ogv",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_title": "File:Carpentry 04.ogv"
+    },
+    {
+      "clip_id": "commons-83498418",
+      "creator": "Mostafameraji",
+      "rights_holder": "Mostafameraji",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Carpentry_05.ogv",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Carpentry_05.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_path": null,
+      "license": "CC BY-SA 4.0",
+      "permission_granted": true,
+      "permission_reference": "https://commons.wikimedia.org/wiki/File:Carpentry_05.ogv",
+      "permission_expires_at": null,
+      "permitted_platforms": [
+        "tiktok",
+        "all_social"
+      ],
+      "categories": [
+        "general",
+        "relationship"
+      ],
+      "tags": [
+        "asmr",
+        "ambient",
+        "commons",
+        "auto_sourced"
+      ],
+      "usage_count": 0,
+      "provider": "Wikimedia Commons",
+      "credit_line": "Mostafameraji, \"Carpentry 05.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_05.ogv",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_title": "File:Carpentry 05.ogv"
+    },
+    {
+      "clip_id": "commons-83498425",
+      "creator": "Mostafameraji",
+      "rights_holder": "Mostafameraji",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Carpentry_06.ogv",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Carpentry_06.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_path": null,
+      "license": "CC BY-SA 4.0",
+      "permission_granted": true,
+      "permission_reference": "https://commons.wikimedia.org/wiki/File:Carpentry_06.ogv",
+      "permission_expires_at": null,
+      "permitted_platforms": [
+        "tiktok",
+        "all_social"
+      ],
+      "categories": [
+        "general",
+        "relationship"
+      ],
+      "tags": [
+        "asmr",
+        "ambient",
+        "commons",
+        "auto_sourced"
+      ],
+      "usage_count": 0,
+      "provider": "Wikimedia Commons",
+      "credit_line": "Mostafameraji, \"Carpentry 06.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_06.ogv",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_title": "File:Carpentry 06.ogv"
+    },
+    {
+      "clip_id": "commons-83498423",
+      "creator": "Mostafameraji",
+      "rights_holder": "Mostafameraji",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Carpentry_07.ogv",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Carpentry_07.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_path": null,
+      "license": "CC BY-SA 4.0",
+      "permission_granted": true,
+      "permission_reference": "https://commons.wikimedia.org/wiki/File:Carpentry_07.ogv",
+      "permission_expires_at": null,
+      "permitted_platforms": [
+        "tiktok",
+        "all_social"
+      ],
+      "categories": [
+        "general",
+        "relationship"
+      ],
+      "tags": [
+        "asmr",
+        "ambient",
+        "commons",
+        "auto_sourced"
+      ],
+      "usage_count": 0,
+      "provider": "Wikimedia Commons",
+      "credit_line": "Mostafameraji, \"Carpentry 07.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_07.ogv",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_title": "File:Carpentry 07.ogv"
+    },
+    {
+      "clip_id": "commons-83498427",
+      "creator": "Mostafameraji",
+      "rights_holder": "Mostafameraji",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Carpentry_08.ogv",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Carpentry_08.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_path": null,
+      "license": "CC BY-SA 4.0",
+      "permission_granted": true,
+      "permission_reference": "https://commons.wikimedia.org/wiki/File:Carpentry_08.ogv",
+      "permission_expires_at": null,
+      "permitted_platforms": [
+        "tiktok",
+        "all_social"
+      ],
+      "categories": [
+        "general",
+        "relationship"
+      ],
+      "tags": [
+        "asmr",
+        "ambient",
+        "commons",
+        "auto_sourced"
+      ],
+      "usage_count": 0,
+      "provider": "Wikimedia Commons",
+      "credit_line": "Mostafameraji, \"Carpentry 08.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_08.ogv",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_title": "File:Carpentry 08.ogv"
+    },
+    {
+      "clip_id": "commons-128970520",
+      "creator": "PondguruEdited down from the original by Veikk0.ma",
+      "rights_holder": "PondguruEdited down from the original by Veikk0.ma",
+      "source_url": "https://commons.wikimedia.org/wiki/File:K\u00e4rcher_K3.550_pressure_washing_using_a_Dirtblaster_wand_attachment.webm",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/K%C3%A4rcher_K3.550_pressure_washing_using_a_Dirtblaster_wand_attachment.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_path": null,
+      "license": "CC BY 3.0",
+      "permission_granted": true,
+      "permission_reference": "https://commons.wikimedia.org/wiki/File:K\u00e4rcher_K3.550_pressure_washing_using_a_Dirtblaster_wand_attachment.webm",
+      "permission_expires_at": null,
+      "permitted_platforms": [
+        "tiktok",
+        "all_social"
+      ],
+      "categories": [
+        "general",
+        "relationship"
+      ],
+      "tags": [
+        "asmr",
+        "ambient",
+        "commons",
+        "auto_sourced"
+      ],
+      "usage_count": 1,
+      "provider": "Wikimedia Commons",
+      "credit_line": "PondguruEdited down from the original by Veikk0.ma, \"K\u00e4rcher K3.550 pressure washing using a Dirtblaster wand attachment.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:K\u00e4rcher_K3.550_pressure_washing_using_a_Dirtblaster_wand_attachment.webm",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "source_title": "File:K\u00e4rcher K3.550 pressure washing using a Dirtblaster wand attachment.webm",
+      "last_used_at": 1796649132
+    },
+    {
+      "clip_id": "commons-64299522",
+      "creator": "Decorative Concrete Kingdom",
+      "rights_holder": "Decorative Concrete Kingdom",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pressure_washing_concrete_driveway.webm",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Pressure_washing_concrete_driveway.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_path": null,
+      "license": "CC BY 2.0",
+      "permission_granted": true,
+      "permission_reference": "https://commons.wikimedia.org/wiki/File:Pressure_washing_concrete_driveway.webm",
+      "permission_expires_at": null,
+      "permitted_platforms": [
+        "tiktok",
+        "all_social"
+      ],
+      "categories": [
+        "general",
+        "relationship"
+      ],
+      "tags": [
+        "asmr",
+        "ambient",
+        "commons",
+        "auto_sourced"
+      ],
+      "usage_count": 0,
+      "provider": "Wikimedia Commons",
+      "credit_line": "Decorative Concrete Kingdom, \"Pressure washing concrete driveway.webm\", CC BY 2.0, https://commons.wikimedia.org/wiki/File:Pressure_washing_concrete_driveway.webm",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_title": "File:Pressure washing concrete driveway.webm"
+    },
+    {
+      "clip_id": "commons-154789213",
+      "creator": "ObserveOwl",
+      "rights_holder": "ObserveOwl",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pressure_washing_screamer.webm",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Pressure_washing_screamer.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_path": null,
+      "license": "CC BY-SA 4.0",
+      "permission_granted": true,
+      "permission_reference": "https://commons.wikimedia.org/wiki/File:Pressure_washing_screamer.webm",
+      "permission_expires_at": null,
+      "permitted_platforms": [
+        "tiktok",
+        "all_social"
+      ],
+      "categories": [
+        "general",
+        "relationship"
+      ],
+      "tags": [
+        "asmr",
+        "ambient",
+        "commons",
+        "auto_sourced"
+      ],
+      "usage_count": 1,
+      "provider": "Wikimedia Commons",
+      "credit_line": "ObserveOwl, \"Pressure washing screamer.webm\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Pressure_washing_screamer.webm",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_title": "File:Pressure washing screamer.webm",
+      "last_used_at": 1796649132
+    },
+    {
+      "clip_id": "commons-62031330",
+      "creator": "Brigitte Norman",
+      "rights_holder": "Brigitte Norman",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Industrial_production_in_a_chocolate_factory.webm",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Industrial_production_in_a_chocolate_factory.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_path": null,
+      "license": "CC BY 3.0",
+      "permission_granted": true,
+      "permission_reference": "https://commons.wikimedia.org/wiki/File:Industrial_production_in_a_chocolate_factory.webm",
+      "permission_expires_at": null,
+      "permitted_platforms": [
+        "tiktok",
+        "all_social"
+      ],
+      "categories": [
+        "general",
+        "relationship"
+      ],
+      "tags": [
+        "asmr",
+        "ambient",
+        "commons",
+        "auto_sourced"
+      ],
+      "usage_count": 0,
+      "provider": "Wikimedia Commons",
+      "credit_line": "Brigitte Norman, \"Industrial production in a chocolate factory.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:Industrial_production_in_a_chocolate_factory.webm",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "source_title": "File:Industrial production in a chocolate factory.webm"
+    },
+    {
+      "clip_id": "commons-188971681",
+      "creator": "Camp Camp episode: Rooster Teeth AnimationKinetic sand video: Serenity In sand",
+      "rights_holder": "Camp Camp episode: Rooster Teeth AnimationKinetic sand video: Serenity In sand",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sludge_content_Camp_Camp.webm",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Sludge_content_Camp_Camp.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_path": null,
+      "license": "CC BY 3.0",
+      "permission_granted": true,
+      "permission_reference": "https://commons.wikimedia.org/wiki/File:Sludge_content_Camp_Camp.webm",
+      "permission_expires_at": null,
+      "permitted_platforms": [
+        "tiktok",
+        "all_social"
+      ],
+      "categories": [
+        "general",
+        "relationship"
+      ],
+      "tags": [
+        "asmr",
+        "ambient",
+        "commons",
+        "auto_sourced"
+      ],
+      "usage_count": 0,
+      "provider": "Wikimedia Commons",
+      "credit_line": "Camp Camp episode: Rooster Teeth AnimationKinetic sand video: Serenity In sand, \"Sludge content Camp Camp.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:Sludge_content_Camp_Camp.webm",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "source_title": "File:Sludge content Camp Camp.webm"
+    },
+    {
+      "clip_id": "commons-188960240",
+      "creator": "Serenity In sand",
+      "rights_holder": "Serenity In sand",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Very_soothing_and_relaxing_\uff5c_Oddly_Satisfying_kineticsand_421.webm",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Very_soothing_and_relaxing_%EF%BD%9C_Oddly_Satisfying_kineticsand_421.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_path": null,
+      "license": "CC BY 3.0",
+      "permission_granted": true,
+      "permission_reference": "https://commons.wikimedia.org/wiki/File:Very_soothing_and_relaxing_\uff5c_Oddly_Satisfying_kineticsand_421.webm",
+      "permission_expires_at": null,
+      "permitted_platforms": [
+        "tiktok",
+        "all_social"
+      ],
+      "categories": [
+        "general",
+        "relationship"
+      ],
+      "tags": [
+        "asmr",
+        "ambient",
+        "commons",
+        "auto_sourced"
+      ],
+      "usage_count": 0,
+      "provider": "Wikimedia Commons",
+      "credit_line": "Serenity In sand, \"Very soothing and relaxing \uff5c Oddly Satisfying kineticsand 421.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:Very_soothing_and_relaxing_\uff5c_Oddly_Satisfying_kineticsand_421.webm",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "source_title": "File:Very soothing and relaxing \uff5c Oddly Satisfying kineticsand 421.webm"
+    },
+    {
+      "clip_id": "commons-60079915",
+      "creator": "Brian Otto",
+      "rights_holder": "Brian Otto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2012_-_Hand-Sanding_A_Carved_Wood_Pole.webm",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/2012_-_Hand-Sanding_A_Carved_Wood_Pole.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_path": null,
+      "license": "CC BY 3.0",
+      "permission_granted": true,
+      "permission_reference": "https://commons.wikimedia.org/wiki/File:2012_-_Hand-Sanding_A_Carved_Wood_Pole.webm",
+      "permission_expires_at": null,
+      "permitted_platforms": [
+        "tiktok",
+        "all_social"
+      ],
+      "categories": [
+        "general",
+        "relationship"
+      ],
+      "tags": [
+        "asmr",
+        "ambient",
+        "commons",
+        "auto_sourced"
+      ],
+      "usage_count": 0,
+      "provider": "Wikimedia Commons",
+      "credit_line": "Brian Otto, \"2012 - Hand-Sanding A Carved Wood Pole.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:2012_-_Hand-Sanding_A_Carved_Wood_Pole.webm",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "source_title": "File:2012 - Hand-Sanding A Carved Wood Pole.webm"
+    },
+    {
+      "clip_id": "commons-128239897",
+      "creator": "National Portrait Gallery",
+      "rights_holder": "National Portrait Gallery",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Spaces_between_movement_and_stillness_by_Harriet_Schwarzrock.webm",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Spaces_between_movement_and_stillness_by_Harriet_Schwarzrock.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "local_path": null,
+      "license": "CC BY 3.0",
+      "permission_granted": true,
+      "permission_reference": "https://commons.wikimedia.org/wiki/File:Spaces_between_movement_and_stillness_by_Harriet_Schwarzrock.webm",
+      "permission_expires_at": null,
+      "permitted_platforms": [
+        "tiktok",
+        "all_social"
+      ],
+      "categories": [
+        "general",
+        "relationship"
+      ],
+      "tags": [
+        "asmr",
+        "ambient",
+        "commons",
+        "auto_sourced"
+      ],
+      "usage_count": 0,
+      "provider": "Wikimedia Commons",
+      "credit_line": "National Portrait Gallery, \"Spaces between movement and stillness by Harriet Schwarzrock.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:Spaces_between_movement_and_stillness_by_Harriet_Schwarzrock.webm",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "source_title": "File:Spaces between movement and stillness by Harriet Schwarzrock.webm"
     }
   ],
-  "instructions": "Add only footage with explicit written permission covering TikTok and the intended monetization. See FOOTAGE_LIBRARY.md."
+  "instructions": "Add only footage with explicit written permission covering TikTok and the intended monetization. See FOOTAGE_LIBRARY.md.",
+  "last_selected_clip_id": "commons-154789213",
+  "last_selection_at": 1796649132
 }

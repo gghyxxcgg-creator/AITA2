@@ -10,7 +10,17 @@
       "quality_score": 9.0,
       "word_count": 235,
       "published_recorded_at": 1795981825,
-      "metrics": {}
+      "metrics": {
+        "reactions": 8.0,
+        "comments": 0.0,
+        "engagementRate": 3.83,
+        "views": 209.0,
+        "shares": 0.0,
+        "reach": 202.0,
+        "totalTimeWatched": 78.12,
+        "averageTimeWatched": 21.12
+      },
+      "metrics_updated_at": "2026-12-07T09:55:51.659Z"
     },
     "6b0df05ae0b2b86c89e772d0": {
       "story": "Am I the jerk  \n\"Did you really lock the garage again?\" my roommate Maya shouted as she slammed the door, the clang echoing through our tiny two‑bedroom loft in Portland.  \n\nI’d just taken my bike out for a quick ride to the farmer’s market and, forgetting I’d left the garage door ajar, I pulled the remote and it snapped shut. Maya needed the garage to store her new treadmill for her home‑workout routine, and she’d been saving up for months. I apologized, but she was already fuming, muttering about how I always “forget our shared space.”  \n\nThe next day she left a note on the fridge: “I’m moving the treadmill to the hallway because you keep locking the garage. It’s a pain, but I can’t keep it in the living room.” I felt guilty—her treadmill was huge, and the hallway was already cramped with our coat rack and a pile of boxes. Still, I argued that the garage was the only place big enough for it without tripping over my bike.  \n\nWe ended up a week later with the treadmill half‑in the hallway, half‑in the garage, both of us constantly stepping over cords and wheels. Maya says I’m being selfish, but I’m just trying to keep my bike safe from rain.  \n\nAITA for insisting on keeping the garage locked and forcing her to improvise?",
@@ -79,6 +89,132 @@
         "source_url": null,
         "license": "legacy asset; provenance not verified by footage registry"
       }
+    },
+    "6b16b15667b5bdf13535ac4b": {
+      "story": "Am I the jerk — I just found out my sister booked my apartment for a weekend stay without asking.  \n\nI live in a tiny two‑bedroom walk‑up in Denver and work nights as a bartender, so my days off are usually the only time I actually get to rest. My sister Maya lives three blocks away, juggling two jobs and a toddler, and she’s always been the one to pop over with casseroles when I’m too exhausted to cook.  \n\nLast month she texted, “Can I crash at yours Saturday night? My kid’s daycare is closed and I have no one else.” I replied, “Sure, as long as I’m home early enough to lock up.” It was fine; I was planning to be home by 10 PM after my shift ended at 2 AM.  \n\nTwo weeks later Maya called again, voice frantic. “My husband’s work trip got cancelled. We need a place for the whole family on Friday and Saturday. I’m sorry to spring this on you, but can you take us?”  \n\nI hesitated. My shift ends at 2 AM on Friday and I have a big exam the next morning. I need a quiet night to catch up on sleep, and the apartment is barely big enough for me, my cat, and a small desk. I told her, “I really need the apartment to rest. I can’t have five people and a crib in here; it’ll be chaotic and I won’t be able to study.”  \n\nMaya was hurt. “You’re being selfish,” she said, “you always prioritize your schedule over family.” She started packing her things, and I could hear her toddler crying on the curb as she drove away. I felt terrible, but the thought of a sleepless night and a failed exam also weighed heavily on me.  \n\nThe next morning I got a text from Maya: “I’m staying at a friend’s place. Sorry you had to hear me yell.” I breathed a sigh of relief, but guilt lingered. I called my mom later that day and explained the whole thing. She reminded me that family is supposed to be there for each other, but she also said, “You can’t sacrifice your own well‑being every time.”  \n\nNow I’m stuck between two valid feelings: Maya’s need for a safe, familiar place for her kids, and my own need for rest and mental clarity to keep my job and finish school. I offered to let her use the spare bedroom for one night, but she refused, saying it felt like a half‑measure.  \n\nSo AITA for refusing to host my sister and her family when they needed a last‑minute place to stay?  \n\nFollow Verdict Vault for more daily dilemmas and verdicts.",
+      "category": "family",
+      "hook_style": "direct_confession",
+      "structure": "delayed_reveal",
+      "length_bucket": "long",
+      "quality_score": 9.0,
+      "word_count": 467,
+      "published_recorded_at": 1796649302,
+      "metrics": {},
+      "background": [
+        {
+          "clip_id": "commons-137140549",
+          "creator": "Kingdivine",
+          "source_url": "https://commons.wikimedia.org/wiki/File:A_cloudy_sky_during_a_rain_fall_in_Abuja.webm",
+          "license": "CC BY-SA 4.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:A_cloudy_sky_during_a_rain_fall_in_Abuja.webm",
+          "categories": [
+            "general",
+            "workplace"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons"
+          ],
+          "usage_count": 1,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Kingdivine, \"A cloudy sky during a rain fall in Abuja.webm\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:A_cloudy_sky_during_a_rain_fall_in_Abuja.webm",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_title": "File:A cloudy sky during a rain fall in Abuja.webm",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-92787573",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_04.ogv",
+          "license": "CC0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_04.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 1,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Ocean surface waves 04.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_04.ogv",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source_title": "File:Ocean surface waves 04.ogv",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-128970520",
+          "creator": "PondguruEdited down from the original by Veikk0.ma",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Kärcher_K3.550_pressure_washing_using_a_Dirtblaster_wand_attachment.webm",
+          "license": "CC BY 3.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Kärcher_K3.550_pressure_washing_using_a_Dirtblaster_wand_attachment.webm",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 1,
+          "provider": "Wikimedia Commons",
+          "credit_line": "PondguruEdited down from the original by Veikk0.ma, \"Kärcher K3.550 pressure washing using a Dirtblaster wand attachment.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:Kärcher_K3.550_pressure_washing_using_a_Dirtblaster_wand_attachment.webm",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "source_title": "File:Kärcher K3.550 pressure washing using a Dirtblaster wand attachment.webm",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-194583974",
+          "creator": "Oliversamson1",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Flowing_stream_with_rippling_water_in_Bidibidi_Refugee_Settlement_Zone_1,_Uganda.webm",
+          "license": "CC BY-SA 4.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Flowing_stream_with_rippling_water_in_Bidibidi_Refugee_Settlement_Zone_1,_Uganda.webm",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons"
+          ],
+          "usage_count": 1,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Oliversamson1, \"Flowing stream with rippling water in Bidibidi Refugee Settlement Zone 1, Uganda.webm\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Flowing_stream_with_rippling_water_in_Bidibidi_Refugee_Settlement_Zone_1,_Uganda.webm",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_title": "File:Flowing stream with rippling water in Bidibidi Refugee Settlement Zone 1, Uganda.webm",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-154789213",
+          "creator": "ObserveOwl",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Pressure_washing_screamer.webm",
+          "license": "CC BY-SA 4.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Pressure_washing_screamer.webm",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 1,
+          "provider": "Wikimedia Commons",
+          "credit_line": "ObserveOwl, \"Pressure washing screamer.webm\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Pressure_washing_screamer.webm",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_title": "File:Pressure washing screamer.webm",
+          "selection_status": "open_license_registry"
+        }
+      ]
     }
   }
 }
