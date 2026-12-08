@@ -555,11 +555,13 @@ def new_story():
     old_stories = previous_stories()
     recent_history = old_stories[-10:]
     variants = [
-        ("dialogue_open", "Open with a short, natural line of dialogue that immediately reveals tension.", "escalating_conflict", "Let a small disagreement grow through two or three believable steps."),
-        ("surprising_reveal", "Open with an unexpected discovery or consequence, without giving away the whole ending.", "delayed_reveal", "Build toward a meaningful detail that changes how the conflict is understood."),
+        ("dialogue_open", "Open with a short, natural line of dialogue that immediately reveals tension.", "escalating_conflict", "Let a small disagreement grow through two or three believable steps.", "A workplace or shared-responsibility dispute; invent a specific setting and stakes."),
+        ("surprising_reveal", "Open with an unexpected discovery or consequence, without giving away the whole ending.", "delayed_reveal", "Build toward a meaningful detail that changes how the conflict is understood.", "A family or friendship disagreement involving an unexpected boundary or obligation."),
+        ("direct_confession", "Open with a concise first-person admission that creates an immediate moral dilemma.", "confrontation_build", "Show how attempts to resolve the disagreement make the competing expectations clearer.", "A money, property, or planning dispute; avoid familiar wedding and inheritance clichés."),
+        ("dilemma_open", "Make the second sentence frame two genuinely difficult choices.", "escalating_conflict", "Use distinct events and consequences rather than repeating the same argument.", "A roommate, neighbor, or community conflict with an unusual but plausible practical detail."),
     ]
     candidates = []
-    for variant_index, (hook_name, hook_instruction, structure_name, structure_instruction) in enumerate(variants, 1):
+    for variant_index, (hook_name, hook_instruction, structure_name, structure_instruction, premise_instruction) in enumerate(variants, 1):
         prompt = f"""
 Write one original Reddit-style AITA story.
 
@@ -579,6 +581,9 @@ FORMAT EXPERIMENT:
 - Story structure: {structure_name}. {structure_instruction}
 - Keep the required first phrase, but make the next sentence follow the requested hook style.
 - This is one experiment; do not combine all three formats.
+- Premise direction: {premise_instruction}
+- Create a fresh cast, setting, central conflict, and sequence of events. Do not reuse a prior story's plot, relationships, objects, reveal, or distinctive phrases.
+- The required opening phrase is the only wording that should be shared with previous stories.
 
 PERFORMANCE LEARNING:
 {category_learning_guidance()}
