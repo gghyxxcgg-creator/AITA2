@@ -149,11 +149,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 0,
+      "usage_count": 1,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Ocean surface waves 02.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_02.ogv",
       "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "source_title": "File:Ocean surface waves 02.ogv"
+      "source_title": "File:Ocean surface waves 02.ogv",
+      "last_used_at": 1796760837
     },
     {
       "clip_id": "commons-92787550",
@@ -559,11 +560,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 0,
+      "usage_count": 1,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Carpentry 06.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_06.ogv",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source_title": "File:Carpentry 06.ogv"
+      "source_title": "File:Carpentry 06.ogv",
+      "last_used_at": 1796760837
     },
     {
       "clip_id": "commons-83498423",
@@ -780,11 +782,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 0,
+      "usage_count": 1,
       "provider": "Wikimedia Commons",
       "credit_line": "Camp Camp episode: Rooster Teeth AnimationKinetic sand video: Serenity In sand, \"Sludge content Camp Camp.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:Sludge_content_Camp_Camp.webm",
       "license_url": "https://creativecommons.org/licenses/by/3.0",
-      "source_title": "File:Sludge content Camp Camp.webm"
+      "source_title": "File:Sludge content Camp Camp.webm",
+      "last_used_at": 1796760837
     },
     {
       "clip_id": "commons-188960240",
@@ -843,11 +846,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 0,
+      "usage_count": 1,
       "provider": "Wikimedia Commons",
       "credit_line": "Brian Otto, \"2012 - Hand-Sanding A Carved Wood Pole.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:2012_-_Hand-Sanding_A_Carved_Wood_Pole.webm",
       "license_url": "https://creativecommons.org/licenses/by/3.0",
-      "source_title": "File:2012 - Hand-Sanding A Carved Wood Pole.webm"
+      "source_title": "File:2012 - Hand-Sanding A Carved Wood Pole.webm",
+      "last_used_at": 1796760837
     },
     {
       "clip_id": "commons-128239897",
@@ -874,14 +878,15 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 0,
+      "usage_count": 1,
       "provider": "Wikimedia Commons",
       "credit_line": "National Portrait Gallery, \"Spaces between movement and stillness by Harriet Schwarzrock.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:Spaces_between_movement_and_stillness_by_Harriet_Schwarzrock.webm",
       "license_url": "https://creativecommons.org/licenses/by/3.0",
-      "source_title": "File:Spaces between movement and stillness by Harriet Schwarzrock.webm"
+      "source_title": "File:Spaces between movement and stillness by Harriet Schwarzrock.webm",
+      "last_used_at": 1796760837
     }
   ],
   "instructions": "Add only footage with explicit written permission covering TikTok and the intended monetization. See FOOTAGE_LIBRARY.md.",
-  "last_selected_clip_id": "commons-92787580",
-  "last_selection_at": 1796732167
+  "last_selected_clip_id": "commons-60079915",
+  "last_selection_at": 1796760837
 }
