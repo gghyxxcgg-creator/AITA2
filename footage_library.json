@@ -181,11 +181,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 0,
+      "usage_count": 1,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Ocean surface waves 03.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_03.ogv",
       "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "source_title": "File:Ocean surface waves 03.ogv"
+      "source_title": "File:Ocean surface waves 03.ogv",
+      "last_used_at": 1796794214
     },
     {
       "clip_id": "commons-92787573",
@@ -244,11 +245,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 0,
+      "usage_count": 1,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Ocean surface waves 05.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_05.ogv",
       "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "source_title": "File:Ocean surface waves 05.ogv"
+      "source_title": "File:Ocean surface waves 05.ogv",
+      "last_used_at": 1796794214
     },
     {
       "clip_id": "commons-92787571",
@@ -371,11 +373,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 0,
+      "usage_count": 1,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Ocean surface waves 09.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_09.ogv",
       "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "source_title": "File:Ocean surface waves 09.ogv"
+      "source_title": "File:Ocean surface waves 09.ogv",
+      "last_used_at": 1796794214
     },
     {
       "clip_id": "commons-92787583",
@@ -498,11 +501,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 0,
+      "usage_count": 1,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Carpentry 04.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_04.ogv",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source_title": "File:Carpentry 04.ogv"
+      "source_title": "File:Carpentry 04.ogv",
+      "last_used_at": 1796794214
     },
     {
       "clip_id": "commons-83498418",
@@ -529,11 +533,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 0,
+      "usage_count": 1,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Carpentry 05.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_05.ogv",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source_title": "File:Carpentry 05.ogv"
+      "source_title": "File:Carpentry 05.ogv",
+      "last_used_at": 1796794214
     },
     {
       "clip_id": "commons-83498425",
@@ -887,6 +892,6 @@
     }
   ],
   "instructions": "Add only footage with explicit written permission covering TikTok and the intended monetization. See FOOTAGE_LIBRARY.md.",
-  "last_selected_clip_id": "commons-60079915",
-  "last_selection_at": 1796760837
+  "last_selected_clip_id": "commons-92787574",
+  "last_selection_at": 1796794214
 }
