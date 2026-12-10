@@ -1,0 +1,15 @@
+Am I the jerk “We can’t keep the server down for your meeting!” I snapped as Maya slammed the office door, her face flushed from the hallway rush.  
+
+I’m a systems admin at a midsize tech startup in Denver, and Maya is the product lead. We share a cramped open‑plan floor with two other developers, a whiteboard wall, and one aging server rack that powers all our internal tools. Last week the CEO announced a surprise investor demo on Thursday at 10 am, and I’ve been pulling all‑nighters to finish the migration to our new cloud environment. The old server has to stay online for the demo, or we risk a catastrophic outage.
+
+Two days before the demo, Maya asked if she could temporarily repurpose the backup server for a data‑intensive load test on her new feature. “I’ll have it back before lunch,” she promised, and I hesitated but eventually agreed, thinking I could finish my scripts early and free it up. She wheeled the humming box into her team’s corner and started the test. By noon, the load test had spiked CPU usage and caused intermittent lag on the internal ticketing system. I got a flood of alerts: “Service unavailable” pinging from sales, support, and even the CEO’s phone.
+
+I rushed over, rebooted the backup server, and tried to restore the original configuration, but Maya’s test had corrupted a few key database tables. “I’m sorry,” she said, eyes wide. “I didn’t realize it would break everything.” I felt my heart pound; the demo was only hours away and my migration scripts were half‑finished. I told her, “I need that server back now. If it stays down, we lose the investor demo and possibly the next round of funding.”
+
+Maya stared at the server, then at the stack of printed user stories on her desk. “You always prioritize the demo over the team’s work. I’m trying to catch bugs before they go live. If you don’t give me more time, my feature will ship with critical issues.” She lowered her voice, “We’ve been covering each other’s shifts for months. Remember when I helped you troubleshoot the network outage last month?”
+
+I explained that the demo was the company’s lifeline right now, and without it we could all lose our jobs. I offered to run the load test on a cloud sandbox later that evening, but Maya insisted the on‑prem server was the only environment that mirrored production. The tension rose, colleagues glanced over, and the manager stepped in, asking us to “find a compromise.” I felt torn between protecting the company’s future and respecting Maya’s deadline‑driven pressure.
+
+Now the server is back up, the demo went off without a hitch, and Maya’s feature is delayed. She’s been quiet at the water cooler for three days, and I keep hearing the faint hum of the server reminding me of the clash. AITA for refusing to let Maya keep the backup server for her load test, even though she had a valid need for it and felt I’d dismissed her work?  
+
+If you liked this dilemma, follow Verdict Vault for more daily dilemmas and verdicts.

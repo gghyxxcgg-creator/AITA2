@@ -117,12 +117,12 @@
         "ambient",
         "commons"
       ],
-      "usage_count": 1,
+      "usage_count": 2,
       "provider": "Wikimedia Commons",
       "credit_line": "Oliversamson1, \"Flowing stream with rippling water in Bidibidi Refugee Settlement Zone 1, Uganda.webm\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Flowing_stream_with_rippling_water_in_Bidibidi_Refugee_Settlement_Zone_1,_Uganda.webm",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source_title": "File:Flowing stream with rippling water in Bidibidi Refugee Settlement Zone 1, Uganda.webm",
-      "last_used_at": 1796649132
+      "last_used_at": 1796894690
     },
     {
       "clip_id": "commons-92787549",
@@ -245,12 +245,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 1,
+      "usage_count": 2,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Ocean surface waves 05.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_05.ogv",
       "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source_title": "File:Ocean surface waves 05.ogv",
-      "last_used_at": 1796794214
+      "last_used_at": 1796894690
     },
     {
       "clip_id": "commons-92787571",
@@ -405,12 +405,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 1,
+      "usage_count": 2,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Ocean surface waves 10.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_10.ogv",
       "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source_title": "File:Ocean surface waves 10.ogv",
-      "last_used_at": 1796679409
+      "last_used_at": 1796894689
     },
     {
       "clip_id": "commons-202887352",
@@ -629,12 +629,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 1,
+      "usage_count": 2,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Carpentry 08.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_08.ogv",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source_title": "File:Carpentry 08.ogv",
-      "last_used_at": 1796679410
+      "last_used_at": 1796894689
     },
     {
       "clip_id": "commons-128970520",
@@ -757,12 +757,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 1,
+      "usage_count": 2,
       "provider": "Wikimedia Commons",
       "credit_line": "Brigitte Norman, \"Industrial production in a chocolate factory.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:Industrial_production_in_a_chocolate_factory.webm",
       "license_url": "https://creativecommons.org/licenses/by/3.0",
       "source_title": "File:Industrial production in a chocolate factory.webm",
-      "last_used_at": 1796847706
+      "last_used_at": 1796894689
     },
     {
       "clip_id": "commons-188971681",
@@ -894,6 +894,6 @@
     }
   ],
   "instructions": "Add only footage with explicit written permission covering TikTok and the intended monetization. See FOOTAGE_LIBRARY.md.",
-  "last_selected_clip_id": "commons-128970520",
-  "last_selection_at": 1796847707
+  "last_selected_clip_id": "commons-194583974",
+  "last_selection_at": 1796894690
 }
