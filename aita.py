@@ -133,7 +133,7 @@ def story_history_records(limit=15):
             story = file.read_text(encoding="utf-8", errors="ignore").strip()
             if not story:
                 continue
-            match = re.search(r"(\\d{10})", file.stem)
+            match = re.search(r"(\d{10})", file.stem)
             timestamp = int(match.group(1)) if match else 0
             fingerprint = normalize(story)
             if fingerprint and fingerprint not in seen:
@@ -155,10 +155,10 @@ def story_history_records(limit=15):
 
 
 CHARACTER_ROLE_PATTERN = re.compile(
-    r"\\b(?:roommate|sister|brother|friend|coworker|colleague|boss|manager|"
+    r"\b(?:roommate|sister|brother|friend|coworker|colleague|boss|manager|"
     r"neighbor|husband|wife|boyfriend|girlfriend|mother|mom|father|dad|"
     r"cousin|landlord|tenant|classmate|fiancee|fiancé|partner|daughter|son)"
-    r"\\s+(?:named\\s+)?([A-Z][a-z]{2,})\\b"
+    r"\s+(?:named\s+)?([A-Z][a-z]{2,})\b"
 )
 
 
