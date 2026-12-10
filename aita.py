@@ -158,7 +158,7 @@ CHARACTER_ROLE_PATTERN = re.compile(
     r"\b(?:roommate|sister|brother|friend|coworker|colleague|boss|manager|"
     r"neighbor|husband|wife|boyfriend|girlfriend|mother|mom|father|dad|"
     r"cousin|landlord|tenant|classmate|fiancee|fiancé|partner|daughter|son)"
-    r"\s+(?:named\s+)?([A-Z][a-z]{2,})\b"
+    r"\s*,?\s*(?:named\s+)?([A-Z][a-z]{2,})\b"
 )
 
 
