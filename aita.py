@@ -123,6 +123,56 @@ def previous_stories():
             log(f"Could not read history file {file.name}: {error}")
     return history
 
+def story_history_records(limit=15):
+    """Combine archived drafts and published learning records, newest first."""
+    records = []
+    seen = set()
+
+    for file in USED_DIR.glob("*.txt"):
+        try:
+            story = file.read_text(encoding="utf-8", errors="ignore").strip()
+            if not story:
+                continue
+            match = re.search(r"(\\d{10})", file.stem)
+            timestamp = int(match.group(1)) if match else 0
+            fingerprint = normalize(story)
+            if fingerprint and fingerprint not in seen:
+                records.append((timestamp, story))
+                seen.add(fingerprint)
+        except OSError as error:
+            log(f"Could not read history file {file.name}: {error}")
+
+    data = load_learning_data()
+    for post in data.get("posts", {}).values():
+        story = str(post.get("story", "")).strip()
+        fingerprint = normalize(story)
+        if story and fingerprint not in seen:
+            records.append((int(post.get("published_recorded_at", 0) or 0), story))
+            seen.add(fingerprint)
+
+    records.sort(key=lambda item: item[0], reverse=True)
+    return [story for _, story in records[:limit]]
+
+
+CHARACTER_ROLE_PATTERN = re.compile(
+    r"\\b(?:roommate|sister|brother|friend|coworker|colleague|boss|manager|"
+    r"neighbor|husband|wife|boyfriend|girlfriend|mother|mom|father|dad|"
+    r"cousin|landlord|tenant|classmate|fiancee|fiancé|partner|daughter|son)"
+    r"\\s+(?:named\\s+)?([A-Z][a-z]{2,})\\b"
+)
+
+
+def extract_character_names(story):
+    """Find named people introduced through common relationship or role labels."""
+    return {match.group(1).casefold() for match in CHARACTER_ROLE_PATTERN.finditer(story)}
+
+
+def previously_used_character_names():
+    names = set()
+    for story in story_history_records(limit=1000):
+        names.update(extract_character_names(story))
+    return names
+
 
 # ============================================================
 # SELF-IMPROVING CONTENT SYSTEM
@@ -553,7 +603,10 @@ def candidate_learning_bonus(story):
 
 def new_story():
     old_stories = previous_stories()
-    recent_history = old_stories[-10:]
+    # Review actual recent published stories as well as archived source stories.
+    recent_history = story_history_records(limit=15)
+    used_names = previously_used_character_names()
+    used_names_text = ", ".join(sorted(used_names)) if used_names else "None detected"
     variants = [
         ("dialogue_open", "Open with a short, natural line of dialogue that immediately reveals tension.", "escalating_conflict", "Let a small disagreement grow through two or three believable steps.", "A workplace or shared-responsibility dispute; invent a specific setting and stakes."),
         ("surprising_reveal", "Open with an unexpected discovery or consequence, without giving away the whole ending.", "delayed_reveal", "Build toward a meaningful detail that changes how the conflict is understood.", "A family or friendship disagreement involving an unexpected boundary or obligation."),
@@ -582,14 +635,21 @@ FORMAT EXPERIMENT:
 - Keep the required first phrase, but make the next sentence follow the requested hook style.
 - This is one experiment; do not combine all three formats.
 - Premise direction: {premise_instruction}
-- Create a fresh cast, setting, central conflict, and sequence of events. Do not reuse a prior story's plot, relationships, objects, reveal, or distinctive phrases.
+- Create a completely fresh cast, setting, central conflict, and sequence of events.
+- Review EVERY story in the history below before writing. Compare the people, relationships, setting, central problem, important objects, turning point, and resolution—not just matching wording.
+- Do not reuse a prior story's plot, relationship setup, distinctive objects, reveal, sequence of events, or recognizable character.
+- Do NOT use any previously used named character: {used_names_text}.
+- Choose new names that are not in the used-name list, and vary the narrator's relationship to the other people (do not default to roommates or sisters).
 - The required opening phrase is the only wording that should be shared with previous stories.
 
 PERFORMANCE LEARNING:
 {category_learning_guidance()}
 Use analytics as weak guidance only. Do not force a format if it makes the story less believable.
 
-Previously used stories (for originality reference):
+PREVIOUSLY USED CHARACTER NAMES (do not reuse):
+{used_names_text}
+
+RECENT PUBLISHED AND ARCHIVED STORIES (read and compare before writing):
 {json.dumps(recent_history, ensure_ascii=False)}
 
 Return only the story.
@@ -606,6 +666,13 @@ Return only the story.
                 continue
             if "this is a fictional story" in story.lower() or is_duplicate_story(story, old_stories):
                 log(f"Candidate {variant_index} rejected: fictional disclaimer or duplicate.")
+                continue
+            reused_names = extract_character_names(story) & used_names
+            if reused_names:
+                log(
+                    f"Candidate {variant_index} rejected: reused character name(s): "
+                    + ", ".join(sorted(reused_names))
+                )
                 continue
             if not approved(story):
                 log(f"Candidate {variant_index} rejected by safety filter.")
