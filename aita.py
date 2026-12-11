@@ -604,9 +604,18 @@ def candidate_learning_bonus(story):
 def new_story():
     old_stories = previous_stories()
     # Review actual recent published stories as well as archived source stories.
-    recent_history = story_history_records(limit=15)
+    recent_history = story_history_records(limit=12)
     used_names = previously_used_character_names()
-    used_names_text = ", ".join(sorted(used_names)) if used_names else "None detected"
+    # Keep the full history for local duplicate checks, but send compact references
+    # to Groq so the prompt stays below the model's 8,000-token request ceiling.
+    prompt_name_limit = 100
+    used_names_text = ", ".join(sorted(used_names)[:prompt_name_limit]) if used_names else "None detected"
+    if len(used_names) > prompt_name_limit:
+        used_names_text += f", and {len(used_names) - prompt_name_limit} additional protected names"
+    recent_history_review = [
+        {"story": index + 1, "distinctive_details": re.sub(r"\\s+", " ", story)[:260]}
+        for index, story in enumerate(recent_history)
+    ]
     variants = [
         ("dialogue_open", "Open with a short, natural line of dialogue that immediately reveals tension.", "escalating_conflict", "Let a small disagreement grow through two or three believable steps.", "A workplace or shared-responsibility dispute; invent a specific setting and stakes."),
         ("surprising_reveal", "Open with an unexpected discovery or consequence, without giving away the whole ending.", "delayed_reveal", "Build toward a meaningful detail that changes how the conflict is understood.", "A family or friendship disagreement involving an unexpected boundary or obligation."),
@@ -636,7 +645,7 @@ FORMAT EXPERIMENT:
 - This is one experiment; do not combine all three formats.
 - Premise direction: {premise_instruction}
 - Create a completely fresh cast, setting, central conflict, and sequence of events.
-- Review EVERY story in the history below before writing. Compare the people, relationships, setting, central problem, important objects, turning point, and resolution—not just matching wording.
+- Review each compact story reference below before writing. Compare the people, relationships, setting, central problem, important objects, turning point, and resolution—not just matching wording. The full archived stories are also checked locally for duplicates.
 - Do not reuse a prior story's plot, relationship setup, distinctive objects, reveal, sequence of events, or recognizable character.
 - Do NOT use any previously used named character: {used_names_text}.
 - Choose new names that are not in the used-name list, and vary the narrator's relationship to the other people (do not default to roommates or sisters).
@@ -650,7 +659,7 @@ PREVIOUSLY USED CHARACTER NAMES (do not reuse):
 {used_names_text}
 
 RECENT PUBLISHED AND ARCHIVED STORIES (read and compare before writing):
-{json.dumps(recent_history, ensure_ascii=False)}
+{json.dumps(recent_history_review, ensure_ascii=False)}
 
 Return only the story.
 """
