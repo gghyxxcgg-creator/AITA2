@@ -86,12 +86,12 @@
         "ambient",
         "commons"
       ],
-      "usage_count": 1,
+      "usage_count": 2,
       "provider": "Wikimedia Commons",
       "credit_line": "Thomas Farley, \"Fern Canyon in Prairie Creek Redwoods State Park.webm\", CC0, https://commons.wikimedia.org/wiki/File:Fern_Canyon_in_Prairie_Creek_Redwoods_State_Park.webm",
       "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source_title": "File:Fern Canyon in Prairie Creek Redwoods State Park.webm",
-      "last_used_at": 1796732167
+      "last_used_at": 1797073206
     },
     {
       "clip_id": "commons-194583974",
@@ -437,12 +437,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 1,
+      "usage_count": 2,
       "provider": "Wikimedia Commons",
       "credit_line": "Jan Kranendonk (https://www.jankranendonk.nl), \"Waves at Hikkaduwa beach, Sri Lanka.webm\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Waves_at_Hikkaduwa_beach,_Sri_Lanka.webm",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source_title": "File:Waves at Hikkaduwa beach, Sri Lanka.webm",
-      "last_used_at": 1796679409
+      "last_used_at": 1797073207
     },
     {
       "clip_id": "commons-83498413",
@@ -469,12 +469,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 1,
+      "usage_count": 2,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Carpentry 02.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_02.ogv",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source_title": "File:Carpentry 02.ogv",
-      "last_used_at": 1796679409
+      "last_used_at": 1797073206
     },
     {
       "clip_id": "commons-83498412",
@@ -501,12 +501,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 1,
+      "usage_count": 2,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Carpentry 04.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_04.ogv",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source_title": "File:Carpentry 04.ogv",
-      "last_used_at": 1796794214
+      "last_used_at": 1797073207
     },
     {
       "clip_id": "commons-83498418",
@@ -565,12 +565,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 1,
+      "usage_count": 2,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Carpentry 06.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_06.ogv",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source_title": "File:Carpentry 06.ogv",
-      "last_used_at": 1796760837
+      "last_used_at": 1797073207
     },
     {
       "clip_id": "commons-83498423",
@@ -894,6 +894,6 @@
     }
   ],
   "instructions": "Add only footage with explicit written permission covering TikTok and the intended monetization. See FOOTAGE_LIBRARY.md.",
-  "last_selected_clip_id": "commons-83498418",
-  "last_selection_at": 1797021667
+  "last_selected_clip_id": "commons-83498412",
+  "last_selection_at": 1797073207
 }
