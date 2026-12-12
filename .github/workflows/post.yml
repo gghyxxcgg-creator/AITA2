@@ -43,11 +43,12 @@ jobs:
 
       - name: Prepare folders
         run: |
-          mkdir -p stories/used output
+          mkdir -p stories/used output reports
 
-      - name: Test Python syntax
+      - name: Test Python syntax and growth report
         run: |
-          python -m py_compile aita.py footage_engine.py video_engine.py
+          python -m py_compile aita.py footage_engine.py video_engine.py growth_report.py
+          python -m unittest -v test_growth_report.py
 
       - name: Run video generator
         run: |
@@ -62,3 +63,17 @@ jobs:
             git commit -m "Save story and learning history"
             git push
           fi
+
+      - name: Build growth report
+        if: always()
+        run: |
+          python growth_report.py --input learning_data.json --output reports/latest.md
+
+      - name: Upload growth report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: verdict-vault-growth-report-${{ github.run_number }}
+          path: reports/latest.md
+          if-no-files-found: warn
+          retention-days: 30
