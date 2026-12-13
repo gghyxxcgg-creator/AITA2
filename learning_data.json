@@ -1199,7 +1199,16 @@
       "quality_score": 9.0,
       "word_count": 537,
       "published_recorded_at": 1797073359,
-      "metrics": {},
+      "metrics": {
+        "reactions": 0.0,
+        "comments": 0.0,
+        "engagementRate": 0.0,
+        "views": 0.0,
+        "shares": 0.0,
+        "reach": 0.0,
+        "totalTimeWatched": 0.0,
+        "averageTimeWatched": 0.0
+      },
       "background": [
         {
           "clip_id": "commons-83498413",
@@ -1313,6 +1322,135 @@
           "credit_line": "Mostafameraji, \"Carpentry 04.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_04.ogv",
           "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
           "source_title": "File:Carpentry 04.ogv",
+          "selection_status": "open_license_registry"
+        }
+      ],
+      "metrics_updated_at": "2026-12-12T11:02:39.638Z"
+    },
+    "6b1e074b74fb13340929862f": {
+      "story": "Am I the jerk — I just found out my dad used my saved wedding gift money to pay for my sister’s medical bills without asking.  \n\nI’m 29, a junior accountant living in a modest two‑bedroom condo in Raleigh. My dad, Greg, and my sister, Priya, are both in their early 60s. Priya was diagnosed with a thyroid condition two months ago and has been undergoing treatment that isn’t fully covered by her insurance. She’s been juggling a part‑time job at the library and the medical appointments, and the stress has been obvious.\n\nWhen I moved out after college, my parents gave me a small “wedding fund” of $3,500 that they’d been tucking away for my future home. I told them I’d use it for a down‑payment or a rainy‑day emergency. I kept the envelope in my desk drawer and never touched it. It felt like a promise to myself that I’d finally own a place of my own.\n\nLast week Priya called, voice shaky, “Dad, can you help me with the next round of chemo? I’m short on cash.” Greg said he’d look into it, and the next day I got a text from him: “I used the wedding fund to cover Priya’s bills. It’s all cleared now. Love, Dad.” No warning, no discussion.\n\nI was stunned. I understand why Priya needed help—her treatment costs are real, and the insurance gap is huge. I also get that Greg wants to protect his daughter. But the money was my safety net. I had already started looking at a small duplex in nearby Cary, and without that $3,500 I’d have to delay my purchase by at least a year. I told Greg I felt blindsided and that I needed the money back as soon as possible.\n\nGreg’s response was defensive: “She’s my child. I’d do the same for you if you were in her shoes. I thought you’d understand that family comes first.” Priya, hearing the conversation through the hallway, burst in, tears in her eyes, “I didn’t ask for this, Dad. I’m sorry you’re upset, but I can’t afford it without you.”\n\nWe’re now at a crossroads. I could ask Greg to reimburse the amount over the next few months, but that would mean stretching my budget and possibly missing the duplex. I could also let it go, trusting that the family will eventually sort it out, but I’d feel resentful and insecure about my own future. On the other hand, pushing back might make Priya feel abandoned during a vulnerable time, and could strain my relationship with my dad, who’s already dealing with his own health worries.\n\nSo, AITA for demanding the money back now, even though it was used to cover my sister’s medical expenses?  \n\nIf you enjoyed this dilemma, follow Verdict Vault for more daily dilemmas and verdicts.",
+      "category": "money",
+      "hook_style": "direct_confession",
+      "structure": "confrontation_build",
+      "length_bucket": "long",
+      "quality_score": 9.0,
+      "word_count": 501,
+      "published_recorded_at": 1797130059,
+      "metrics": {},
+      "background": [
+        {
+          "clip_id": "commons-128239897",
+          "creator": "National Portrait Gallery",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Spaces_between_movement_and_stillness_by_Harriet_Schwarzrock.webm",
+          "license": "CC BY 3.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Spaces_between_movement_and_stillness_by_Harriet_Schwarzrock.webm",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 2,
+          "provider": "Wikimedia Commons",
+          "credit_line": "National Portrait Gallery, \"Spaces between movement and stillness by Harriet Schwarzrock.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:Spaces_between_movement_and_stillness_by_Harriet_Schwarzrock.webm",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "source_title": "File:Spaces between movement and stillness by Harriet Schwarzrock.webm",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-92787576",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_09.ogv",
+          "license": "CC0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_09.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 2,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Ocean surface waves 09.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_09.ogv",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source_title": "File:Ocean surface waves 09.ogv",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-64299522",
+          "creator": "Decorative Concrete Kingdom",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Pressure_washing_concrete_driveway.webm",
+          "license": "CC BY 2.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Pressure_washing_concrete_driveway.webm",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 2,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Decorative Concrete Kingdom, \"Pressure washing concrete driveway.webm\", CC BY 2.0, https://commons.wikimedia.org/wiki/File:Pressure_washing_concrete_driveway.webm",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "source_title": "File:Pressure washing concrete driveway.webm",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-92787577",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_07.ogv",
+          "license": "CC0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_07.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 2,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Ocean surface waves 07.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_07.ogv",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source_title": "File:Ocean surface waves 07.ogv",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-92787573",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_04.ogv",
+          "license": "CC0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_04.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 2,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Ocean surface waves 04.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_04.ogv",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source_title": "File:Ocean surface waves 04.ogv",
           "selection_status": "open_license_registry"
         }
       ]
