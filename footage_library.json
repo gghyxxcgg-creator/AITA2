@@ -55,12 +55,12 @@
         "ambient",
         "commons"
       ],
-      "usage_count": 1,
+      "usage_count": 2,
       "provider": "Wikimedia Commons",
       "credit_line": "Kingdivine, \"A cloudy sky during a rain fall in Abuja.webm\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:A_cloudy_sky_during_a_rain_fall_in_Abuja.webm",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source_title": "File:A cloudy sky during a rain fall in Abuja.webm",
-      "last_used_at": 1796649132
+      "last_used_at": 1797182207
     },
     {
       "clip_id": "commons-90145499",
@@ -149,12 +149,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 1,
+      "usage_count": 2,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Ocean surface waves 02.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_02.ogv",
       "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source_title": "File:Ocean surface waves 02.ogv",
-      "last_used_at": 1796760837
+      "last_used_at": 1797182207
     },
     {
       "clip_id": "commons-92787550",
@@ -181,12 +181,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 1,
+      "usage_count": 2,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Ocean surface waves 03.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_03.ogv",
       "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source_title": "File:Ocean surface waves 03.ogv",
-      "last_used_at": 1796794214
+      "last_used_at": 1797182207
     },
     {
       "clip_id": "commons-92787573",
@@ -501,12 +501,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 2,
+      "usage_count": 3,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Carpentry 04.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_04.ogv",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source_title": "File:Carpentry 04.ogv",
-      "last_used_at": 1797073207
+      "last_used_at": 1797182207
     },
     {
       "clip_id": "commons-83498418",
@@ -821,12 +821,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 1,
+      "usage_count": 2,
       "provider": "Wikimedia Commons",
       "credit_line": "Serenity In sand, \"Very soothing and relaxing \uff5c Oddly Satisfying kineticsand 421.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:Very_soothing_and_relaxing_\uff5c_Oddly_Satisfying_kineticsand_421.webm",
       "license_url": "https://creativecommons.org/licenses/by/3.0",
       "source_title": "File:Very soothing and relaxing \uff5c Oddly Satisfying kineticsand 421.webm",
-      "last_used_at": 1796732167
+      "last_used_at": 1797182207
     },
     {
       "clip_id": "commons-60079915",
@@ -894,6 +894,6 @@
     }
   ],
   "instructions": "Add only footage with explicit written permission covering TikTok and the intended monetization. See FOOTAGE_LIBRARY.md.",
-  "last_selected_clip_id": "commons-92787573",
-  "last_selection_at": 1797129829
+  "last_selected_clip_id": "commons-83498412",
+  "last_selection_at": 1797182207
 }
