@@ -1876,7 +1876,16 @@
       "quality_score": 9.0,
       "word_count": 544,
       "published_recorded_at": 1797423806,
-      "metrics": {},
+      "metrics": {
+        "reactions": 0.0,
+        "comments": 0.0,
+        "engagementRate": 0.0,
+        "views": 0.0,
+        "shares": 0.0,
+        "reach": 0.0,
+        "totalTimeWatched": 0.0,
+        "averageTimeWatched": 0.0
+      },
       "background": [
         {
           "clip_id": "commons-92787573",
@@ -1990,6 +1999,134 @@
           "credit_line": "Thomas Farley, \"Fern Canyon in Prairie Creek Redwoods State Park.webm\", CC0, https://commons.wikimedia.org/wiki/File:Fern_Canyon_in_Prairie_Creek_Redwoods_State_Park.webm",
           "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
           "source_title": "File:Fern Canyon in Prairie Creek Redwoods State Park.webm",
+          "selection_status": "open_license_registry"
+        }
+      ],
+      "metrics_updated_at": "2026-12-16T12:23:26.560Z"
+    },
+    "6b230614607d38ae5a485f08": {
+      "story": "Am I the jerk “You moved the client files again without asking?” I snapped as I caught the stack of binders sliding off the shared shelf in our cramped marketing office.  \n\nI’m 31, a content strategist at BrightPulse, a boutique agency that rents a converted loft on 5th Street. My coworker, Nia, 28, handles the graphics team and we’ve been sharing the same filing cabinet for six months because the landlord won’t let us add more storage. It’s a mess, but we’ve learned to label everything and keep a shared spreadsheet to avoid mix‑ups.\n\nYesterday, I was prepping a pitch for a new fintech client. The deck relied on a PDF of last quarter’s performance metrics, which I’d saved in the “Quarterly Reports – Q3” binder. When I opened the cabinet, the binder was gone, replaced by a bright orange folder titled “Creative Assets – Social Campaign.” I flipped through it, hoping the file was inside, but it was just mood boards. I called Nia, and she sounded irritated: “I needed those assets for the client call at 2 p.m. I thought the reports were in the shared drive, not the cabinet. I moved them to free up space.”  \n\nI could feel my frustration rising. I explained how the pitch was due in an hour and the client would be angry if I missed the deadline. Nia replied that the graphics team was swamped and the only way to keep the deadline was to use the cabinet for their files temporarily. She said she’d put the reports on the drive later, “once I’m done.”  \n\nWe both felt justified. I had spent the past two weeks building that pitch, pulling data from the reports, and the client’s budget hinged on those numbers. Nia, on the other hand, was juggling three simultaneous campaigns, and the cabinet was the only physical space left for their high‑resolution proofs, which the agency’s software can’t handle. She didn’t want to risk losing the assets to a corrupted file.  \n\nThe tension escalated when our manager, Carlos, walked by. He asked why the pitch was stalled. I pointed to the missing binder, and Nia showed him the orange folder. Carlos sighed, “We need a system that works for both teams. Until we get a new storage unit, you both have to coordinate moves in the cabinet. No more unilateral changes.”  \n\nNow I’m left with two options: I can spend the next 30 minutes digging through the orange folder hoping the PDF is somewhere inside, or I can skip the pitch, ask the client for an extension, and risk losing the account. Alternatively, I could confront Nia directly, demand she stop moving my files, and risk hurting our working relationship, which could make future collaborations even messier.  \n\nAm I the jerk for getting angry and threatening to confront Nia, or should I have just adapted and asked for more time?  \n\nFollow Verdict Vault for more daily dilemmas and verdicts.",
+      "category": "workplace",
+      "hook_style": "dialogue_open",
+      "structure": "confrontation_build",
+      "length_bucket": "long",
+      "quality_score": 7.0,
+      "word_count": 505,
+      "published_recorded_at": 1797457428,
+      "metrics": {},
+      "background": [
+        {
+          "clip_id": "commons-83498418",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Carpentry_05.ogv",
+          "license": "CC BY-SA 4.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Carpentry_05.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 3,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Carpentry 05.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_05.ogv",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_title": "File:Carpentry 05.ogv",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-154789213",
+          "creator": "ObserveOwl",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Pressure_washing_screamer.webm",
+          "license": "CC BY-SA 4.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Pressure_washing_screamer.webm",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 3,
+          "provider": "Wikimedia Commons",
+          "credit_line": "ObserveOwl, \"Pressure washing screamer.webm\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Pressure_washing_screamer.webm",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_title": "File:Pressure washing screamer.webm",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-92787550",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_03.ogv",
+          "license": "CC0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_03.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 3,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Ocean surface waves 03.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_03.ogv",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source_title": "File:Ocean surface waves 03.ogv",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-62031330",
+          "creator": "Brigitte Norman",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Industrial_production_in_a_chocolate_factory.webm",
+          "license": "CC BY 3.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Industrial_production_in_a_chocolate_factory.webm",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 3,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Brigitte Norman, \"Industrial production in a chocolate factory.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:Industrial_production_in_a_chocolate_factory.webm",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "source_title": "File:Industrial production in a chocolate factory.webm",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-137140549",
+          "creator": "Kingdivine",
+          "source_url": "https://commons.wikimedia.org/wiki/File:A_cloudy_sky_during_a_rain_fall_in_Abuja.webm",
+          "license": "CC BY-SA 4.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:A_cloudy_sky_during_a_rain_fall_in_Abuja.webm",
+          "categories": [
+            "general",
+            "workplace"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons"
+          ],
+          "usage_count": 3,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Kingdivine, \"A cloudy sky during a rain fall in Abuja.webm\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:A_cloudy_sky_during_a_rain_fall_in_Abuja.webm",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_title": "File:A cloudy sky during a rain fall in Abuja.webm",
           "selection_status": "open_license_registry"
         }
       ]
