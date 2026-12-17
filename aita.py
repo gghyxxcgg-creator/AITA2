@@ -634,7 +634,7 @@ REQUIREMENTS:
 - Build toward a difficult decision or confrontation and end by asking whether the narrator was wrong.
 - After the verdict question, add one short, natural final line inviting viewers to follow Verdict Vault for more daily dilemmas and verdicts. Do not sound desperate or repeat the same exact wording every time.
 - The follow invitation must be the final spoken line, and the story itself must still feel complete.
-- Aim for 400–520 words (the accepted range is {MIN_WORDS}–{MAX_WORDS}). Count carefully and stop before 520 words; do not add filler or an extra epilogue to reach a target.
+- Aim for 330–380 words (the accepted range is {MIN_WORDS}–{MAX_WORDS}). Treat 380 as a hard writing target, not a minimum; stop as soon as the dilemma and verdict question are complete. Do not add filler, repeated context, or an epilogue.
 - Suitable for a general audience. No graphic violence, sexual content, slurs, hate, self-harm, dangerous instructions, or cruelty toward children or animals.
 - Do not claim to copy a real Reddit user. Do not include a title, explanation, commentary, or say the story is fictional.
 
