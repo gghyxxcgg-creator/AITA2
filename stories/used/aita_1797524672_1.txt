@@ -1,0 +1,15 @@
+Am I the jerk “Did you just lock the 3D printer again without telling anyone?” I asked, watching the red indicator light blink on the shared workstation in our small maker‑lab at the community college.
+
+I’m 34, a part‑time adjunct professor teaching industrial design, and I’ve been running a weekly prototyping class for the past semester. The lab is a cramped room with a couple of CNC routers, a laser cutter, and the one pricey Formlabs 3‑D printer that the department bought on a grant. It’s the only machine capable of printing the high‑resolution parts my students need for their final projects.
+
+Two weeks ago, Maya, the lab manager, decided to implement a new reservation system. She posted a spreadsheet on the shared drive, requiring everyone to sign up for a one‑hour slot. She also installed a magnetic lock on the printer’s door to prevent “unauthorized” use after hours. The lock only opens when a student scans their ID badge, which is linked to the spreadsheet.
+
+Yesterday, I arrived early to prep a batch of polymer supports for my senior class. The lock was engaged, and the badge reader flashed red. I knocked on Maya’s office door. “Did you lock the printer again? My students need this today, the deadline is Friday.” She looked up, a little frazzled from juggling supply orders. “I’m sorry, I thought you’d logged a slot. The system auto‑locks after three consecutive no‑shows. I didn’t get a notification because the email went to my spam.”
+
+I checked the spreadsheet: my name was nowhere. I had assumed the old “first‑come, first‑served” rule still applied. Maya explained that the new system was meant to be fair, but she also admitted she hadn’t given a proper walkthrough to the faculty, assuming we’d figure it out. I felt my schedule was now jeopardized, and my students would have to scramble, possibly missing the grant‑required prototype deadline.
+
+We tried to find a compromise. I offered to stay after class to run a quick print, but Maya reminded me the lock can’t be overridden without a badge, and she’s already covering the night shift for other courses. She suggested I could request an emergency override from IT, but that would take a day, and the printer’s resin shelf life is only 48 hours once mixed.
+
+Now I’m stuck: do I push Maya to bend the rules and let me manually unlock the printer, risking a breach of the new policy, or do I accept the delay, potentially hurting my students’ grades and the department’s grant report? AITA for insisting on an exception?
+
+If you’ve got thoughts, follow Verdict Vault for more daily dilemmas and verdicts.
