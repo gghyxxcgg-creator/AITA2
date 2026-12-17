@@ -1,0 +1,17 @@
+Am I the jerk “You moved the budget spreadsheet again without telling anyone?” I muttered as I caught the file sliding off the shared drive on my monitor, the bright orange tab glaring at me.
+
+I’m 29, a senior analyst at HelixBio, a mid‑size biotech startup housed in a renovated warehouse downtown. My team of six shares a cramped open‑plan office with a single printer, a communal whiteboard, and a tiny kitchen that smells constantly of burnt coffee. The budget spreadsheet is the lifeblood of our quarterly planning; it’s updated nightly, and only the finance lead—me—has edit rights. That’s why I lock it after I finish my numbers each evening.
+
+Two weeks ago, Maya, our product manager, asked me to add a line item for a new assay kit she’d been researching. I told her I’d get to it “first thing tomorrow” because I needed to double‑check a vendor quote. She seemed fine, but the next morning I logged in to find the spreadsheet already altered, with a $12,000 increase and a note that read “urgent – need this for next‑week demo.” My heart sank. Not only had she bypassed the lock, she’d also overwritten a formula I’d built to forecast cash flow, throwing the entire model off by thousands.
+
+I called her into the conference room. “Maya, you can’t just edit the budget without coordinating with finance. That change broke the cash‑flow projection and now we look like we’re overspending.” She crossed her arms, eyes flashing. “I’m sorry, Alex, but the demo is with a potential $3 million partner. If we don’t have the kit, we lose the whole deal. I tried emailing you, but you were in a meeting all morning. I didn’t have time to wait.”
+
+Both of us had valid points. I was protecting the integrity of our financial data, something the CEO had emphasized after a previous budgeting nightmare. Maya was under pressure to deliver a product demo that could secure a huge contract, and she felt the finance gatekeeper was a bottleneck.
+
+We tried a compromise: I’d unlock the sheet for her once a day, and she’d send a Slack message before making changes. She agreed, but the next week she again edited the file without a heads‑up, this time adding a $5,000 travel budget for a conference she’d been invited to. I confronted her again, more sharply this time, and she snapped, “Maybe if finance wasn’t so controlling, we’d actually get things done!”
+
+The tension spilled over to the rest of the team. Some sided with me, fearing chaos; others sided with Maya, fearing missed opportunities. My manager, Pri, called a meeting to set clear protocols. The new rule: any budget amendment must be logged in a shared Google Doc, with a brief justification, and finance will review within two hours.
+
+Now I’m left wondering if I pushed too hard. I did enforce a rule that protects the company, but perhaps I could have been more flexible given the stakes Maya faced. Was I being a jerk by insisting on rigid controls, or was Maya being unreasonable by overriding process?
+
+AITA? If you liked the dilemma, follow Verdict Vault for more daily dilemmas and verdicts.
