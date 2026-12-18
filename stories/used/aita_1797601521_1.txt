@@ -1,0 +1,14 @@
+Am I the jerk  
+“Did you just delete the master schedule again?” I asked, watching the blinking red icon on the shared calendar.  
+
+I’m 32, a project coordinator at a mid‑size game‑dev studio called PixelForge. Our team of twelve works in an open‑plan office on the third floor of a renovated warehouse in Detroit. The biggest pain point has always been the sprint planning board: a giant whiteboard with colored magnets for tasks, deadlines, and who’s owning what. Two weeks ago we switched to a digital schedule in Google Calendar that syncs to everyone’s phone, hoping to cut down on the endless “who’s doing this?” hallway chats.
+
+My teammate Maya, 28, is the lead artist. She’s brilliant, but she also prefers the tactile feel of the whiteboard. She’d been using the old board for years, and she told me she’d keep it as a backup. Yesterday, after a long day of crunch, I noticed the whiteboard was empty—no magnets, no sticky notes. I asked Maya if she’d moved everything to the new calendar. She sighed, “I was going to, but I needed the board for a quick sketch session. I didn’t think it mattered; I’d just copy everything back later.” I told her I’d already logged the tasks in the calendar, and without them on the board the rest of the team was scrambling to figure out what was due.
+
+Maya got defensive. “You’re treating the whole process like a spreadsheet. Some of us actually need to see the flow visually. Deleting the board without telling anyone feels like you’re erasing our work.” I felt my own frustration rise. “I wasn’t trying to erase anything,” I replied. “I just assumed the digital version was the official source now. If you needed the board, you could have left a note or let the team know. We missed a deadline on the UI prototype because nobody saw the updated task.”
+
+We went back and forth for thirty minutes, each of us citing legitimate concerns: Maya’s need for a visual planning tool, my responsibility to keep the team on a single source of truth, and the fact that the studio’s leadership had explicitly asked us to migrate everything online to improve transparency. By the end, the atmosphere was tense, and the rest of the team started to avoid both of us in the break room.
+
+Now the studio manager wants a decision: either we fully abandon the whiteboard and enforce the digital schedule, or we reinstate the board as an official backup and risk further duplication. If I push for the digital‑only approach, Maya will feel silenced and may start skipping meetings. If I concede, we’ll likely keep the chaos that’s already cost us time and money. Am I the jerk for insisting on the digital system, or should I bend to keep the peace?  
+
+Follow Verdict Vault for more daily dilemmas and verdicts.

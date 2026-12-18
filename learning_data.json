@@ -2799,6 +2799,133 @@
           "selection_status": "open_license_registry"
         }
       ]
+    },
+    "6b253a360659f7849cea04cd": {
+      "story": "Am I the jerk  \n“Did you just delete the master schedule again?” I asked, watching the blinking red icon on the shared calendar.  \n\nI’m 32, a project coordinator at a mid‑size game‑dev studio called PixelForge. Our team of twelve works in an open‑plan office on the third floor of a renovated warehouse in Detroit. The biggest pain point has always been the sprint planning board: a giant whiteboard with colored magnets for tasks, deadlines, and who’s owning what. Two weeks ago we switched to a digital schedule in Google Calendar that syncs to everyone’s phone, hoping to cut down on the endless “who’s doing this?” hallway chats.\n\nMy teammate Maya, 28, is the lead artist. She’s brilliant, but she also prefers the tactile feel of the whiteboard. She’d been using the old board for years, and she told me she’d keep it as a backup. Yesterday, after a long day of crunch, I noticed the whiteboard was empty—no magnets, no sticky notes. I asked Maya if she’d moved everything to the new calendar. She sighed, “I was going to, but I needed the board for a quick sketch session. I didn’t think it mattered; I’d just copy everything back later.” I told her I’d already logged the tasks in the calendar, and without them on the board the rest of the team was scrambling to figure out what was due.\n\nMaya got defensive. “You’re treating the whole process like a spreadsheet. Some of us actually need to see the flow visually. Deleting the board without telling anyone feels like you’re erasing our work.” I felt my own frustration rise. “I wasn’t trying to erase anything,” I replied. “I just assumed the digital version was the official source now. If you needed the board, you could have left a note or let the team know. We missed a deadline on the UI prototype because nobody saw the updated task.”\n\nWe went back and forth for thirty minutes, each of us citing legitimate concerns: Maya’s need for a visual planning tool, my responsibility to keep the team on a single source of truth, and the fact that the studio’s leadership had explicitly asked us to migrate everything online to improve transparency. By the end, the atmosphere was tense, and the rest of the team started to avoid both of us in the break room.\n\nNow the studio manager wants a decision: either we fully abandon the whiteboard and enforce the digital schedule, or we reinstate the board as an official backup and risk further duplication. If I push for the digital‑only approach, Maya will feel silenced and may start skipping meetings. If I concede, we’ll likely keep the chaos that’s already cost us time and money. Am I the jerk for insisting on the digital system, or should I bend to keep the peace?  \n\nFollow Verdict Vault for more daily dilemmas and verdicts.",
+      "category": "workplace",
+      "hook_style": "dialogue_open",
+      "structure": "confrontation_build",
+      "length_bucket": "long",
+      "quality_score": 9.0,
+      "word_count": 504,
+      "published_recorded_at": 1797601847,
+      "metrics": {},
+      "background": [
+        {
+          "clip_id": "commons-83498418",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Carpentry_05.ogv",
+          "license": "CC BY-SA 4.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Carpentry_05.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 4,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Carpentry 05.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_05.ogv",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_title": "File:Carpentry 05.ogv",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-188960240",
+          "creator": "Serenity In sand",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Very_soothing_and_relaxing_｜_Oddly_Satisfying_kineticsand_421.webm",
+          "license": "CC BY 3.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Very_soothing_and_relaxing_｜_Oddly_Satisfying_kineticsand_421.webm",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 4,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Serenity In sand, \"Very soothing and relaxing ｜ Oddly Satisfying kineticsand 421.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:Very_soothing_and_relaxing_｜_Oddly_Satisfying_kineticsand_421.webm",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "source_title": "File:Very soothing and relaxing ｜ Oddly Satisfying kineticsand 421.webm",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-92787580",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_08.ogv",
+          "license": "CC0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_08.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 4,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Ocean surface waves 08.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_08.ogv",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source_title": "File:Ocean surface waves 08.ogv",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-90145499",
+          "creator": "Thomas Farley",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Fern_Canyon_in_Prairie_Creek_Redwoods_State_Park.webm",
+          "license": "CC0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Fern_Canyon_in_Prairie_Creek_Redwoods_State_Park.webm",
+          "categories": [
+            "general",
+            "family"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons"
+          ],
+          "usage_count": 4,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Thomas Farley, \"Fern Canyon in Prairie Creek Redwoods State Park.webm\", CC0, https://commons.wikimedia.org/wiki/File:Fern_Canyon_in_Prairie_Creek_Redwoods_State_Park.webm",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source_title": "File:Fern Canyon in Prairie Creek Redwoods State Park.webm",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-154789213",
+          "creator": "ObserveOwl",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Pressure_washing_screamer.webm",
+          "license": "CC BY-SA 4.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Pressure_washing_screamer.webm",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 4,
+          "provider": "Wikimedia Commons",
+          "credit_line": "ObserveOwl, \"Pressure washing screamer.webm\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Pressure_washing_screamer.webm",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_title": "File:Pressure washing screamer.webm",
+          "selection_status": "open_license_registry"
+        }
+      ]
     }
   }
 }
