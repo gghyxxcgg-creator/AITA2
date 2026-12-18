@@ -2150,7 +2150,16 @@
       "quality_score": 7.0,
       "word_count": 559,
       "published_recorded_at": 1797473672,
-      "metrics": {},
+      "metrics": {
+        "reactions": 0.0,
+        "comments": 0.0,
+        "engagementRate": 0.0,
+        "views": 0.0,
+        "shares": 0.0,
+        "reach": 0.0,
+        "totalTimeWatched": 0.0,
+        "averageTimeWatched": 0.0
+      },
       "background": [
         {
           "clip_id": "commons-83498423",
@@ -2267,7 +2276,8 @@
           "source_title": "File:Spaces between movement and stillness by Harriet Schwarzrock.webm",
           "selection_status": "open_license_registry"
         }
-      ]
+      ],
+      "metrics_updated_at": "2026-12-17T02:14:32.771Z"
     },
     "6b240df96fe8550da15f1107": {
       "story": "Am I the jerk “Did you just lock the 3D printer again without telling anyone?” I asked, watching the red indicator light blink on the shared workstation in our small maker‑lab at the community college.\n\nI’m 34, a part‑time adjunct professor teaching industrial design, and I’ve been running a weekly prototyping class for the past semester. The lab is a cramped room with a couple of CNC routers, a laser cutter, and the one pricey Formlabs 3‑D printer that the department bought on a grant. It’s the only machine capable of printing the high‑resolution parts my students need for their final projects.\n\nTwo weeks ago, Maya, the lab manager, decided to implement a new reservation system. She posted a spreadsheet on the shared drive, requiring everyone to sign up for a one‑hour slot. She also installed a magnetic lock on the printer’s door to prevent “unauthorized” use after hours. The lock only opens when a student scans their ID badge, which is linked to the spreadsheet.\n\nYesterday, I arrived early to prep a batch of polymer supports for my senior class. The lock was engaged, and the badge reader flashed red. I knocked on Maya’s office door. “Did you lock the printer again? My students need this today, the deadline is Friday.” She looked up, a little frazzled from juggling supply orders. “I’m sorry, I thought you’d logged a slot. The system auto‑locks after three consecutive no‑shows. I didn’t get a notification because the email went to my spam.”\n\nI checked the spreadsheet: my name was nowhere. I had assumed the old “first‑come, first‑served” rule still applied. Maya explained that the new system was meant to be fair, but she also admitted she hadn’t given a proper walkthrough to the faculty, assuming we’d figure it out. I felt my schedule was now jeopardized, and my students would have to scramble, possibly missing the grant‑required prototype deadline.\n\nWe tried to find a compromise. I offered to stay after class to run a quick print, but Maya reminded me the lock can’t be overridden without a badge, and she’s already covering the night shift for other courses. She suggested I could request an emergency override from IT, but that would take a day, and the printer’s resin shelf life is only 48 hours once mixed.\n\nNow I’m stuck: do I push Maya to bend the rules and let me manually unlock the printer, risking a breach of the new policy, or do I accept the delay, potentially hurting my students’ grades and the department’s grant report? AITA for insisting on an exception?\n\nIf you’ve got thoughts, follow Verdict Vault for more daily dilemmas and verdicts.",
@@ -2278,7 +2288,16 @@
       "quality_score": 7.0,
       "word_count": 469,
       "published_recorded_at": 1797524985,
-      "metrics": {},
+      "metrics": {
+        "reactions": 0.0,
+        "comments": 0.0,
+        "engagementRate": 0.0,
+        "views": 0.0,
+        "shares": 0.0,
+        "reach": 0.0,
+        "totalTimeWatched": 0.0,
+        "averageTimeWatched": 0.0
+      },
       "background": [
         {
           "clip_id": "commons-83498427",
@@ -2395,7 +2414,8 @@
           "source_title": "File:Pressure washing concrete driveway.webm",
           "selection_status": "open_license_registry"
         }
-      ]
+      ],
+      "metrics_updated_at": "2026-12-17T16:29:45.726Z"
     },
     "6b244f2eb4fc6995a7cd6170": {
       "story": "Am I the jerk — I’m the one who told my neighbor I’d move my car out of the shared driveway, even though I’d already paid for the spot?  \n\nI’m 32, a freelance video editor living in a three‑bedroom duplex on Willow Lane. My downstairs neighbor, Mara, 28, works nights as a hospital tech and relies on the driveway to park her aging Subaru when she gets home around 2 a.m. I rent the front spot because I need a place for my van to load equipment for shoots, and I pay $150 a month for the privilege.  \n\nWhen the lease started, the landlord said the two front spots were “first‑come, first‑served” and that we could swap if we both agreed. I never thought it would be an issue until last month when my client booked a three‑day shoot that required me to bring a 10‑foot lighting rig and a portable generator. I called Mara to ask if she could move her car temporarily. She laughed it off, saying “I’m usually home before you even start loading, so no problem.”  \n\nTwo days later, after a long night of editing, I pulled into the driveway at 1:30 a.m. to unload the rig. Mara’s Subaru was already there, lights on, engine idling. I knocked, but she was half‑asleep and barely answered. I tried to back out, but the van’s rear wheels hit her bumper. The generator tipped, spilling oil onto the concrete. Mara screamed, “What the hell! You could’ve ruined my car!” I apologized, helped her pull the Subaru forward, and offered to pay for a car wash. She was still angry, saying I should have asked again before moving anything.  \n\nThe next morning I called the landlord, explaining the mishap. He reminded me that the driveway is “shared” and that I’m not allowed to block anyone’s spot without written consent. I offered to move my van to the side street for the remainder of the shoot, but that would add an extra 15‑minute walk each time I load gear, and my client is already on a tight schedule. Mara, meanwhile, said she can’t park elsewhere because the side street is a steep hill and her car’s suspension is shot. She threatened to withhold her portion of the monthly driveway fee until I “make this right.”  \n\nNow I’m stuck: do I keep the van in the driveway and risk further damage to Mara’s car, or do I move it and jeopardize my shoot and possibly lose the client’s payment? I feel guilty for the oil spill, but I also need to finish the project. Am I the jerk for insisting on keeping my spot and forcing Mara to adjust her routine?  \n\nIf you’ve got thoughts, drop a comment and follow Verdict Vault for more daily dilemmas and verdicts.",
@@ -2649,6 +2669,133 @@
           "credit_line": "PondguruEdited down from the original by Veikk0.ma, \"Kärcher K3.550 pressure washing using a Dirtblaster wand attachment.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:Kärcher_K3.550_pressure_washing_using_a_Dirtblaster_wand_attachment.webm",
           "license_url": "https://creativecommons.org/licenses/by/3.0",
           "source_title": "File:Kärcher K3.550 pressure washing using a Dirtblaster wand attachment.webm",
+          "selection_status": "open_license_registry"
+        }
+      ]
+    },
+    "6b24d2ab53ff05cb2907ff50": {
+      "story": "Am I the jerk — I signed a lease on a small duplex with my cousin, then backed out when I realized the rent would be split three ways.\n\nI’m 31, a freelance video editor living in a modest two‑bedroom duplex on Maple Street. My cousin, Jace, 28, works as a mechanic, and his girlfriend, Selma, 26, runs a home‑based bakery. When we first talked about moving in together, we all thought it would be a win‑win: Jace could finally afford his own place, Selma would have a kitchen with a proper oven, and I’d get a lower rent by sharing the $2,200 monthly bill with two people.\n\nWe signed the lease in June, paid the first month’s rent, and started moving our stuff. I brought my editing rig, a vintage lamp, and a stack of external drives. Jace and Selma brought a fridge, a washer, and a mountain of baking supplies. Everything seemed fine until mid‑July when my landlord sent a notice: the duplex’s occupancy limit was two adults, not three. He demanded we either remove one tenant or pay a $300 surcharge per extra occupant each month.\n\nJace was furious. “We can’t just kick Selma out,” he said, pacing the narrow hallway. “She’s my partner, and she’s paying her half. The lease is in our names, not yours.” Selma, clutching a tray of almond croissants, added, “I’m not moving because I’ve already bought a commercial‑grade oven that fits nowhere else. I’m losing money if I have to quit.”\n\nI tried to reason. “I’m not the one who signed the lease without checking the occupancy clause. I’m the one who’d have to cover the extra $300 on top of my own rent. I can’t afford that, and I’m already stretched thin with client deadlines.” I suggested we find a subletter for the third bedroom, but Jace said the landlord wouldn’t allow a sublet without his approval, and Selma argued she’d lose her bakery’s stability.\n\nThe tension grew. I started sleeping on the couch, feeling guilty for “betraying” family, yet the math was clear: $2,800 a month would force me to cut my health insurance. I offered to pay the surcharge for three months while we looked for a solution, but Jace insisted we should just move Selma out now to avoid the extra cost entirely. Selma threatened to break up with Jace if she had to leave her kitchen.\n\nNow I’m stuck between supporting my cousin’s relationship and protecting my own financial health. Should I force Selma out, ask Jace to move in alone, or break the lease entirely and find a new place? Am I the jerk for putting my own budget first in this mess?  \n\nIf you enjoyed this dilemma, follow Verdict Vault for more daily dilemmas and verdicts.",
+      "category": "money",
+      "hook_style": "direct_confession",
+      "structure": "confrontation_build",
+      "length_bucket": "long",
+      "quality_score": 7.0,
+      "word_count": 488,
+      "published_recorded_at": 1797575339,
+      "metrics": {},
+      "background": [
+        {
+          "clip_id": "commons-92787549",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_02.ogv",
+          "license": "CC0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_02.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 4,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Ocean surface waves 02.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_02.ogv",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source_title": "File:Ocean surface waves 02.ogv",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-60079915",
+          "creator": "Brian Otto",
+          "source_url": "https://commons.wikimedia.org/wiki/File:2012_-_Hand-Sanding_A_Carved_Wood_Pole.webm",
+          "license": "CC BY 3.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:2012_-_Hand-Sanding_A_Carved_Wood_Pole.webm",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 4,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Brian Otto, \"2012 - Hand-Sanding A Carved Wood Pole.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:2012_-_Hand-Sanding_A_Carved_Wood_Pole.webm",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "source_title": "File:2012 - Hand-Sanding A Carved Wood Pole.webm",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-128239897",
+          "creator": "National Portrait Gallery",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Spaces_between_movement_and_stillness_by_Harriet_Schwarzrock.webm",
+          "license": "CC BY 3.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Spaces_between_movement_and_stillness_by_Harriet_Schwarzrock.webm",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 4,
+          "provider": "Wikimedia Commons",
+          "credit_line": "National Portrait Gallery, \"Spaces between movement and stillness by Harriet Schwarzrock.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:Spaces_between_movement_and_stillness_by_Harriet_Schwarzrock.webm",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "source_title": "File:Spaces between movement and stillness by Harriet Schwarzrock.webm",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-137140549",
+          "creator": "Kingdivine",
+          "source_url": "https://commons.wikimedia.org/wiki/File:A_cloudy_sky_during_a_rain_fall_in_Abuja.webm",
+          "license": "CC BY-SA 4.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:A_cloudy_sky_during_a_rain_fall_in_Abuja.webm",
+          "categories": [
+            "general",
+            "workplace"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons"
+          ],
+          "usage_count": 4,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Kingdivine, \"A cloudy sky during a rain fall in Abuja.webm\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:A_cloudy_sky_during_a_rain_fall_in_Abuja.webm",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_title": "File:A cloudy sky during a rain fall in Abuja.webm",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-92787583",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_10.ogv",
+          "license": "CC0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_10.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 4,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Ocean surface waves 10.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_10.ogv",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source_title": "File:Ocean surface waves 10.ogv",
           "selection_status": "open_license_registry"
         }
       ]
