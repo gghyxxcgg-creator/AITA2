@@ -6,6 +6,8 @@ import subprocess
 import textwrap
 from pathlib import Path
 
+from retention_engine import extract_hook
+
 WIDTH, HEIGHT, FPS = 1080, 1920, 30
 
 def _run(args):
@@ -64,12 +66,9 @@ def render_video(story, audio_file, subtitle_file, output_file, clips):
     filters.append("".join(labels) + f"concat=n={len(labels)}:v=1:a=0[base]")
     # Keep the opening hook in a compact, manually wrapped card.
     # FFmpeg drawtext does not reliably wrap long text by itself.
-    words = re.findall(r"\S+", story)
-    hook_words = words[:26]
-    hook = " ".join(hook_words)
-    if len(words) > len(hook_words):
-        hook += "…"
-    card_lines = textwrap.wrap(hook, width=39, break_long_words=True, break_on_hyphens=False)[:4]
+    # Show a concise, story-specific hook only during the opening beat.
+    hook = extract_hook(story, max_words=14)
+    card_lines = textwrap.wrap(hook, width=34, break_long_words=True, break_on_hyphens=False)[:3]
     card = "\n".join(card_lines)
     card = card.replace("\\", "").replace(":", "\\:").replace("'", "\\'").replace("%", "\\%")
     card_file = output_file.with_suffix(".card.txt")
@@ -78,10 +77,10 @@ def render_video(story, audio_file, subtitle_file, output_file, clips):
     sub_path = str(subtitle_file.resolve()).replace("\\", "/").replace(":", r"\:")
     card_height = 120 + len(card_lines) * 58
     filters.append(
-        f"[base]drawbox=x=48:y=70:w=984:h={card_height}:color=black@0.78:t=fill,"
+        f"[base]drawbox=x=48:y=70:w=984:h={card_height}:color=black@0.78:t=fill:enable='between(t,0,4.5)',"
         f"drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:"
         f"textfile='{card_path}':fontcolor=white:fontsize=42:line_spacing=14:"
-        f"x=82:y=112:box=0,"
+        f"x=82:y=112:box=0:enable='between(t,0,4.5)',"
         f"subtitles='{sub_path}'[outv]"
     )
     filter_complex = ";".join(filters)

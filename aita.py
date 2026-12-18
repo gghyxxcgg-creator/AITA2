@@ -16,6 +16,7 @@ import requests
 import whisperx
 from footage_engine import choose_backgrounds
 from video_engine import render_video
+from retention_engine import extract_hook, hook_quality_score
 
 
 # ============================================================
@@ -628,7 +629,9 @@ def new_story():
 Write one original Reddit-style AITA story.
 
 REQUIREMENTS:
-- Write in first person and start exactly with: Am I the jerk
+- Write in first person, but do NOT begin with a generic channel phrase such as 'Am I the jerk', 'I need advice', or 'This might sound'.
+- The first sentence must be a concrete, emotionally specific hook (about 8–18 words) that reveals the central conflict or consequence without spoiling the resolution.
+- Make the hook truthful to the story, specific rather than clickbait, and understandable with no prior context.
 - Sound like a believable Reddit user, with realistic dialogue and specific details.
 - Include a conflict where both sides have understandable feelings.
 - Build toward a difficult decision or confrontation and end by asking whether the narrator was wrong.
@@ -641,7 +644,7 @@ REQUIREMENTS:
 FORMAT EXPERIMENT:
 - Hook style: {hook_name}. {hook_instruction}
 - Story structure: {structure_name}. {structure_instruction}
-- Keep the required first phrase, but make the next sentence follow the requested hook style.
+- Make the first sentence follow the requested hook style; do not use a fixed opening phrase.
 - This is one experiment; do not combine all three formats.
 - Premise direction: {premise_instruction}
 - Create a completely fresh cast, setting, central conflict, and sequence of events.
@@ -649,7 +652,7 @@ FORMAT EXPERIMENT:
 - Do not reuse a prior story's plot, relationship setup, distinctive objects, reveal, sequence of events, or recognizable character.
 - Do NOT use any previously used named character: {used_names_text}.
 - Choose new names that are not in the used-name list, and vary the narrator's relationship to the other people (do not default to roommates or sisters).
-- The required opening phrase is the only wording that should be shared with previous stories.
+- Avoid stock openings and repeated sentence templates; the premise, hook, cast, and conflict must feel distinct.
 
 PERFORMANCE LEARNING:
 {category_learning_guidance()}
@@ -667,8 +670,9 @@ Return only the story.
         try:
             story = clean_story(ask_groq(prompt, temperature=0.85, max_tokens=1400))
             words = word_count(story)
-            if not story.lower().startswith("am i the jerk"):
-                log(f"Candidate {variant_index} rejected: incorrect opening.")
+            opening_hook = extract_hook(story)
+            if not opening_hook or len(opening_hook.split()) < 5:
+                log(f"Candidate {variant_index} rejected: missing a usable opening hook.")
                 continue
             if not MIN_WORDS <= words <= MAX_WORDS:
                 log(f"Candidate {variant_index} rejected: {words} words.")
@@ -688,9 +692,10 @@ Return only the story.
                 continue
             quality = story_quality_score(story)
             learned_bonus = candidate_learning_bonus(story)
-            total = quality + learned_bonus
-            candidates.append({"story": story, "quality": quality, "bonus": learned_bonus, "total": total})
-            log(f"Candidate {variant_index} passed: quality {quality:.1f}/9, learning bonus {learned_bonus:.2f}.")
+            hook_score = hook_quality_score(story)
+            total = quality + learned_bonus + hook_score
+            candidates.append({"story": story, "quality": quality, "bonus": learned_bonus, "hook_score": hook_score, "total": total})
+            log(f"Candidate {variant_index} passed: quality {quality:.1f}/9, hook {hook_score}/4, learning bonus {learned_bonus:.2f}.")
         except GroqRateLimitError:
             raise
         except Exception as error:
@@ -709,7 +714,7 @@ Return only the story.
 
     log(
         f"Selected story: quality {selected['quality']:.1f}/9, "
-        f"learning bonus {selected['bonus']:.2f}, "
+        f"learning bonus {selected['bonus']:.2f}, hook score {selected['hook_score']}/4, "
         f"hook={detect_hook_style(selected['story'])}, "
         f"structure={detect_structure(selected['story'])}, "
         f"length={length_bucket(selected['story'])}."

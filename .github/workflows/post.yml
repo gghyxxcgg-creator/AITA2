@@ -47,8 +47,8 @@ jobs:
 
       - name: Test Python syntax and growth report
         run: |
-          python -m py_compile aita.py footage_engine.py video_engine.py growth_report.py
-          python -m unittest -v test_growth_report.py
+          python -m py_compile aita.py footage_engine.py video_engine.py growth_report.py retention_engine.py
+          python -m unittest -v test_growth_report.py test_retention_engine.py
 
       - name: Run video generator
         run: |
