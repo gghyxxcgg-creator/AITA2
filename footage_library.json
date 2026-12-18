@@ -117,12 +117,12 @@
         "ambient",
         "commons"
       ],
-      "usage_count": 4,
+      "usage_count": 5,
       "provider": "Wikimedia Commons",
       "credit_line": "Oliversamson1, \"Flowing stream with rippling water in Bidibidi Refugee Settlement Zone 1, Uganda.webm\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Flowing_stream_with_rippling_water_in_Bidibidi_Refugee_Settlement_Zone_1,_Uganda.webm",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source_title": "File:Flowing stream with rippling water in Bidibidi Refugee Settlement Zone 1, Uganda.webm",
-      "last_used_at": 1797619597
+      "last_used_at": 1797633969
     },
     {
       "clip_id": "commons-92787549",
@@ -245,12 +245,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 4,
+      "usage_count": 5,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Ocean surface waves 05.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_05.ogv",
       "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source_title": "File:Ocean surface waves 05.ogv",
-      "last_used_at": 1797553732
+      "last_used_at": 1797633969
     },
     {
       "clip_id": "commons-92787571",
@@ -405,12 +405,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 4,
+      "usage_count": 5,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Ocean surface waves 10.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_10.ogv",
       "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source_title": "File:Ocean surface waves 10.ogv",
-      "last_used_at": 1797575181
+      "last_used_at": 1797633968
     },
     {
       "clip_id": "commons-202887352",
@@ -501,12 +501,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 4,
+      "usage_count": 5,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Carpentry 04.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_04.ogv",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source_title": "File:Carpentry 04.ogv",
-      "last_used_at": 1797524757
+      "last_used_at": 1797633969
     },
     {
       "clip_id": "commons-83498418",
@@ -661,12 +661,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 4,
+      "usage_count": 5,
       "provider": "Wikimedia Commons",
       "credit_line": "PondguruEdited down from the original by Veikk0.ma, \"K\u00e4rcher K3.550 pressure washing using a Dirtblaster wand attachment.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:K\u00e4rcher_K3.550_pressure_washing_using_a_Dirtblaster_wand_attachment.webm",
       "license_url": "https://creativecommons.org/licenses/by/3.0",
       "source_title": "File:K\u00e4rcher K3.550 pressure washing using a Dirtblaster wand attachment.webm",
-      "last_used_at": 1797553732
+      "last_used_at": 1797633969
     },
     {
       "clip_id": "commons-64299522",
@@ -894,6 +894,6 @@
     }
   ],
   "instructions": "Add only footage with explicit written permission covering TikTok and the intended monetization. See FOOTAGE_LIBRARY.md.",
-  "last_selected_clip_id": "commons-92787550",
-  "last_selection_at": 1797619597
+  "last_selected_clip_id": "commons-92787574",
+  "last_selection_at": 1797633969
 }
