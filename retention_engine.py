@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import re
 
-_SENTENCE = re.compile(r"(?<=[.!?])\\s+")
+_SENTENCE = re.compile(r"(?<=[.!?])\s+")
 _WORD = re.compile(r"[A-Za-z0-9]+(?:['’][A-Za-z0-9]+)*")
 _GENERIC_OPENERS = (
     "am i the jerk", "am i wrong", "i need advice", "this might sound",
@@ -19,7 +19,7 @@ _TENSION_VERBS = (
 
 def extract_hook(story: str, max_words: int = 14) -> str:
     """Return a compact first-sentence hook suitable for a vertical-video opener."""
-    text = re.sub(r"\\s+", " ", str(story or "")).strip()
+    text = re.sub(r"\s+", " ", str(story or "")).strip()
     if not text:
         return ""
     first_sentence = _SENTENCE.split(text, maxsplit=1)[0].strip()
@@ -45,9 +45,9 @@ def hook_quality_score(story: str) -> int:
         score += 1
     if any(term in lowered for term in _TENSION_VERBS):
         score += 1
-    if re.search(r"\\d|[“\"']", opening):
+    if re.search(r"\d|[“\"']", opening):
         score += 1
-    if re.search(r"\\b(i|my|we|our)\\b", lowered):
+    if re.search(r"\b(i|my|we|our)\b", lowered):
         score += 1
     if any(lowered.startswith(prefix) for prefix in _GENERIC_OPENERS):
         score = max(0, score - 2)
