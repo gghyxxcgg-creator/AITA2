@@ -1,0 +1,15 @@
+“Did you really schedule the client walkthrough for tomorrow without confirming the crew’s availability?” I asked, hearing the low thrum of the 3‑D printer in the back of our prototype lab.  
+
+I’m 31, lead mechanical engineer at NovaTech, a midsize aerospace supplier in Detroit. My team—Mira, the senior CAD specialist, and Luis, the CNC operator—have been pulling 12‑hour shifts for the past month to meet a tight deadline on the Orion thruster prototype. Yesterday, our project manager, Claire, dropped an email titled **URGENT: Client Walkthrough – Thursday 9 a.m.** with a polished agenda and a glossy render of the final assembly. No one had been consulted.
+
+Mira slammed her laptop shut. “Claire, the machine isn’t even calibrated for the final test run. We need at least two more days to finish the stress‑analysis simulations.” She’s usually the voice of reason, but today her frustration boiled over. Luis, who’s been juggling a broken spindle for a week, added, “If we bring the client in now, we’ll have to explain the missing data. It’ll look like we’re unprepared, and the contract could be at risk.”
+
+Claire defended herself, “The client’s exec team is flying in from Seattle; they specifically asked for a walkthrough next week. If we miss this, they’ll question our timeline and may pull the next phase funding.” She showed a calendar screenshot with the client’s travel itinerary, emphasizing the seniority of the visitors. “I know it’s short notice, but the sales side promised this date months ago. I’m stuck between a rock and a hard place.”
+
+I tried to mediate. “What if we do a partial walkthrough? Show the subsystems that are ready, and be transparent about the remaining work. We can set a follow‑up for the final test results.” Claire hesitated, then replied, “That could work, but the client expects a full demo. They’ll see the gaps and think we’re dragging our feet.”
+
+The tension escalated when Mira threatened to walk off her shift if we were forced to present unfinished work, citing burnout and safety concerns. Luis echoed that sentiment, saying he’d rather stay home than risk a faulty demonstration that could damage the prototype. Claire, feeling the pressure from upper management, responded curtly, “If you can’t handle the schedule, maybe you should consider other projects.”
+
+Now I’m stuck deciding whether to side with the engineers, who have legitimate workload and safety concerns, or back Claire, whose role is to keep the client happy and the contract alive. If I push for postponement, we risk losing funding; if I force the walkthrough, I might be compromising quality and morale. Am I the jerk for insisting on a delay?
+
+Drop a comment and let me know if I’m in the wrong here. Follow Verdict Vault for more daily dilemmas and verdicts.

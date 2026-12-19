@@ -245,12 +245,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 5,
+      "usage_count": 6,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Ocean surface waves 05.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_05.ogv",
       "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source_title": "File:Ocean surface waves 05.ogv",
-      "last_used_at": 1797633969
+      "last_used_at": 1797717729
     },
     {
       "clip_id": "commons-92787571",
@@ -277,12 +277,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 5,
+      "usage_count": 6,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Ocean surface waves 06.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_06.ogv",
       "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source_title": "File:Ocean surface waves 06.ogv",
-      "last_used_at": 1797645699
+      "last_used_at": 1797717729
     },
     {
       "clip_id": "commons-92787577",
@@ -469,12 +469,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 5,
+      "usage_count": 6,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Carpentry 02.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_02.ogv",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source_title": "File:Carpentry 02.ogv",
-      "last_used_at": 1797688860
+      "last_used_at": 1797717729
     },
     {
       "clip_id": "commons-83498412",
@@ -501,12 +501,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 5,
+      "usage_count": 6,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Carpentry 04.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_04.ogv",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source_title": "File:Carpentry 04.ogv",
-      "last_used_at": 1797633969
+      "last_used_at": 1797717729
     },
     {
       "clip_id": "commons-83498418",
@@ -789,12 +789,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 5,
+      "usage_count": 6,
       "provider": "Wikimedia Commons",
       "credit_line": "Camp Camp episode: Rooster Teeth AnimationKinetic sand video: Serenity In sand, \"Sludge content Camp Camp.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:Sludge_content_Camp_Camp.webm",
       "license_url": "https://creativecommons.org/licenses/by/3.0",
       "source_title": "File:Sludge content Camp Camp.webm",
-      "last_used_at": 1797666348
+      "last_used_at": 1797717728
     },
     {
       "clip_id": "commons-188960240",
@@ -894,6 +894,6 @@
     }
   ],
   "instructions": "Add only footage with explicit written permission covering TikTok and the intended monetization. See FOOTAGE_LIBRARY.md.",
-  "last_selected_clip_id": "commons-92787580",
-  "last_selection_at": 1797704176
+  "last_selected_clip_id": "commons-92787574",
+  "last_selection_at": 1797717729
 }
