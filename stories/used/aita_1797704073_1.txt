@@ -1,0 +1,15 @@
+“Did you really put the new inventory system live without telling the night crew?” I asked, hearing the soft clack of barcode scanners in the backroom.  
+
+I’m 32, the logistics manager at a regional hardware distributor in Omaha, and the night shift—Mike, 28, and his team of five—have been using the old Excel‑based tracker for three years. Yesterday, I signed off on a sleek cloud platform that auto‑updates stock levels, hoping to cut errors. I sent a brief email to “All Staff” at 5 p.m., but the night crew never sees those messages until morning.  
+
+Mike called me after his shift, voice flat, “We’ve got ten pallets marked ‘out of stock’ that are actually on the floor. The system says they’re gone, and the warehouse manager is already pulling replacements. We’re scrambling to locate them.” I explained that the new software was supposed to sync every five minutes and that the discrepancy was likely a lag. He replied, “We can’t wait for a lag. We’re losing time and dollars every minute we’re stuck here.”  
+
+I tried to calm him, offering to roll back to the old spreadsheet for the night shift while we troubleshoot. He shook his head. “We’ve been pulling double shifts because of this. The drivers are getting angry, the customers are calling, and the CFO is breathing down my neck.” I felt guilty; I’d known the rollout would be smoother if I’d scheduled a training session, but I was under pressure from senior leadership to implement the system before the end of the quarter.  
+
+The next day, the daytime crew praised the new dashboard—stock counts were instant, errors dropped, and the CEO sent a thank‑you note. Meanwhile, Mike’s team filed a formal complaint to HR, citing “unreasonable changes to workflow without proper notice.” I was caught between two legitimate concerns: the company’s push for efficiency and the night crew’s need for stability and clear communication.  
+
+I’ve been offered a compromise: keep the system live for day shifts, but revert to the old tracker for nights until we can run a pilot and train everyone. That means an extra $2,500 in software licensing and a month of duplicate data entry. I can also ask senior leadership to approve overtime pay for the night crew to cover the lost productivity, but the budget is already tight.  
+
+Am I the jerk for pushing the new system without ensuring the night team was ready, or am I justified in prioritizing the company’s strategic goals?  
+
+Follow Verdict Vault for more daily dilemmas and verdicts.

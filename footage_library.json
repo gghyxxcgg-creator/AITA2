@@ -55,12 +55,12 @@
         "ambient",
         "commons"
       ],
-      "usage_count": 4,
+      "usage_count": 5,
       "provider": "Wikimedia Commons",
       "credit_line": "Kingdivine, \"A cloudy sky during a rain fall in Abuja.webm\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:A_cloudy_sky_during_a_rain_fall_in_Abuja.webm",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source_title": "File:A cloudy sky during a rain fall in Abuja.webm",
-      "last_used_at": 1797575181
+      "last_used_at": 1797704176
     },
     {
       "clip_id": "commons-90145499",
@@ -341,12 +341,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 4,
+      "usage_count": 5,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Ocean surface waves 08.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_08.ogv",
       "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source_title": "File:Ocean surface waves 08.ogv",
-      "last_used_at": 1797601639
+      "last_used_at": 1797704176
     },
     {
       "clip_id": "commons-92787576",
@@ -437,12 +437,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 4,
+      "usage_count": 5,
       "provider": "Wikimedia Commons",
       "credit_line": "Jan Kranendonk (https://www.jankranendonk.nl), \"Waves at Hikkaduwa beach, Sri Lanka.webm\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Waves_at_Hikkaduwa_beach,_Sri_Lanka.webm",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source_title": "File:Waves at Hikkaduwa beach, Sri Lanka.webm",
-      "last_used_at": 1797541486
+      "last_used_at": 1797704176
     },
     {
       "clip_id": "commons-83498413",
@@ -629,12 +629,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 4,
+      "usage_count": 5,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Carpentry 08.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_08.ogv",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source_title": "File:Carpentry 08.ogv",
-      "last_used_at": 1797541486
+      "last_used_at": 1797704176
     },
     {
       "clip_id": "commons-128970520",
@@ -757,12 +757,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 4,
+      "usage_count": 5,
       "provider": "Wikimedia Commons",
       "credit_line": "Brigitte Norman, \"Industrial production in a chocolate factory.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:Industrial_production_in_a_chocolate_factory.webm",
       "license_url": "https://creativecommons.org/licenses/by/3.0",
       "source_title": "File:Industrial production in a chocolate factory.webm",
-      "last_used_at": 1797541486
+      "last_used_at": 1797704176
     },
     {
       "clip_id": "commons-188971681",
@@ -894,6 +894,6 @@
     }
   ],
   "instructions": "Add only footage with explicit written permission covering TikTok and the intended monetization. See FOOTAGE_LIBRARY.md.",
-  "last_selected_clip_id": "commons-128239897",
-  "last_selection_at": 1797688860
+  "last_selected_clip_id": "commons-92787580",
+  "last_selection_at": 1797704176
 }
