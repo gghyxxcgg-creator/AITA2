@@ -3180,6 +3180,134 @@
           "selection_status": "open_license_registry"
         }
       ]
+    },
+    "6b25e5f447b676a506439456": {
+      "story": "The moment I handed my mom the envelope, she started crying over the $3,500 she’d just spent on my wedding dress.  \n\nI’m 29, living in a modest two‑bedroom apartment in Dayton, and I’ve been planning my wedding with my fiancé, Marco, for the past year. My mom, June, has always been the one who organized everything—from tasting cakes to booking the florist—so when she said she wanted to “help with the dress” I thought she meant picking a style, not footing the whole bill.  \n\nTwo weeks before the ceremony, I received a thick, cream‑colored envelope in the mail. Inside was a glossy invoice from “Evelyn Couture” for a custom satin‑lined mermaid gown, total $3,500, with June’s signature at the bottom. I called her immediately.  \n\n“Mom, why didn’t you tell me you were paying for the dress? I thought we were splitting costs,” I said, trying to keep my voice steady.  \n\nShe sniffled, “I wanted to surprise you. I saved up for this since you were a kid. I thought it would make you happy.”  \n\nI felt a knot tighten. While I was grateful, the money was coming out of the joint savings account I share with Marco for the down‑payment on a house. We’ve been scrimping for months, and that $3,500 could have covered our first mortgage payment. Marco has been quiet all morning, his eyes flicking to his phone, likely checking his own budget spreadsheet.  \n\nLater that evening, I sat Marco down. “June paid for the dress without asking. It’s beautiful, but it’s $3,500 we were counting on for the house.” He sighed, “I love the dress, but I’m also terrified we’ll be stuck renting longer because we can’t afford the mortgage.”  \n\nJune called later, her voice shaking. “I didn’t mean to cause trouble. I just wanted to give you something special. I can return it if you want.”  \n\nNow I’m stuck between two reasonable positions: honoring my mom’s generous, albeit uncommunicated, gift, and protecting the financial plan Marco and I have built together. If we keep the dress, we’ll have to delay our house purchase; if we return it, Mom will feel her love was rejected.  \n\nAm I wrong for insisting we return the dress, or should I accept Mom’s gift and adjust our timeline?  \n\nFollow Verdict Vault for more daily dilemmas and verdicts.",
+      "category": "money",
+      "hook_style": "direct_confession",
+      "structure": "confrontation_build",
+      "length_bucket": "long",
+      "quality_score": 9.0,
+      "word_count": 412,
+      "published_recorded_at": 1797645812,
+      "metrics": {},
+      "background": [
+        {
+          "clip_id": "commons-83498418",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Carpentry_05.ogv",
+          "license": "CC BY-SA 4.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Carpentry_05.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 5,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Carpentry 05.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_05.ogv",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_title": "File:Carpentry 05.ogv",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-92787571",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_06.ogv",
+          "license": "CC0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_06.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 5,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Ocean surface waves 06.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_06.ogv",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source_title": "File:Ocean surface waves 06.ogv",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-64299522",
+          "creator": "Decorative Concrete Kingdom",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Pressure_washing_concrete_driveway.webm",
+          "license": "CC BY 2.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Pressure_washing_concrete_driveway.webm",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 5,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Decorative Concrete Kingdom, \"Pressure washing concrete driveway.webm\", CC BY 2.0, https://commons.wikimedia.org/wiki/File:Pressure_washing_concrete_driveway.webm",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "source_title": "File:Pressure washing concrete driveway.webm",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-83498425",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Carpentry_06.ogv",
+          "license": "CC BY-SA 4.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Carpentry_06.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 5,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Carpentry 06.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_06.ogv",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_title": "File:Carpentry 06.ogv",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-60079915",
+          "creator": "Brian Otto",
+          "source_url": "https://commons.wikimedia.org/wiki/File:2012_-_Hand-Sanding_A_Carved_Wood_Pole.webm",
+          "license": "CC BY 3.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:2012_-_Hand-Sanding_A_Carved_Wood_Pole.webm",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 5,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Brian Otto, \"2012 - Hand-Sanding A Carved Wood Pole.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:2012_-_Hand-Sanding_A_Carved_Wood_Pole.webm",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "source_title": "File:2012 - Hand-Sanding A Carved Wood Pole.webm",
+          "selection_status": "open_license_registry"
+        }
+      ]
     }
   }
 }
