@@ -2426,7 +2426,16 @@
       "quality_score": 7.0,
       "word_count": 491,
       "published_recorded_at": 1797541678,
-      "metrics": {},
+      "metrics": {
+        "reactions": 0.0,
+        "comments": 0.0,
+        "engagementRate": 0.0,
+        "views": 0.0,
+        "shares": 0.0,
+        "reach": 0.0,
+        "totalTimeWatched": 0.0,
+        "averageTimeWatched": 0.0
+      },
       "background": [
         {
           "clip_id": "commons-92787571",
@@ -2543,7 +2552,8 @@
           "source_title": "File:Industrial production in a chocolate factory.webm",
           "selection_status": "open_license_registry"
         }
-      ]
+      ],
+      "metrics_updated_at": "2026-12-17T21:07:58.328Z"
     },
     "6b247efe1944729d889a478b": {
       "story": "Am I the jerk — I just found out my sister’s boyfriend moved my favorite vintage turntable into his apartment without asking, and now I’m stuck choosing between family loyalty and my prized hobby.\n\nI’m 28, a graphic designer living in a two‑bedroom loft in Detroit. My older sister, Leila, 32, works as a nurse and has been dating Marco for a year. Marco’s place is a cramped third‑floor walk‑up a few blocks away; he’s always been “in the family” because Leila brings him over for holidays and we’ve all shared pizza on his tiny balcony.\n\nTwo weeks ago Marco called me in a panic. “Your turntable? I’m moving it to my place tomorrow. My roommate’s getting a new speaker system and needs a space‑saving setup. I’ll keep it safe, promise.” He sounded desperate, and I could hear the faint hum of his upstairs neighbor’s complaints about noise. I told him I’d think about it, but I didn’t want to seem like I was gatekeeping his living room.\n\nThe next day I got a text from Marco: “It’s already in my living room. I’ll bring it over tonight after work.” I was stunned. I hadn’t given final permission, but I also didn’t want to cause drama. I replied, “I’m not comfortable with you taking it without my okay. It’s a limited‑edition Technics I’ve been restoring for years.” I tried to stay calm, but my heart raced because I knew Leila would be furious if I called Marco out in front of her.\n\nLater that evening, Leila showed up at my door, eyes wide. “Marco just moved my turntable into his apartment. He says it’s safe, but I feel like he’s stealing from me.” She stared at me, waiting for a reaction. I felt torn: Marco did ask, but he also overstepped by moving it before I gave final consent. Leila’s anger was understandable—her belongings were being taken without her say—and Marco’s need for space was also valid, given his cramped setup.\n\nI told Leila I’d speak to Marco directly, but he already left for work, and the turntable was now in his living room, plugged into his bookshelf speaker. I could either demand its immediate return, risking a huge fight that might ruin the sister‑brother‑in‑law bond, or I could let it stay for a week while I figure out a compromise, feeling like I’m surrendering my hobby.\n\nSo, AITA for insisting the turntable be returned right away, potentially breaking family peace, or should I have let Marco keep it temporarily? \n\nFollow Verdict Vault for more daily dilemmas and verdicts.",
@@ -2554,7 +2564,16 @@
       "quality_score": 7.0,
       "word_count": 463,
       "published_recorded_at": 1797553918,
-      "metrics": {},
+      "metrics": {
+        "reactions": 0.0,
+        "comments": 0.0,
+        "engagementRate": 0.0,
+        "views": 0.0,
+        "shares": 0.0,
+        "reach": 0.0,
+        "totalTimeWatched": 0.0,
+        "averageTimeWatched": 0.0
+      },
       "background": [
         {
           "clip_id": "commons-92787574",
@@ -2671,7 +2690,8 @@
           "source_title": "File:Kärcher K3.550 pressure washing using a Dirtblaster wand attachment.webm",
           "selection_status": "open_license_registry"
         }
-      ]
+      ],
+      "metrics_updated_at": "2026-12-18T00:31:58.306Z"
     },
     "6b24d2ab53ff05cb2907ff50": {
       "story": "Am I the jerk — I signed a lease on a small duplex with my cousin, then backed out when I realized the rent would be split three ways.\n\nI’m 31, a freelance video editor living in a modest two‑bedroom duplex on Maple Street. My cousin, Jace, 28, works as a mechanic, and his girlfriend, Selma, 26, runs a home‑based bakery. When we first talked about moving in together, we all thought it would be a win‑win: Jace could finally afford his own place, Selma would have a kitchen with a proper oven, and I’d get a lower rent by sharing the $2,200 monthly bill with two people.\n\nWe signed the lease in June, paid the first month’s rent, and started moving our stuff. I brought my editing rig, a vintage lamp, and a stack of external drives. Jace and Selma brought a fridge, a washer, and a mountain of baking supplies. Everything seemed fine until mid‑July when my landlord sent a notice: the duplex’s occupancy limit was two adults, not three. He demanded we either remove one tenant or pay a $300 surcharge per extra occupant each month.\n\nJace was furious. “We can’t just kick Selma out,” he said, pacing the narrow hallway. “She’s my partner, and she’s paying her half. The lease is in our names, not yours.” Selma, clutching a tray of almond croissants, added, “I’m not moving because I’ve already bought a commercial‑grade oven that fits nowhere else. I’m losing money if I have to quit.”\n\nI tried to reason. “I’m not the one who signed the lease without checking the occupancy clause. I’m the one who’d have to cover the extra $300 on top of my own rent. I can’t afford that, and I’m already stretched thin with client deadlines.” I suggested we find a subletter for the third bedroom, but Jace said the landlord wouldn’t allow a sublet without his approval, and Selma argued she’d lose her bakery’s stability.\n\nThe tension grew. I started sleeping on the couch, feeling guilty for “betraying” family, yet the math was clear: $2,800 a month would force me to cut my health insurance. I offered to pay the surcharge for three months while we looked for a solution, but Jace insisted we should just move Selma out now to avoid the extra cost entirely. Selma threatened to break up with Jace if she had to leave her kitchen.\n\nNow I’m stuck between supporting my cousin’s relationship and protecting my own financial health. Should I force Selma out, ask Jace to move in alone, or break the lease entirely and find a new place? Am I the jerk for putting my own budget first in this mess?  \n\nIf you enjoyed this dilemma, follow Verdict Vault for more daily dilemmas and verdicts.",
@@ -3305,6 +3325,133 @@
           "credit_line": "Brian Otto, \"2012 - Hand-Sanding A Carved Wood Pole.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:2012_-_Hand-Sanding_A_Carved_Wood_Pole.webm",
           "license_url": "https://creativecommons.org/licenses/by/3.0",
           "source_title": "File:2012 - Hand-Sanding A Carved Wood Pole.webm",
+          "selection_status": "open_license_registry"
+        }
+      ]
+    },
+    "6b2636feb69b913abbae5483": {
+      "story": "“Did you really move the printer to the break room without asking anyone?” I asked, hearing the whirr of the machine behind the coffee machine.  \n\nI’m 34, the senior lab manager at the regional public‑health office in Cedar Falls, and the printer is the only one that can handle our daily batch of 500‑page test result PDFs. It’s been in the main workroom for three years, right next to the filing cabinets we all share. Yesterday, Maya, the new data‑entry clerk, decided to “optimize” the layout because the break room’s fridge was always full and she thought the printer would be “less of a traffic jam.” She slid it into the tiny corner beside the snack table, unplugged it, and left a note on the door: “Moved for better flow – J.”  \n\nAt first I tried to be gracious. “Thanks for trying to help, Maya,” I said, but the next morning the printer jammed on a stack of sealed reports, delaying a critical CDC submission. I spent two hours troubleshooting while the rest of the team stared at the blinking error light. When I finally got it working, I discovered the break‑room power strip couldn’t handle the load, and the whole circuit tripped, leaving the whole floor without lights for ten minutes.  \n\nMaya swore she was only trying to keep the workspace tidy. “Everyone was crowding the workroom,” she told me, eyes wide. “I thought if it was in the break room we’d all be less likely to block each other.” I get it—our space is cramped, and the coffee line is a choke point. But the printer isn’t just any piece of equipment; it’s a regulated medical device with strict uptime requirements. Moving it without a risk assessment broke protocol and cost the department an estimated $2,200 in overtime and delayed reporting.  \n\nI called a brief staff meeting, explained the fallout, and asked Maya to move the printer back. She looked embarrassed and said she’d read the manual but missed the “no relocation” clause buried in the fine print. I offered to help her redesign the workroom layout together, but she seemed upset that I’d “blamed her” in front of everyone. Now she’s threatened to quit, saying I made her feel like a scapegoat, while I feel she’s being reckless with a piece of equipment that affects public health.  \n\nSo, AITA for insisting she put the printer back where it belongs and for calling out her unilateral decision in front of the team?  \n\nFollow Verdict Vault for more daily dilemmas and verdicts.",
+      "category": "workplace",
+      "hook_style": "dialogue_open",
+      "structure": "delayed_reveal",
+      "length_bucket": "long",
+      "quality_score": 9.0,
+      "word_count": 439,
+      "published_recorded_at": 1797666558,
+      "metrics": {},
+      "background": [
+        {
+          "clip_id": "commons-188971681",
+          "creator": "Camp Camp episode: Rooster Teeth AnimationKinetic sand video: Serenity In sand",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Sludge_content_Camp_Camp.webm",
+          "license": "CC BY 3.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Sludge_content_Camp_Camp.webm",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 5,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Camp Camp episode: Rooster Teeth AnimationKinetic sand video: Serenity In sand, \"Sludge content Camp Camp.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:Sludge_content_Camp_Camp.webm",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "source_title": "File:Sludge content Camp Camp.webm",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-92787549",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_02.ogv",
+          "license": "CC0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_02.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 5,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Ocean surface waves 02.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_02.ogv",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source_title": "File:Ocean surface waves 02.ogv",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-92787577",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_07.ogv",
+          "license": "CC0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_07.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 5,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Ocean surface waves 07.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_07.ogv",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source_title": "File:Ocean surface waves 07.ogv",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-90145499",
+          "creator": "Thomas Farley",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Fern_Canyon_in_Prairie_Creek_Redwoods_State_Park.webm",
+          "license": "CC0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Fern_Canyon_in_Prairie_Creek_Redwoods_State_Park.webm",
+          "categories": [
+            "general",
+            "family"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons"
+          ],
+          "usage_count": 5,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Thomas Farley, \"Fern Canyon in Prairie Creek Redwoods State Park.webm\", CC0, https://commons.wikimedia.org/wiki/File:Fern_Canyon_in_Prairie_Creek_Redwoods_State_Park.webm",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source_title": "File:Fern Canyon in Prairie Creek Redwoods State Park.webm",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-188960240",
+          "creator": "Serenity In sand",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Very_soothing_and_relaxing_｜_Oddly_Satisfying_kineticsand_421.webm",
+          "license": "CC BY 3.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Very_soothing_and_relaxing_｜_Oddly_Satisfying_kineticsand_421.webm",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 5,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Serenity In sand, \"Very soothing and relaxing ｜ Oddly Satisfying kineticsand 421.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:Very_soothing_and_relaxing_｜_Oddly_Satisfying_kineticsand_421.webm",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "source_title": "File:Very soothing and relaxing ｜ Oddly Satisfying kineticsand 421.webm",
           "selection_status": "open_license_registry"
         }
       ]
