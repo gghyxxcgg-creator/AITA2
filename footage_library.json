@@ -117,12 +117,12 @@
         "ambient",
         "commons"
       ],
-      "usage_count": 6,
+      "usage_count": 7,
       "provider": "Wikimedia Commons",
       "credit_line": "Oliversamson1, \"Flowing stream with rippling water in Bidibidi Refugee Settlement Zone 1, Uganda.webm\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Flowing_stream_with_rippling_water_in_Bidibidi_Refugee_Settlement_Zone_1,_Uganda.webm",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source_title": "File:Flowing stream with rippling water in Bidibidi Refugee Settlement Zone 1, Uganda.webm",
-      "last_used_at": 1797780096
+      "last_used_at": 1797801638
     },
     {
       "clip_id": "commons-92787549",
@@ -181,12 +181,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 6,
+      "usage_count": 7,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Ocean surface waves 03.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_03.ogv",
       "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source_title": "File:Ocean surface waves 03.ogv",
-      "last_used_at": 1797746592
+      "last_used_at": 1797801638
     },
     {
       "clip_id": "commons-92787573",
@@ -277,12 +277,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 6,
+      "usage_count": 7,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Ocean surface waves 06.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_06.ogv",
       "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source_title": "File:Ocean surface waves 06.ogv",
-      "last_used_at": 1797717729
+      "last_used_at": 1797801638
     },
     {
       "clip_id": "commons-92787577",
@@ -565,12 +565,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 6,
+      "usage_count": 7,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Carpentry 06.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_06.ogv",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source_title": "File:Carpentry 06.ogv",
-      "last_used_at": 1797746592
+      "last_used_at": 1797801638
     },
     {
       "clip_id": "commons-83498423",
@@ -725,12 +725,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 6,
+      "usage_count": 7,
       "provider": "Wikimedia Commons",
       "credit_line": "ObserveOwl, \"Pressure washing screamer.webm\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Pressure_washing_screamer.webm",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source_title": "File:Pressure washing screamer.webm",
-      "last_used_at": 1797768110
+      "last_used_at": 1797801638
     },
     {
       "clip_id": "commons-62031330",
@@ -894,6 +894,6 @@
     }
   ],
   "instructions": "Add only footage with explicit written permission covering TikTok and the intended monetization. See FOOTAGE_LIBRARY.md.",
-  "last_selected_clip_id": "commons-83498413",
-  "last_selection_at": 1797786736
+  "last_selected_clip_id": "commons-92787550",
+  "last_selection_at": 1797801638
 }
