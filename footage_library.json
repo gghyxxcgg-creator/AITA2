@@ -86,12 +86,12 @@
         "ambient",
         "commons"
       ],
-      "usage_count": 5,
+      "usage_count": 6,
       "provider": "Wikimedia Commons",
       "credit_line": "Thomas Farley, \"Fern Canyon in Prairie Creek Redwoods State Park.webm\", CC0, https://commons.wikimedia.org/wiki/File:Fern_Canyon_in_Prairie_Creek_Redwoods_State_Park.webm",
       "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source_title": "File:Fern Canyon in Prairie Creek Redwoods State Park.webm",
-      "last_used_at": 1797666348
+      "last_used_at": 1797727440
     },
     {
       "clip_id": "commons-194583974",
@@ -405,12 +405,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 5,
+      "usage_count": 6,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Ocean surface waves 10.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_10.ogv",
       "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source_title": "File:Ocean surface waves 10.ogv",
-      "last_used_at": 1797633968
+      "last_used_at": 1797727440
     },
     {
       "clip_id": "commons-202887352",
@@ -629,12 +629,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 5,
+      "usage_count": 6,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Carpentry 08.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_08.ogv",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source_title": "File:Carpentry 08.ogv",
-      "last_used_at": 1797704176
+      "last_used_at": 1797727440
     },
     {
       "clip_id": "commons-128970520",
@@ -693,12 +693,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 5,
+      "usage_count": 6,
       "provider": "Wikimedia Commons",
       "credit_line": "Decorative Concrete Kingdom, \"Pressure washing concrete driveway.webm\", CC BY 2.0, https://commons.wikimedia.org/wiki/File:Pressure_washing_concrete_driveway.webm",
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "source_title": "File:Pressure washing concrete driveway.webm",
-      "last_used_at": 1797645699
+      "last_used_at": 1797727440
     },
     {
       "clip_id": "commons-154789213",
@@ -821,12 +821,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 5,
+      "usage_count": 6,
       "provider": "Wikimedia Commons",
       "credit_line": "Serenity In sand, \"Very soothing and relaxing \uff5c Oddly Satisfying kineticsand 421.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:Very_soothing_and_relaxing_\uff5c_Oddly_Satisfying_kineticsand_421.webm",
       "license_url": "https://creativecommons.org/licenses/by/3.0",
       "source_title": "File:Very soothing and relaxing \uff5c Oddly Satisfying kineticsand 421.webm",
-      "last_used_at": 1797666348
+      "last_used_at": 1797727440
     },
     {
       "clip_id": "commons-60079915",
@@ -894,6 +894,6 @@
     }
   ],
   "instructions": "Add only footage with explicit written permission covering TikTok and the intended monetization. See FOOTAGE_LIBRARY.md.",
-  "last_selected_clip_id": "commons-92787574",
-  "last_selection_at": 1797717729
+  "last_selected_clip_id": "commons-188960240",
+  "last_selection_at": 1797727440
 }
