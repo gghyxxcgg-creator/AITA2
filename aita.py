@@ -1146,8 +1146,8 @@ def buffer_request(query):
     return data.get("data", {})
 
 
-def get_tiktok_channel():
-    log("Finding TikTok channel in Buffer...")
+def get_buffer_channels():
+    """Return the connected Buffer channels for the configured organization."""
     organization_query = """
     query {
       account {
@@ -1164,8 +1164,6 @@ def get_tiktok_channel():
         raise RuntimeError("No Buffer organization was found.")
 
     organization_id = os.getenv("BUFFER_ORGANIZATION_ID") or organizations[0]["id"]
-
-    # JSON encoding safely quotes the organization ID for GraphQL.
     organization_literal = json.dumps(organization_id)
     channel_query = f"""
     query {{
@@ -1176,15 +1174,20 @@ def get_tiktok_channel():
       }}
     }}
     """
-    data = buffer_request(channel_query)
-    channels = data.get("channels", [])
-    requested_id = os.getenv("BUFFER_CHANNEL_ID")
+    return buffer_request(channel_query).get("channels", [])
+
+
+def get_tiktok_channel(channels=None):
+    """Find TikTok without accidentally selecting another connected platform."""
+    log("Finding TikTok channel in Buffer...")
+    channels = get_buffer_channels() if channels is None else channels
+    requested_id = os.getenv("BUFFER_TIKTOK_CHANNEL_ID") or os.getenv("BUFFER_CHANNEL_ID")
 
     if requested_id:
         for channel in channels:
             if channel.get("id") == requested_id:
                 return channel["id"]
-        raise RuntimeError("BUFFER_CHANNEL_ID was not found in this organization.")
+        raise RuntimeError("The configured TikTok channel ID was not found in this Buffer organization.")
 
     for channel in channels:
         if str(channel.get("service", "")).lower() == "tiktok":
@@ -1193,16 +1196,43 @@ def get_tiktok_channel():
 
     raise RuntimeError(
         "No TikTok channel found in Buffer. Connect TikTok to Buffer "
-        "or set BUFFER_CHANNEL_ID."
+        "or set BUFFER_TIKTOK_CHANNEL_ID."
     )
 
 
+def get_youtube_channel(channels=None):
+    """Find the connected YouTube channel; Shorts are uploaded as vertical videos."""
+    channels = get_buffer_channels() if channels is None else channels
+    requested_id = os.getenv("BUFFER_YOUTUBE_CHANNEL_ID")
+
+    if requested_id:
+        for channel in channels:
+            if channel.get("id") == requested_id:
+                return channel["id"]
+        raise RuntimeError("BUFFER_YOUTUBE_CHANNEL_ID was not found in this Buffer organization.")
+
+    for channel in channels:
+        service = str(channel.get("service", "")).lower().replace("-", "_")
+        if "youtube" in service:
+            log(f"Found YouTube channel for Shorts: {channel.get('name')} ({channel.get('service')})")
+            return channel["id"]
+
+    log("YouTube channel not found in Buffer; this run will post to TikTok only.")
+    return None
+
+
 def post_to_buffer(video_url, story, background_metadata=None):
-    channel_id = get_tiktok_channel()
+    channels = get_buffer_channels()
+    targets = [
+        ("TikTok", get_tiktok_channel(channels)),
+    ]
+    youtube_channel_id = get_youtube_channel(channels)
+    if youtube_channel_id:
+        targets.append(("YouTube Shorts", youtube_channel_id))
 
     # No AI disclaimer is inserted here. Add your disclosure in the
-    # TikTok description yourself, as you already do.
-    caption = (
+    # platform description yourself, as you already do.
+    base_caption = (
         "Am I the jerk? Let me know what you think. "
         "#aita #redditstories #storytime #reddit"
     )
@@ -1221,62 +1251,75 @@ def post_to_buffer(video_url, story, background_metadata=None):
         if item.get("credit_line")
     ))
     if credit_lines:
-        caption += "\nBackground footage: " + " | ".join(credit_lines)
+        base_caption += "\nBackground footage: " + " | ".join(credit_lines)
 
     if POST_LIVE:
-        log("POST_LIVE is yes. Adding post to Buffer queue.")
+        log("POST_LIVE is yes. Adding posts to Buffer queues.")
         save_to_draft = "false"
     else:
-        log("POST_LIVE is no. Creating a Buffer draft.")
+        log("POST_LIVE is no. Creating Buffer drafts for review.")
         save_to_draft = "true"
 
-    mutation = f"""
-    mutation {{
-      createPost(
-        input: {{
-          text: {json.dumps(caption)}
-          channelId: {json.dumps(channel_id)}
-          schedulingType: automatic
-          mode: addToQueue
-          saveToDraft: {save_to_draft}
-          assets: [
-            {{
-              video: {{
-                url: {json.dumps(video_url)}
-                metadata: {{ thumbnailOffset: 2000 }}
+    accepted_posts = []
+    failures = []
+    for platform, channel_id in targets:
+        caption = base_caption
+        if platform == "YouTube Shorts":
+            caption += "\n#Shorts"
+
+        mutation = f"""
+        mutation {{
+          createPost(
+            input: {{
+              text: {json.dumps(caption)}
+              channelId: {json.dumps(channel_id)}
+              schedulingType: automatic
+              mode: addToQueue
+              saveToDraft: {save_to_draft}
+              assets: [
+                {{
+                  video: {{
+                    url: {json.dumps(video_url)}
+                    metadata: {{ thumbnailOffset: 2000 }}
+                  }}
+                }}
+              ]
+            }}
+          ) {{
+            ... on PostActionSuccess {{
+              post {{
+                id
+                text
+                status
               }}
             }}
-          ]
-        }}
-      ) {{
-        ... on PostActionSuccess {{
-          post {{
-            id
-            text
-            status
+            ... on MutationError {{
+              message
+            }}
           }}
         }}
-        ... on MutationError {{
-          message
-        }}
-      }}
-    }}
-    """
+        """
 
-    log("Sending video to Buffer...")
-    data = buffer_request(mutation)
-    result = data.get("createPost", {})
+        try:
+            log(f"Sending video to Buffer for {platform}...")
+            data = buffer_request(mutation)
+            result = data.get("createPost", {})
+            if result.get("message"):
+                raise RuntimeError(result["message"])
+            post = result.get("post")
+            if not post:
+                raise RuntimeError(f"Unexpected Buffer response: {data}")
+            log(f"{platform} accepted post: {post.get('id')} (status: {post.get('status')})")
+            accepted_posts.append({"platform": platform, **post})
+        except Exception as error:
+            failures.append(f"{platform}: {error}")
+            log(f"{platform} Buffer submission failed: {error}")
 
-    if result.get("message"):
-        raise RuntimeError(f"Buffer could not create post: {result['message']}")
-
-    post = result.get("post")
-    if not post:
-        raise RuntimeError(f"Unexpected Buffer response: {data}")
-
-    log(f"Buffer accepted post: {post.get('id')}")
-    log(f"Buffer status: {post.get('status')}")
-    return post
+    if not accepted_posts:
+        raise RuntimeError("Buffer rejected every platform submission. " + " | ".join(failures))
+    if failures:
+        log("Some platform submissions failed; successful posts were retained: " + " | ".join(failures))
+    return accepted_posts
 
 
 # ============================================================
@@ -1313,9 +1356,10 @@ def create_one_video(index, args):
 
     if args.post:
         video_url = upload_cloudinary(video_file)
-        post = post_to_buffer(video_url, story, LAST_BACKGROUND_METADATA)
-        record_published_post(post.get("id"), story, LAST_BACKGROUND_METADATA)
-        log(f"Post created successfully: {post.get('id')}")
+        posts = post_to_buffer(video_url, story, LAST_BACKGROUND_METADATA)
+        for post in posts:
+            record_published_post(post.get("id"), story, LAST_BACKGROUND_METADATA)
+            log(f"{post.get('platform')} post created successfully: {post.get('id')}")
         video_file.unlink(missing_ok=True)
 
     log(f"Finished video {index}")
