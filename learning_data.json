@@ -4113,6 +4113,134 @@
           "selection_status": "open_license_registry"
         }
       ]
+    },
+    "6b27c446cdca2b4c2a810e55": {
+      "story": "The night I left a half‑filled trash bin on the shared hallway, my neighbor’s cat strutted out of his apartment and knocked over the lid, spilling garbage onto the floor.  \n\nI’m 27, a freelance copywriter living in a three‑unit walk‑up on Willow Street, and my downstairs neighbor, 55‑year‑old Raj, has been a quiet, friendly guy who always greets me with a “good morning” and occasionally offers homemade samosas when I’m swamped. For the past six months I’ve been working late on a big client pitch, and the building’s garbage chute is constantly jammed, so I started taking my kitchen waste to the hallway bin to avoid the smell in my tiny kitchen. I make sure to tie the bag tightly and keep it upright, but last Tuesday I was exhausted, the bin was already full, and I barely managed to slam the lid shut before the elevator dinged.  \n\nThe next morning I heard a muffled meow and then a crash. I opened my front door to see Raj standing with a horrified expression, a cat perched on his shoe, and a trail of crumpled trash leading to my door. “You left this out again,” he said, voice tight. “My cat gets scared, and the hallway smells. I’ve asked the building manager to put a lock on the bin, but they said it’s not allowed. I’m trying to keep the place clean for everyone, especially the kids downstairs.”\n\nI apologized, offered to clean it up, and suggested we both put a small sign reminding residents to close the lid properly. Raj accepted, but later that week he posted a note on the hallway board: “Please do not leave trash in the hallway. It creates pests and hazards.” I felt singled out because the note didn’t mention any other units, and I wondered if he was overreacting. I considered moving the bin to my own balcony, but the building’s fire code forbids storing trash there. I also thought about confronting Raj directly, telling him I’m already taking steps, but I didn’t want to cause tension in a building where we all rely on each other.\n\nNow I’m stuck between two uncomfortable options: keep my habit that saves me a trip to the chute and risk further complaints, or change my routine and spend extra time hauling trash down the stairs, which will cut into my already tight work schedule. Did I overstep by leaving the bin out, or is Raj being unreasonable about a minor inconvenience?  \n\nLet me know if I’m the asshole here, and feel free to follow Verdict Vault for more daily dilemmas and verdicts.",
+      "category": "workplace",
+      "hook_style": "dialogue_open",
+      "structure": "delayed_reveal",
+      "length_bucket": "long",
+      "quality_score": 6.0,
+      "word_count": 454,
+      "published_recorded_at": 1797768262,
+      "metrics": {},
+      "background": [
+        {
+          "clip_id": "commons-60079915",
+          "creator": "Brian Otto",
+          "source_url": "https://commons.wikimedia.org/wiki/File:2012_-_Hand-Sanding_A_Carved_Wood_Pole.webm",
+          "license": "CC BY 3.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:2012_-_Hand-Sanding_A_Carved_Wood_Pole.webm",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 6,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Brian Otto, \"2012 - Hand-Sanding A Carved Wood Pole.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:2012_-_Hand-Sanding_A_Carved_Wood_Pole.webm",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "source_title": "File:2012 - Hand-Sanding A Carved Wood Pole.webm",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-154789213",
+          "creator": "ObserveOwl",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Pressure_washing_screamer.webm",
+          "license": "CC BY-SA 4.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Pressure_washing_screamer.webm",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 6,
+          "provider": "Wikimedia Commons",
+          "credit_line": "ObserveOwl, \"Pressure washing screamer.webm\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Pressure_washing_screamer.webm",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_title": "File:Pressure washing screamer.webm",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-83498423",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Carpentry_07.ogv",
+          "license": "CC BY-SA 4.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Carpentry_07.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 6,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Carpentry 07.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_07.ogv",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_title": "File:Carpentry 07.ogv",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-83498418",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Carpentry_05.ogv",
+          "license": "CC BY-SA 4.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Carpentry_05.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 6,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Carpentry 05.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_05.ogv",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_title": "File:Carpentry 05.ogv",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-128239897",
+          "creator": "National Portrait Gallery",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Spaces_between_movement_and_stillness_by_Harriet_Schwarzrock.webm",
+          "license": "CC BY 3.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Spaces_between_movement_and_stillness_by_Harriet_Schwarzrock.webm",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 6,
+          "provider": "Wikimedia Commons",
+          "credit_line": "National Portrait Gallery, \"Spaces between movement and stillness by Harriet Schwarzrock.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:Spaces_between_movement_and_stillness_by_Harriet_Schwarzrock.webm",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "source_title": "File:Spaces between movement and stillness by Harriet Schwarzrock.webm",
+          "selection_status": "open_license_registry"
+        }
+      ]
     }
   }
 }
