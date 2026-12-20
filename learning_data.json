@@ -2976,7 +2976,16 @@
       "quality_score": 9.0,
       "word_count": 459,
       "published_recorded_at": 1797619774,
-      "metrics": {},
+      "metrics": {
+        "reactions": 0.0,
+        "comments": 0.0,
+        "engagementRate": 0.0,
+        "views": 0.0,
+        "shares": 0.0,
+        "reach": 0.0,
+        "totalTimeWatched": 0.0,
+        "averageTimeWatched": 0.0
+      },
       "background": [
         {
           "clip_id": "commons-188971681",
@@ -3092,7 +3101,8 @@
           "source_title": "File:Ocean surface waves 03.ogv",
           "selection_status": "open_license_registry"
         }
-      ]
+      ],
+      "metrics_updated_at": "2026-12-18T18:49:34.843Z"
     },
     "6b25b8a0042aeecba4678adb": {
       "story": "“Did you just reassign the night shift without telling me?” I asked, eyes glued to the blinking red icon on the staff board.  \n\nI’m 31, a senior chef at “The Ember,” a 70‑seat farm‑to‑table restaurant downtown. My sous‑chef, Maya, 28, has been with me since I opened the place two years ago, and we’ve always split the schedule decisions 50/50. Yesterday, the owner, Mr. Hsu, announced a sudden “VIP dinner” for a local tech fundraiser, pushing the event to the same night we already had a fully staffed dinner service. He asked Maya to take the lead on the VIP table and, without consulting me, moved Maya’s entire team—including our pastry chef, line cooks, and even my own prep slot—to that night, leaving me with just a skeleton crew for the regular service.\n\nI tried to stay calm. “I understand the VIP is important, but we’ve already promised a full menu to our regulars. If we’re short‑staffed, the quality will slip and we’ll lose repeat customers.” Maya shrugged, “I’m covering the VIP, so I’ll be there all night. You’ll manage the rest, right? The owner said it’s a one‑off, and he’ll pay us extra.”  \n\nThe next morning, the prep station was a mess. Our dishwasher broke, the herb garden’s deliveries were delayed, and the only line cook left was still nursing a flu. I spent the entire lunch rush running back and forth, pulling plates, and apologizing to diners who could tell something was off. By dinner, the kitchen was exhausted, and I had to send out a few dishes unfinished. Mr. Hsu praised Maya’s flawless VIP service, but the regular floor manager gave me a thin‑lipped “good job” before walking away.\n\nThat night, after the last plate was cleared, I confronted Maya in the walk‑in. “You knew we’d be short‑staffed and still took the extra shift without looping me in. I feel like you abandoned the team.” She crossed her arms, “I was following the owner’s directive. You always say we have to be flexible. I’m not the one who gets the credit for the VIP, but I’m the one who loses my night’s rest.”  \n\nNow I’m stuck between backing Maya up—she did what the owner asked—and standing up for the crew that relied on my schedule. Should I call Mr. Hsu and demand a fairer split of responsibilities, or let Maya take the blame for the chaos?  \n\nAITA for pushing back on Maya’s decision, or am I being unreasonable?  \n\nFollow Verdict Vault for more daily dilemmas and verdicts.",
@@ -3103,7 +3113,16 @@
       "quality_score": 9.0,
       "word_count": 454,
       "published_recorded_at": 1797634208,
-      "metrics": {},
+      "metrics": {
+        "reactions": 0.0,
+        "comments": 0.0,
+        "engagementRate": 0.0,
+        "views": 0.0,
+        "shares": 0.0,
+        "reach": 0.0,
+        "totalTimeWatched": 0.0,
+        "averageTimeWatched": 0.0
+      },
       "background": [
         {
           "clip_id": "commons-92787583",
@@ -3219,7 +3238,8 @@
           "source_title": "File:Ocean surface waves 05.ogv",
           "selection_status": "open_license_registry"
         }
-      ]
+      ],
+      "metrics_updated_at": "2026-12-18T22:50:08.298Z"
     },
     "6b25e5f447b676a506439456": {
       "story": "The moment I handed my mom the envelope, she started crying over the $3,500 she’d just spent on my wedding dress.  \n\nI’m 29, living in a modest two‑bedroom apartment in Dayton, and I’ve been planning my wedding with my fiancé, Marco, for the past year. My mom, June, has always been the one who organized everything—from tasting cakes to booking the florist—so when she said she wanted to “help with the dress” I thought she meant picking a style, not footing the whole bill.  \n\nTwo weeks before the ceremony, I received a thick, cream‑colored envelope in the mail. Inside was a glossy invoice from “Evelyn Couture” for a custom satin‑lined mermaid gown, total $3,500, with June’s signature at the bottom. I called her immediately.  \n\n“Mom, why didn’t you tell me you were paying for the dress? I thought we were splitting costs,” I said, trying to keep my voice steady.  \n\nShe sniffled, “I wanted to surprise you. I saved up for this since you were a kid. I thought it would make you happy.”  \n\nI felt a knot tighten. While I was grateful, the money was coming out of the joint savings account I share with Marco for the down‑payment on a house. We’ve been scrimping for months, and that $3,500 could have covered our first mortgage payment. Marco has been quiet all morning, his eyes flicking to his phone, likely checking his own budget spreadsheet.  \n\nLater that evening, I sat Marco down. “June paid for the dress without asking. It’s beautiful, but it’s $3,500 we were counting on for the house.” He sighed, “I love the dress, but I’m also terrified we’ll be stuck renting longer because we can’t afford the mortgage.”  \n\nJune called later, her voice shaking. “I didn’t mean to cause trouble. I just wanted to give you something special. I can return it if you want.”  \n\nNow I’m stuck between two reasonable positions: honoring my mom’s generous, albeit uncommunicated, gift, and protecting the financial plan Marco and I have built together. If we keep the dress, we’ll have to delay our house purchase; if we return it, Mom will feel her love was rejected.  \n\nAm I wrong for insisting we return the dress, or should I accept Mom’s gift and adjust our timeline?  \n\nFollow Verdict Vault for more daily dilemmas and verdicts.",
@@ -4364,6 +4384,134 @@
           "credit_line": "Mostafameraji, \"Ocean surface waves 04.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_04.ogv",
           "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
           "source_title": "File:Ocean surface waves 04.ogv",
+          "selection_status": "open_license_registry"
+        }
+      ]
+    },
+    "6b280ccec7a6e541bd4f3b34": {
+      "story": "“Did you really move the backup server to the mezzanine without telling anyone?” I asked, watching the blinking red light on the rack flicker.  \n\nI’m 31, the IT manager at a midsize fintech firm in Charlotte, and the server in question houses nightly transaction logs that the compliance team needs by 6 a.m. My teammate, Arjun, 28, is the senior systems engineer who’s been handling the hardware upgrades for the past month. When the new Dell rack arrived, he suggested we relocate the old backup unit to the empty mezzanine space to free up floor room for a demo wall. I trusted his judgment and signed off, assuming he’d update the change‑control log and inform the night‑shift crew.\n\nThe next night, the night‑ops team discovered the backup drive missing from the server room. “We can’t pull the logs for the morning audit,” whispered Maya, the compliance analyst, as she stared at the empty rack slot. The night‑ops tech, Luis, spent an hour crawling up the mezzanine stairs, trying to locate the unit, only to find it humming quietly under a dusty fluorescent light. By the time we retrieved it, the logs for the last three nights were corrupted because the server had rebooted during the move.\n\nArjun insisted the move was harmless. “We ran a quick sanity check, and the unit powered up fine. The logs are still there; you just need to re‑index them.” He showed me a spreadsheet with a single line: “Backup relocation – completed 03/12, no issues.” I pointed out the compliance deadline and the extra work the night crew now had to redo, and he replied, “I thought you’d handle the communication. I was just doing the physical move.”\n\nI felt torn. On one hand, Arjun did what he believed was a reasonable efficiency tweak, and he didn’t intend to cause trouble. On the other, I’m responsible for ensuring all changes are documented and communicated, especially when they affect critical compliance data. The night crew is already stretched thin, and the audit report will be delayed, which could cost the company a hefty fine.\n\nI’m about to call an all‑hands meeting to formally reprimand Arjun for bypassing protocol, but I also recognize I didn’t enforce the change‑control process enough. Am I the asshole for planning to discipline him, or should I take the blame for the oversight and let him off the hook?  \n\nFollow Verdict Vault for more daily dilemmas and verdicts.",
+      "category": "workplace",
+      "hook_style": "dialogue_open",
+      "structure": "confrontation_build",
+      "length_bucket": "long",
+      "quality_score": 8.0,
+      "word_count": 424,
+      "published_recorded_at": 1797786831,
+      "metrics": {},
+      "background": [
+        {
+          "clip_id": "commons-128970520",
+          "creator": "PondguruEdited down from the original by Veikk0.ma",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Kärcher_K3.550_pressure_washing_using_a_Dirtblaster_wand_attachment.webm",
+          "license": "CC BY 3.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Kärcher_K3.550_pressure_washing_using_a_Dirtblaster_wand_attachment.webm",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 6,
+          "provider": "Wikimedia Commons",
+          "credit_line": "PondguruEdited down from the original by Veikk0.ma, \"Kärcher K3.550 pressure washing using a Dirtblaster wand attachment.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:Kärcher_K3.550_pressure_washing_using_a_Dirtblaster_wand_attachment.webm",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "source_title": "File:Kärcher K3.550 pressure washing using a Dirtblaster wand attachment.webm",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-92787576",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_09.ogv",
+          "license": "CC0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_09.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 6,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Ocean surface waves 09.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_09.ogv",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source_title": "File:Ocean surface waves 09.ogv",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-83498418",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Carpentry_05.ogv",
+          "license": "CC BY-SA 4.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Carpentry_05.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 7,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Carpentry 05.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_05.ogv",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_title": "File:Carpentry 05.ogv",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-83498423",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Carpentry_07.ogv",
+          "license": "CC BY-SA 4.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Carpentry_07.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 7,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Carpentry 07.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_07.ogv",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_title": "File:Carpentry 07.ogv",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-83498413",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Carpentry_02.ogv",
+          "license": "CC BY-SA 4.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Carpentry_02.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 7,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Carpentry 02.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_02.ogv",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_title": "File:Carpentry 02.ogv",
           "selection_status": "open_license_registry"
         }
       ]

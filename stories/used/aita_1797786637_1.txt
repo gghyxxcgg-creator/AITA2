@@ -1,0 +1,13 @@
+“Did you really move the backup server to the mezzanine without telling anyone?” I asked, watching the blinking red light on the rack flicker.  
+
+I’m 31, the IT manager at a midsize fintech firm in Charlotte, and the server in question houses nightly transaction logs that the compliance team needs by 6 a.m. My teammate, Arjun, 28, is the senior systems engineer who’s been handling the hardware upgrades for the past month. When the new Dell rack arrived, he suggested we relocate the old backup unit to the empty mezzanine space to free up floor room for a demo wall. I trusted his judgment and signed off, assuming he’d update the change‑control log and inform the night‑shift crew.
+
+The next night, the night‑ops team discovered the backup drive missing from the server room. “We can’t pull the logs for the morning audit,” whispered Maya, the compliance analyst, as she stared at the empty rack slot. The night‑ops tech, Luis, spent an hour crawling up the mezzanine stairs, trying to locate the unit, only to find it humming quietly under a dusty fluorescent light. By the time we retrieved it, the logs for the last three nights were corrupted because the server had rebooted during the move.
+
+Arjun insisted the move was harmless. “We ran a quick sanity check, and the unit powered up fine. The logs are still there; you just need to re‑index them.” He showed me a spreadsheet with a single line: “Backup relocation – completed 03/12, no issues.” I pointed out the compliance deadline and the extra work the night crew now had to redo, and he replied, “I thought you’d handle the communication. I was just doing the physical move.”
+
+I felt torn. On one hand, Arjun did what he believed was a reasonable efficiency tweak, and he didn’t intend to cause trouble. On the other, I’m responsible for ensuring all changes are documented and communicated, especially when they affect critical compliance data. The night crew is already stretched thin, and the audit report will be delayed, which could cost the company a hefty fine.
+
+I’m about to call an all‑hands meeting to formally reprimand Arjun for bypassing protocol, but I also recognize I didn’t enforce the change‑control process enough. Am I the asshole for planning to discipline him, or should I take the blame for the oversight and let him off the hook?  
+
+Follow Verdict Vault for more daily dilemmas and verdicts.
