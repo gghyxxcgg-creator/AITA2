@@ -2839,7 +2839,16 @@
       "quality_score": 9.0,
       "word_count": 504,
       "published_recorded_at": 1797601847,
-      "metrics": {},
+      "metrics": {
+        "reactions": 0.0,
+        "comments": 0.0,
+        "engagementRate": 0.0,
+        "views": 0.0,
+        "shares": 0.0,
+        "reach": 0.0,
+        "totalTimeWatched": 0.0,
+        "averageTimeWatched": 0.0
+      },
       "background": [
         {
           "clip_id": "commons-83498418",
@@ -2955,7 +2964,8 @@
           "source_title": "File:Pressure washing screamer.webm",
           "selection_status": "open_license_registry"
         }
-      ]
+      ],
+      "metrics_updated_at": "2026-12-18T13:50:46.938Z"
     },
     "6b25803e6fd6c774bcc19788": {
       "story": "I spent $2,200 on a custom kitchen island for my sister’s new condo, only to learn she’d already paid the contractor to install a marble countertop that night.  \n\nI’m 29, a graphic designer living in a walk‑up on 5th Street, and my 32‑year‑old sister, Lila, just bought a one‑bedroom unit across the hall from me. She asked me to help “make the place feel like home,” so I ordered a modular island with built‑in wine rack, cutting board, and a set of drawers for her growing collection of cookbooks. I chose a warm walnut finish that matched her cabinets and even had her initials laser‑etched on the front. Shipping was scheduled for next Friday, and I’d already paid the full amount.\n\nTwo weeks later, Lila called, excited, “Mom’s finally cleared the loan, so we can start the remodel tomorrow! The contractor wants to start with the countertops, and they’ve already ordered a Carrara marble slab.” I was stunned. “I already paid for the island… I thought we’d coordinate,” I said, trying to keep my voice level. She sounded apologetic but firm: “I’m sorry, I didn’t know you’d already bought it. The contractor’s timeline can’t shift; the marble needs a 10‑day lead time. If we wait, we lose the discount.”\n\nI tried to explain how much I’d already invested and how the island would actually complement the marble, but Lila kept circling back to the contractor’s schedule. “I don’t want to hold up the whole project,” she said. “We’ve already paid a deposit, and the builder’s crew is booked solid for the next month.”\n\nI offered to keep the island for a future remodel or to store it until Lila’s next renovation phase, but she insisted the space was already being designed around the marble countertop dimensions, and the island would clash with the planned island placement. “I love the idea, but we can’t redo the whole layout,” she said, sounding torn.\n\nNow I’m stuck with a paid‑for piece of furniture I can’t use, and Lila feels I’m being unreasonable for demanding a refund or a swap. I could ask her to reimburse me, but that would strain the sibling bond and potentially delay her move‑in. I could also keep the island and try to sell it, but that feels like I’m abandoning her after she’s already invested so much.\n\nAITA for insisting Lila cover the cost or find a way to use the island now, even though she’s already committed to a different design plan?  \n\nFollow Verdict Vault for more daily dilemmas and verdicts.",
@@ -3972,6 +3982,134 @@
           "credit_line": "Serenity In sand, \"Very soothing and relaxing ｜ Oddly Satisfying kineticsand 421.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:Very_soothing_and_relaxing_｜_Oddly_Satisfying_kineticsand_421.webm",
           "license_url": "https://creativecommons.org/licenses/by/3.0",
           "source_title": "File:Very soothing and relaxing ｜ Oddly Satisfying kineticsand 421.webm",
+          "selection_status": "open_license_registry"
+        }
+      ]
+    },
+    "6b2770e7cdca2b4c2a639244": {
+      "story": "“Did you just hand the client the prototype without the safety checklist?” I snapped, watching the sleek drone hover over the testing bay.  \n\nI’m 33, the lead hardware engineer at AeroPulse, a small startup building delivery drones in Denver. My teammate, Priya, 29, is the senior firmware specialist who’s been with the company since day one. Yesterday, we received an urgent request from a big retail client: they needed a demo unit by Friday to lock in a $1.2 million contract. The deadline was tight, but we both knew the pre‑flight safety protocol was non‑negotiable—especially after the near‑miss incident three months ago when a prototype lost altitude and crashed into a wall.\n\nPriya had been working overtime for a week, eyes bloodshot, coffee‑stained shirts becoming the norm. On Thursday night, she sent a quick Slack message: “I’ve got the firmware flash done, battery calibrated, and the client’s demo video ready. I’ll ship it first thing tomorrow. We can’t afford another delay.” I replied with a brief, “Sounds good,” trusting she’d run the final checklist.\n\nWhen I arrived at the lab Friday morning, I saw the drone already boxed, a shipping label affixed, and Priya loading it onto the courier’s cart. The safety checklist sat on my desk, half‑filled, its last line—“Final flight test completed and logged”—blank. My heart pounded. “Priya, we can’t send this without that test,” I said, trying to keep my voice level.\n\nShe sighed, shoulders slumping. “We’ve already promised the client. If we hold it up now, they’ll pull the deal and we lose the funding for the next round. I’ve double‑checked the firmware; the only thing missing is the paperwork. It’s just a form.”\n\nI could feel the weight of the upcoming contract pressing on both of us. If I insisted on the test, we’d likely miss the deadline, jeopardizing the company’s cash flow and possibly laying off two technicians. If we shipped as‑is and something went wrong during the client’s demo, we’d risk a serious safety incident, potential lawsuits, and a damaged reputation that could close doors forever.\n\nAfter a tense five‑minute back‑and‑forth, I made a call to our CFO, who told me the client’s legal team required a signed safety compliance certificate. That meant we’d have to delay at least a day to run the test and generate the paperwork. I told Priya we’d ship the drone with a note explaining the brief delay and offering a complimentary extra flight hour for the client’s internal testing.\n\nNow the client’s reps are fuming about the postponement, and Priya is visibly upset, feeling I’ve undermined her hard work. I’ve also been warned that missing the contract could force us to cut back development on future projects.  \n\nAm I the jerk for insisting on the safety checklist and putting the deadline at risk?  \n\nFollow Verdict Vault for more daily dilemmas and verdicts.",
+      "category": "workplace",
+      "hook_style": "dialogue_open",
+      "structure": "confrontation_build",
+      "length_bucket": "long",
+      "quality_score": 9.0,
+      "word_count": 513,
+      "published_recorded_at": 1797746919,
+      "metrics": {},
+      "background": [
+        {
+          "clip_id": "commons-92787549",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_02.ogv",
+          "license": "CC0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_02.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 6,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Ocean surface waves 02.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_02.ogv",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source_title": "File:Ocean surface waves 02.ogv",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-202887352",
+          "creator": "Jan Kranendonk (https://www.jankranendonk.nl)",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Waves_at_Hikkaduwa_beach,_Sri_Lanka.webm",
+          "license": "CC BY-SA 4.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Waves_at_Hikkaduwa_beach,_Sri_Lanka.webm",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 6,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Jan Kranendonk (https://www.jankranendonk.nl), \"Waves at Hikkaduwa beach, Sri Lanka.webm\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Waves_at_Hikkaduwa_beach,_Sri_Lanka.webm",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_title": "File:Waves at Hikkaduwa beach, Sri Lanka.webm",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-92787580",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_08.ogv",
+          "license": "CC0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_08.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 6,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Ocean surface waves 08.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_08.ogv",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source_title": "File:Ocean surface waves 08.ogv",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-92787550",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_03.ogv",
+          "license": "CC0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_03.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 6,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Ocean surface waves 03.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_03.ogv",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source_title": "File:Ocean surface waves 03.ogv",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-83498425",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Carpentry_06.ogv",
+          "license": "CC BY-SA 4.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Carpentry_06.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 6,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Carpentry 06.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_06.ogv",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_title": "File:Carpentry 06.ogv",
           "selection_status": "open_license_registry"
         }
       ]

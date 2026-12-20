@@ -149,12 +149,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 5,
+      "usage_count": 6,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Ocean surface waves 02.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_02.ogv",
       "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source_title": "File:Ocean surface waves 02.ogv",
-      "last_used_at": 1797666348
+      "last_used_at": 1797746592
     },
     {
       "clip_id": "commons-92787550",
@@ -181,12 +181,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 5,
+      "usage_count": 6,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Ocean surface waves 03.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_03.ogv",
       "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source_title": "File:Ocean surface waves 03.ogv",
-      "last_used_at": 1797619597
+      "last_used_at": 1797746592
     },
     {
       "clip_id": "commons-92787573",
@@ -341,12 +341,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 5,
+      "usage_count": 6,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Ocean surface waves 08.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_08.ogv",
       "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source_title": "File:Ocean surface waves 08.ogv",
-      "last_used_at": 1797704176
+      "last_used_at": 1797746592
     },
     {
       "clip_id": "commons-92787576",
@@ -437,12 +437,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 5,
+      "usage_count": 6,
       "provider": "Wikimedia Commons",
       "credit_line": "Jan Kranendonk (https://www.jankranendonk.nl), \"Waves at Hikkaduwa beach, Sri Lanka.webm\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Waves_at_Hikkaduwa_beach,_Sri_Lanka.webm",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source_title": "File:Waves at Hikkaduwa beach, Sri Lanka.webm",
-      "last_used_at": 1797704176
+      "last_used_at": 1797746592
     },
     {
       "clip_id": "commons-83498413",
@@ -565,12 +565,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 5,
+      "usage_count": 6,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Carpentry 06.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_06.ogv",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source_title": "File:Carpentry 06.ogv",
-      "last_used_at": 1797645699
+      "last_used_at": 1797746592
     },
     {
       "clip_id": "commons-83498423",
@@ -894,6 +894,6 @@
     }
   ],
   "instructions": "Add only footage with explicit written permission covering TikTok and the intended monetization. See FOOTAGE_LIBRARY.md.",
-  "last_selected_clip_id": "commons-188960240",
-  "last_selection_at": 1797727440
+  "last_selected_clip_id": "commons-83498425",
+  "last_selection_at": 1797746592
 }

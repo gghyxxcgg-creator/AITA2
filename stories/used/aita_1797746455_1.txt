@@ -1,0 +1,19 @@
+“Did you just hand the client the prototype without the safety checklist?” I snapped, watching the sleek drone hover over the testing bay.  
+
+I’m 33, the lead hardware engineer at AeroPulse, a small startup building delivery drones in Denver. My teammate, Priya, 29, is the senior firmware specialist who’s been with the company since day one. Yesterday, we received an urgent request from a big retail client: they needed a demo unit by Friday to lock in a $1.2 million contract. The deadline was tight, but we both knew the pre‑flight safety protocol was non‑negotiable—especially after the near‑miss incident three months ago when a prototype lost altitude and crashed into a wall.
+
+Priya had been working overtime for a week, eyes bloodshot, coffee‑stained shirts becoming the norm. On Thursday night, she sent a quick Slack message: “I’ve got the firmware flash done, battery calibrated, and the client’s demo video ready. I’ll ship it first thing tomorrow. We can’t afford another delay.” I replied with a brief, “Sounds good,” trusting she’d run the final checklist.
+
+When I arrived at the lab Friday morning, I saw the drone already boxed, a shipping label affixed, and Priya loading it onto the courier’s cart. The safety checklist sat on my desk, half‑filled, its last line—“Final flight test completed and logged”—blank. My heart pounded. “Priya, we can’t send this without that test,” I said, trying to keep my voice level.
+
+She sighed, shoulders slumping. “We’ve already promised the client. If we hold it up now, they’ll pull the deal and we lose the funding for the next round. I’ve double‑checked the firmware; the only thing missing is the paperwork. It’s just a form.”
+
+I could feel the weight of the upcoming contract pressing on both of us. If I insisted on the test, we’d likely miss the deadline, jeopardizing the company’s cash flow and possibly laying off two technicians. If we shipped as‑is and something went wrong during the client’s demo, we’d risk a serious safety incident, potential lawsuits, and a damaged reputation that could close doors forever.
+
+After a tense five‑minute back‑and‑forth, I made a call to our CFO, who told me the client’s legal team required a signed safety compliance certificate. That meant we’d have to delay at least a day to run the test and generate the paperwork. I told Priya we’d ship the drone with a note explaining the brief delay and offering a complimentary extra flight hour for the client’s internal testing.
+
+Now the client’s reps are fuming about the postponement, and Priya is visibly upset, feeling I’ve undermined her hard work. I’ve also been warned that missing the contract could force us to cut back development on future projects.  
+
+Am I the jerk for insisting on the safety checklist and putting the deadline at risk?  
+
+Follow Verdict Vault for more daily dilemmas and verdicts.
