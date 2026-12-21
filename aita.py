@@ -1242,6 +1242,16 @@ def get_youtube_channel(channels=None):
     return None
 
 
+def youtube_title_from_story(story):
+    """Build a valid, readable YouTube title from the story's opening."""
+    text = re.sub(r"\\s+", " ", str(story or "")).strip()
+    first = re.split(r"(?<=[.!?])\\s+", text, maxsplit=1)[0].strip()
+    title = first if first else "Am I the Jerk? Reddit Story"
+    title = re.sub(r"[<>]", "", title)
+    title = re.sub(r"\\s+", " ", title).strip(" -:|")
+    return (title or "Am I the Jerk? Reddit Story")[:100].rstrip()
+
+
 def post_to_buffer(video_url, story, background_metadata=None):
     """Try each connected platform independently; Buffer limits must not stop video generation."""
     targets = []
@@ -1304,7 +1314,20 @@ def post_to_buffer(video_url, story, background_metadata=None):
     for platform, channel_id in targets:
         caption = base_caption
         if platform == "YouTube Shorts":
-            caption += "\n#Shorts"
+            caption += "\\n#Shorts"
+            youtube_title = youtube_title_from_story(story)
+            # YouTube requires title and category metadata for automatic publishing.
+            youtube_metadata = f"""
+              metadata: {{
+                youtube: {{
+                  title: {json.dumps(youtube_title)}
+                  categoryId: "22"
+                }}
+              }}
+            """
+            log(f"YouTube Shorts metadata: title={youtube_title!r}, category=People & Blogs (22)")
+        else:
+            youtube_metadata = ""
 
         mutation = f"""
         mutation {{
@@ -1315,6 +1338,7 @@ def post_to_buffer(video_url, story, background_metadata=None):
               schedulingType: automatic
               mode: addToQueue
               saveToDraft: {save_to_draft}
+              {youtube_metadata}
               assets: [
                 {{
                   video: {{
