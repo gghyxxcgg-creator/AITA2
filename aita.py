@@ -1163,18 +1163,39 @@ def get_buffer_channels():
     if not organizations:
         raise RuntimeError("No Buffer organization was found.")
 
-    organization_id = os.getenv("BUFFER_ORGANIZATION_ID") or organizations[0]["id"]
-    organization_literal = json.dumps(organization_id)
-    channel_query = f"""
-    query {{
-      channels(input: {{ organizationId: {organization_literal} }}) {{
-        id
-        name
-        service
-      }}
-    }}
-    """
-    return buffer_request(channel_query).get("channels", [])
+    configured_organization_id = os.getenv("BUFFER_ORGANIZATION_ID")
+    selected_organizations = (
+        [org for org in organizations if org.get("id") == configured_organization_id]
+        if configured_organization_id
+        else organizations
+    )
+    if configured_organization_id and not selected_organizations:
+        raise RuntimeError("BUFFER_ORGANIZATION_ID was not found in this Buffer account.")
+
+    all_channels = []
+    for organization in selected_organizations:
+        organization_literal = json.dumps(organization["id"])
+        channel_query = f"""
+        query {{
+          channels(input: {{ organizationId: {organization_literal} }}) {{
+            id
+            name
+            service
+          }}
+        }}
+        """
+        org_channels = buffer_request(channel_query).get("channels", [])
+        log(
+            f"Buffer organization '{organization.get('name')}' "
+            f"({organization.get('id')}) returned {len(org_channels)} channel(s): "
+            + ", ".join(
+                f"{channel.get('name')} [service={channel.get('service')}, id={channel.get('id')}]"
+                for channel in org_channels
+            )
+        )
+        all_channels.extend(org_channels)
+
+    return all_channels
 
 
 def get_tiktok_channel(channels=None):
