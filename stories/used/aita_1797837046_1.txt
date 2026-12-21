@@ -1,0 +1,13 @@
+The night the street‑light flickered out, I realized my neighbor’s new solar charger was draining my shared driveway’s limited power.
+
+I’m 30, a graphic designer living in a two‑bedroom duplex on Cedar Lane, and my neighbor, Omar, just moved in two months ago. The building’s old wiring only supports a single 15‑amp circuit for the driveway lights, the mailbox lock, and the intercom. When the utility company finally upgraded the panel, they gave us a modest 30‑amp sub‑panel for common areas, and the landlord told us to keep usage reasonable.
+
+Omar is an avid camper and installed a 200‑watt solar charger on the porch to keep his portable fridge running for weekend trips. He told me it was “tiny” and would only run at night when the street‑light is on. The first week, the light stayed bright, but after the storm last Thursday the light went out. The next morning I found the intercom dead, the mailbox lock stuck, and the driveway barely lit. My sister was walking her dog at 7 am and almost tripped over the dark steps, so I called the landlord.
+
+The landlord sent an electrician who confirmed the circuit was overloaded. He said the solar charger, when the light is off, automatically draws power from the shared line to keep its battery topped up, essentially stealing from the common circuit. He gave us two options: either Omar removes the charger or we all upgrade to a dedicated 20‑amp line for his device, which would cost $400 split among the three tenants.
+
+I talked to Omar about it. He was defensive, saying the charger was his “right” after paying extra for the upgrade, and that he’d been using it responsibly. He offered to pay the full $400 himself, but the landlord’s policy requires the cost be shared because the wiring change affects the whole building. I suggested we each chip in $133, but Omar claimed that would be unfair since he’s the only one benefitting. He then threatened to move out if we forced him to uninstall the charger, which would leave the landlord with a vacancy and loss of rent.
+
+Now I’m stuck between insisting on a fair split for the upgrade, which seems reasonable, and letting Omar keep his charger at his expense, which would set a precedent for other tenants to overload the circuit. Am I being unreasonable for demanding a shared cost, or should I have let Omar foot the whole bill to avoid conflict?
+
+Follow Verdict Vault for more daily dilemmas and verdicts.
