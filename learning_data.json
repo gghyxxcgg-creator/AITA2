@@ -3250,7 +3250,16 @@
       "quality_score": 9.0,
       "word_count": 412,
       "published_recorded_at": 1797645812,
-      "metrics": {},
+      "metrics": {
+        "reactions": 0.0,
+        "comments": 0.0,
+        "engagementRate": 0.0,
+        "views": 0.0,
+        "shares": 0.0,
+        "reach": 0.0,
+        "totalTimeWatched": 0.0,
+        "averageTimeWatched": 0.0
+      },
       "background": [
         {
           "clip_id": "commons-83498418",
@@ -3367,7 +3376,8 @@
           "source_title": "File:2012 - Hand-Sanding A Carved Wood Pole.webm",
           "selection_status": "open_license_registry"
         }
-      ]
+      ],
+      "metrics_updated_at": "2026-12-19T02:03:32.213Z"
     },
     "6b2636feb69b913abbae5483": {
       "story": "“Did you really move the printer to the break room without asking anyone?” I asked, hearing the whirr of the machine behind the coffee machine.  \n\nI’m 34, the senior lab manager at the regional public‑health office in Cedar Falls, and the printer is the only one that can handle our daily batch of 500‑page test result PDFs. It’s been in the main workroom for three years, right next to the filing cabinets we all share. Yesterday, Maya, the new data‑entry clerk, decided to “optimize” the layout because the break room’s fridge was always full and she thought the printer would be “less of a traffic jam.” She slid it into the tiny corner beside the snack table, unplugged it, and left a note on the door: “Moved for better flow – J.”  \n\nAt first I tried to be gracious. “Thanks for trying to help, Maya,” I said, but the next morning the printer jammed on a stack of sealed reports, delaying a critical CDC submission. I spent two hours troubleshooting while the rest of the team stared at the blinking error light. When I finally got it working, I discovered the break‑room power strip couldn’t handle the load, and the whole circuit tripped, leaving the whole floor without lights for ten minutes.  \n\nMaya swore she was only trying to keep the workspace tidy. “Everyone was crowding the workroom,” she told me, eyes wide. “I thought if it was in the break room we’d all be less likely to block each other.” I get it—our space is cramped, and the coffee line is a choke point. But the printer isn’t just any piece of equipment; it’s a regulated medical device with strict uptime requirements. Moving it without a risk assessment broke protocol and cost the department an estimated $2,200 in overtime and delayed reporting.  \n\nI called a brief staff meeting, explained the fallout, and asked Maya to move the printer back. She looked embarrassed and said she’d read the manual but missed the “no relocation” clause buried in the fine print. I offered to help her redesign the workroom layout together, but she seemed upset that I’d “blamed her” in front of everyone. Now she’s threatened to quit, saying I made her feel like a scapegoat, while I feel she’s being reckless with a piece of equipment that affects public health.  \n\nSo, AITA for insisting she put the printer back where it belongs and for calling out her unilateral decision in front of the team?  \n\nFollow Verdict Vault for more daily dilemmas and verdicts.",
@@ -3378,7 +3388,16 @@
       "quality_score": 9.0,
       "word_count": 439,
       "published_recorded_at": 1797666558,
-      "metrics": {},
+      "metrics": {
+        "reactions": 0.0,
+        "comments": 0.0,
+        "engagementRate": 0.0,
+        "views": 0.0,
+        "shares": 0.0,
+        "reach": 0.0,
+        "totalTimeWatched": 0.0,
+        "averageTimeWatched": 0.0
+      },
       "background": [
         {
           "clip_id": "commons-188971681",
@@ -3494,7 +3513,8 @@
           "source_title": "File:Very soothing and relaxing ｜ Oddly Satisfying kineticsand 421.webm",
           "selection_status": "open_license_registry"
         }
-      ]
+      ],
+      "metrics_updated_at": "2026-12-19T07:49:18.863Z"
     },
     "6b268f17bd21f8f7dd20d64d": {
       "story": "“Did you really cancel the client presentation without running it by me first?” I asked, hearing the low hum of the conference room projector wind down.  \n\nI’m 34, a senior account manager at a mid‑size PR firm in Raleigh, and the presentation was the culmination of three months of work for our biggest tech client, NovaCore. My teammate, Priya—sorry, Priya is banned, use **Sofia**—a talented copywriter who’s been with the company for two years, had been handling the final slide deck. I’d been coordinating the strategy, client calls, and the overall narrative, while she polished the visuals and the talking points.\n\nSofia stared at her laptop, cheeks flushed. “I thought the client wanted us to hold off until they approved the budget changes. The finance team emailed me this morning; they said the CFO pulled the plug on the $250 k ad spend. I didn’t want us to waste time presenting something they might cancel anyway.”  \n\nI felt my throat tighten. The budget cut was real, but the client had already booked the conference room for Thursday, and the senior partners were counting on us to deliver. “I get that, but I spent the weekend pulling the data, rehearsing the flow, and even booked a catering order for the team. Canceling now makes us look disorganized, and the partners will blame me.”  \n\nShe sighed, tapping her fingers on the desk. “I know, and I’m sorry. I just didn’t want to embarrass NovaCore with a half‑finished deck. I tried to email you, but my out‑of‑office auto‑reply kicked in and I assumed you’d see the note later.”  \n\nWe went back and forth for the next hour, each trying to balance the client’s financial reality with the firm’s reputation. I suggested we push the presentation to next week, rework the budget section, and inform the partners that we’re awaiting final numbers. Sofia countered that the client’s timeline was tight; any delay would jeopardize the entire campaign.\n\nAt the end of the day, I had to decide: I could forward the deck as‑is, hoping the partners would understand the missing budget slide, or I could call a last‑minute meeting with the CFO, the client, and the partners to renegotiate the scope—risking a tense confrontation. I chose the latter, scheduling a three‑hour call for tomorrow morning, knowing it would likely make Sofia look like she overstepped but also protecting the firm’s credibility.\n\nAITA for pulling the client meeting forward and putting Sofia in the hot seat, or should I have just let her cancel and saved her from the backlash?  \n\nFollow Verdict Vault for more daily dilemmas and verdicts.",
@@ -4766,6 +4786,262 @@
           "credit_line": "Serenity In sand, \"Very soothing and relaxing ｜ Oddly Satisfying kineticsand 421.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:Very_soothing_and_relaxing_｜_Oddly_Satisfying_kineticsand_421.webm",
           "license_url": "https://creativecommons.org/licenses/by/3.0",
           "source_title": "File:Very soothing and relaxing ｜ Oddly Satisfying kineticsand 421.webm",
+          "selection_status": "open_license_registry"
+        }
+      ]
+    },
+    "6b2966c37a792a6c599cf614": {
+      "story": "My mom’s “just one more night” turned our family reunion into a three‑day financial nightmare.  \n\nI’m 27, living in a modest two‑bedroom condo in Raleigh, and my mom, 58, just announced she’s coming down for the holidays. She’s bringing her new boyfriend, Derek, who’s a freelance photographer and, according to her, “very low‑key.” I was excited; it’s been two years since we all gathered under one roof.\n\nTwo weeks before her arrival, Mom called with a surprise: she’d booked a five‑night stay at a beachfront Airbnb for the whole family, costing $1,200 total. “It’s a beautiful place, and we’ll all be together,” she said, her voice bright. I asked how we’d split the cost, and she replied, “Don’t worry about it, I’ll cover everything. You just bring the kids and the food.” I felt a knot in my stomach because my savings are earmarked for a down‑payment on a house, but I didn’t want to seem ungrateful.\n\nThe weekend arrived, and the house was stunning—floor‑to‑ceiling windows, a private dock, a hot tub. Mom and Derek were clearly thrilled, lounging in the sun while I scrambled to stretch my grocery budget. I bought bulk snacks, cheap frozen meals, and a few bottles of wine from the discount store. My sister, 24, offered to pitch in but said she was “tight on cash” after paying rent.\n\nOn the third night, Mom announced she’d booked a last‑minute “extra night” for herself and Derek to “take a romantic sunrise walk” and that she’d expect us to cover the additional $250 because “the kids are already staying for free.” I tried to explain that I’d already stretched my budget to the limit, but Mom’s tone hardened. “I’m paying for everything else, so this is just a small favor,” she said, eyes flashing.\n\nNow I’m stuck between respecting Mom’s generosity and protecting my financial future. I could refuse to pay, risking a tense holiday and possibly hurting Mom’s relationship with Derek, or I could cough up the money and set a precedent that I’ll always foot unexpected costs. Am I being unreasonable for drawing the line, or am I being selfish for protecting my own plans?\n\nLet me know if I’m the asshole here.  \n\nFollow Verdict Vault for more daily dilemmas and verdicts.",
+      "category": "money",
+      "hook_style": "dialogue_open",
+      "structure": "confrontation_build",
+      "length_bucket": "long",
+      "quality_score": 8.0,
+      "word_count": 410,
+      "published_recorded_at": 1797875395,
+      "metrics": {},
+      "background": [
+        {
+          "clip_id": "commons-202887352",
+          "creator": "Jan Kranendonk (https://www.jankranendonk.nl)",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Waves_at_Hikkaduwa_beach,_Sri_Lanka.webm",
+          "license": "CC BY-SA 4.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Waves_at_Hikkaduwa_beach,_Sri_Lanka.webm",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 7,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Jan Kranendonk (https://www.jankranendonk.nl), \"Waves at Hikkaduwa beach, Sri Lanka.webm\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Waves_at_Hikkaduwa_beach,_Sri_Lanka.webm",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_title": "File:Waves at Hikkaduwa beach, Sri Lanka.webm",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-62031330",
+          "creator": "Brigitte Norman",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Industrial_production_in_a_chocolate_factory.webm",
+          "license": "CC BY 3.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Industrial_production_in_a_chocolate_factory.webm",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 7,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Brigitte Norman, \"Industrial production in a chocolate factory.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:Industrial_production_in_a_chocolate_factory.webm",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "source_title": "File:Industrial production in a chocolate factory.webm",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-83498412",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Carpentry_04.ogv",
+          "license": "CC BY-SA 4.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Carpentry_04.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 7,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Carpentry 04.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_04.ogv",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_title": "File:Carpentry 04.ogv",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-128970520",
+          "creator": "PondguruEdited down from the original by Veikk0.ma",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Kärcher_K3.550_pressure_washing_using_a_Dirtblaster_wand_attachment.webm",
+          "license": "CC BY 3.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Kärcher_K3.550_pressure_washing_using_a_Dirtblaster_wand_attachment.webm",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 7,
+          "provider": "Wikimedia Commons",
+          "credit_line": "PondguruEdited down from the original by Veikk0.ma, \"Kärcher K3.550 pressure washing using a Dirtblaster wand attachment.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:Kärcher_K3.550_pressure_washing_using_a_Dirtblaster_wand_attachment.webm",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "source_title": "File:Kärcher K3.550 pressure washing using a Dirtblaster wand attachment.webm",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-64299522",
+          "creator": "Decorative Concrete Kingdom",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Pressure_washing_concrete_driveway.webm",
+          "license": "CC BY 2.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Pressure_washing_concrete_driveway.webm",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 7,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Decorative Concrete Kingdom, \"Pressure washing concrete driveway.webm\", CC BY 2.0, https://commons.wikimedia.org/wiki/File:Pressure_washing_concrete_driveway.webm",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "source_title": "File:Pressure washing concrete driveway.webm",
+          "selection_status": "open_license_registry"
+        }
+      ]
+    },
+    "6b2966c3bed1ad5fc9f72525": {
+      "story": "My mom’s “just one more night” turned our family reunion into a three‑day financial nightmare.  \n\nI’m 27, living in a modest two‑bedroom condo in Raleigh, and my mom, 58, just announced she’s coming down for the holidays. She’s bringing her new boyfriend, Derek, who’s a freelance photographer and, according to her, “very low‑key.” I was excited; it’s been two years since we all gathered under one roof.\n\nTwo weeks before her arrival, Mom called with a surprise: she’d booked a five‑night stay at a beachfront Airbnb for the whole family, costing $1,200 total. “It’s a beautiful place, and we’ll all be together,” she said, her voice bright. I asked how we’d split the cost, and she replied, “Don’t worry about it, I’ll cover everything. You just bring the kids and the food.” I felt a knot in my stomach because my savings are earmarked for a down‑payment on a house, but I didn’t want to seem ungrateful.\n\nThe weekend arrived, and the house was stunning—floor‑to‑ceiling windows, a private dock, a hot tub. Mom and Derek were clearly thrilled, lounging in the sun while I scrambled to stretch my grocery budget. I bought bulk snacks, cheap frozen meals, and a few bottles of wine from the discount store. My sister, 24, offered to pitch in but said she was “tight on cash” after paying rent.\n\nOn the third night, Mom announced she’d booked a last‑minute “extra night” for herself and Derek to “take a romantic sunrise walk” and that she’d expect us to cover the additional $250 because “the kids are already staying for free.” I tried to explain that I’d already stretched my budget to the limit, but Mom’s tone hardened. “I’m paying for everything else, so this is just a small favor,” she said, eyes flashing.\n\nNow I’m stuck between respecting Mom’s generosity and protecting my financial future. I could refuse to pay, risking a tense holiday and possibly hurting Mom’s relationship with Derek, or I could cough up the money and set a precedent that I’ll always foot unexpected costs. Am I being unreasonable for drawing the line, or am I being selfish for protecting my own plans?\n\nLet me know if I’m the asshole here.  \n\nFollow Verdict Vault for more daily dilemmas and verdicts.",
+      "category": "money",
+      "hook_style": "dialogue_open",
+      "structure": "confrontation_build",
+      "length_bucket": "long",
+      "quality_score": 8.0,
+      "word_count": 410,
+      "published_recorded_at": 1797875395,
+      "metrics": {},
+      "background": [
+        {
+          "clip_id": "commons-202887352",
+          "creator": "Jan Kranendonk (https://www.jankranendonk.nl)",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Waves_at_Hikkaduwa_beach,_Sri_Lanka.webm",
+          "license": "CC BY-SA 4.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Waves_at_Hikkaduwa_beach,_Sri_Lanka.webm",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 7,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Jan Kranendonk (https://www.jankranendonk.nl), \"Waves at Hikkaduwa beach, Sri Lanka.webm\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Waves_at_Hikkaduwa_beach,_Sri_Lanka.webm",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_title": "File:Waves at Hikkaduwa beach, Sri Lanka.webm",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-62031330",
+          "creator": "Brigitte Norman",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Industrial_production_in_a_chocolate_factory.webm",
+          "license": "CC BY 3.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Industrial_production_in_a_chocolate_factory.webm",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 7,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Brigitte Norman, \"Industrial production in a chocolate factory.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:Industrial_production_in_a_chocolate_factory.webm",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "source_title": "File:Industrial production in a chocolate factory.webm",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-83498412",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Carpentry_04.ogv",
+          "license": "CC BY-SA 4.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Carpentry_04.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 7,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Carpentry 04.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_04.ogv",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_title": "File:Carpentry 04.ogv",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-128970520",
+          "creator": "PondguruEdited down from the original by Veikk0.ma",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Kärcher_K3.550_pressure_washing_using_a_Dirtblaster_wand_attachment.webm",
+          "license": "CC BY 3.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Kärcher_K3.550_pressure_washing_using_a_Dirtblaster_wand_attachment.webm",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 7,
+          "provider": "Wikimedia Commons",
+          "credit_line": "PondguruEdited down from the original by Veikk0.ma, \"Kärcher K3.550 pressure washing using a Dirtblaster wand attachment.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:Kärcher_K3.550_pressure_washing_using_a_Dirtblaster_wand_attachment.webm",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "source_title": "File:Kärcher K3.550 pressure washing using a Dirtblaster wand attachment.webm",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-64299522",
+          "creator": "Decorative Concrete Kingdom",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Pressure_washing_concrete_driveway.webm",
+          "license": "CC BY 2.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Pressure_washing_concrete_driveway.webm",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 7,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Decorative Concrete Kingdom, \"Pressure washing concrete driveway.webm\", CC BY 2.0, https://commons.wikimedia.org/wiki/File:Pressure_washing_concrete_driveway.webm",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "source_title": "File:Pressure washing concrete driveway.webm",
           "selection_status": "open_license_registry"
         }
       ]
