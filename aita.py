@@ -614,7 +614,7 @@ def new_story():
     if len(used_names) > prompt_name_limit:
         used_names_text += f", and {len(used_names) - prompt_name_limit} additional protected names"
     recent_history_review = [
-        {"story": index + 1, "distinctive_details": re.sub(r"\\s+", " ", story)[:260]}
+        {"story": index + 1, "distinctive_details": re.sub(r"\s+", " ", story)[:260]}
         for index, story in enumerate(recent_history)
     ]
     variants = [
@@ -1244,11 +1244,11 @@ def get_youtube_channel(channels=None):
 
 def youtube_title_from_story(story):
     """Build a valid, readable YouTube title from the story's opening."""
-    text = re.sub(r"\\s+", " ", str(story or "")).strip()
-    first = re.split(r"(?<=[.!?])\\s+", text, maxsplit=1)[0].strip()
+    text = re.sub(r"\s+", " ", str(story or "")).strip()
+    first = re.split(r"(?<=[.!?])\s+", text, maxsplit=1)[0].strip()
     title = first if first else "Am I the Jerk? Reddit Story"
     title = re.sub(r"[<>]", "", title)
-    title = re.sub(r"\\s+", " ", title).strip(" -:|")
+    title = re.sub(r"\s+", " ", title).strip(" -:|")
     return (title or "Am I the Jerk? Reddit Story")[:100].rstrip()
 
 
