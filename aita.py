@@ -1243,13 +1243,31 @@ def get_youtube_channel(channels=None):
 
 
 def post_to_buffer(video_url, story, background_metadata=None):
-    channels = get_buffer_channels()
-    targets = [
-        ("TikTok", get_tiktok_channel(channels)),
-    ]
-    youtube_channel_id = get_youtube_channel(channels)
-    if youtube_channel_id:
-        targets.append(("YouTube Shorts", youtube_channel_id))
+    """Try each connected platform independently; Buffer limits must not stop video generation."""
+    targets = []
+    try:
+        channels = get_buffer_channels()
+    except Exception as error:
+        log(f"Buffer channel discovery failed; skipping all publishing for this video: {error}")
+        return []
+
+    try:
+        tiktok_channel_id = get_tiktok_channel(channels)
+        if tiktok_channel_id:
+            targets.append(("TikTok", tiktok_channel_id))
+    except Exception as error:
+        log(f"TikTok unavailable in Buffer; skipping TikTok for this video: {error}")
+
+    try:
+        youtube_channel_id = get_youtube_channel(channels)
+        if youtube_channel_id:
+            targets.append(("YouTube Shorts", youtube_channel_id))
+    except Exception as error:
+        log(f"YouTube Shorts unavailable in Buffer; skipping YouTube for this video: {error}")
+
+    if not targets:
+        log("No eligible Buffer destinations; keeping the generated video and continuing.")
+        return []
 
     # No AI disclaimer is inserted here. Add your disclosure in the
     # platform description yourself, as you already do.
@@ -1336,10 +1354,10 @@ def post_to_buffer(video_url, story, background_metadata=None):
             failures.append(f"{platform}: {error}")
             log(f"{platform} Buffer submission failed: {error}")
 
-    if not accepted_posts:
-        raise RuntimeError("Buffer rejected every platform submission. " + " | ".join(failures))
     if failures:
         log("Some platform submissions failed; successful posts were retained: " + " | ".join(failures))
+    if not accepted_posts:
+        log("Buffer did not accept this video on any platform. Video generation is still successful; keeping the MP4 locally.")
     return accepted_posts
 
 
@@ -1376,12 +1394,19 @@ def create_one_video(index, args):
     make_video(story, audio_file, video_file)
 
     if args.post:
-        video_url = upload_cloudinary(video_file)
-        posts = post_to_buffer(video_url, story, LAST_BACKGROUND_METADATA)
-        for post in posts:
-            record_published_post(post.get("id"), story, LAST_BACKGROUND_METADATA)
-            log(f"{post.get('platform')} post created successfully: {post.get('id')}")
-        video_file.unlink(missing_ok=True)
+        try:
+            video_url = upload_cloudinary(video_file)
+            posts = post_to_buffer(video_url, story, LAST_BACKGROUND_METADATA)
+            for post in posts:
+                record_published_post(post.get("id"), story, LAST_BACKGROUND_METADATA)
+                log(f"{post.get('platform')} post created successfully: {post.get('id')}")
+            if posts:
+                video_file.unlink(missing_ok=True)
+            else:
+                log(f"No Buffer posts were created. Keeping generated video at: {video_file}")
+        except Exception as error:
+            # A publishing/upload problem must not invalidate a successfully rendered video.
+            log(f"Publishing step failed after video generation; keeping video at {video_file}: {error}")
 
     log(f"Finished video {index}")
     return video_file
