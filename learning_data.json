@@ -4642,6 +4642,133 @@
           "selection_status": "open_license_registry"
         }
       ]
+    },
+    "6b2929ff7c33a659f7844dc0": {
+      "story": "I watched my brother’s face fall when I told him the new lease would cut his rent in half, and I still can’t decide if I’m being fair.  \n\nMy name’s Aaron, 32, a senior analyst at a fintech startup in Denver. My younger brother, Milo, 27, just landed his first full‑time job as a junior designer at a boutique agency downtown. He’s been living with me for the past year while he saved for a place of his own. Our two‑bedroom apartment is modest: a shared living room, a kitchen with a tiny breakfast bar, and a narrow hallway that doubles as a laundry chute. The lease is $2,300 per month, $1,150 each, and we’ve been paying it evenly since he moved in.\n\nTwo weeks ago, the landlord called to say the building was being sold and the new owners wanted to raise the rent by 15 % starting next month. I called Milo in, explained the situation, and offered to take on the extra $345 myself, keeping his share at $1,150. “I can afford it,” I said, “and you’ll have more money to put toward a down‑payment.” He was visibly relieved, then asked, “What about my part of the security deposit? I put $800 in, and I’m still paying my share of utilities.”\n\nI told him I’d keep the deposit whole and continue splitting utilities as before. He nodded, but later that night he sent a text: “Thanks for covering the increase, but I’m uncomfortable paying for the whole building’s upkeep alone. I was hoping we could split the new total 50/50, even if it means I pay $1,300.” I replied that I’d already budgeted for the extra cost and that it would push me into a tighter financial spot, especially with my own mortgage coming up next quarter.\n\nThe next morning Milo showed up with a spreadsheet on his laptop, highlighting how the landlord’s new policy would affect both of us. He suggested we either find a cheaper unit together or ask the landlord to waive the increase for existing tenants. I tried to negotiate, offering to move my office equipment out of the living room to make room for a home‑office setup he could rent out, but Milo said he didn’t want to feel like a “roommate‑landlord.” He left the apartment that afternoon, saying he’d start looking for a place on his own.\n\nNow I’m left paying $2,645 a month, which means I’ll have to dip into my emergency fund, and Milo is scrambling for a new apartment that fits his budget. I feel guilty for taking on the burden, but I also think I was reasonable to protect my own financial stability. Did I do the right thing by shouldering the rent hike, or was I unfairly pressuring Milo to stay while I kept the lease?  \n\nFollow Verdict Vault for more daily dilemmas and verdicts.",
+      "category": "money",
+      "hook_style": "direct_confession",
+      "structure": "delayed_reveal",
+      "length_bucket": "long",
+      "quality_score": 8.0,
+      "word_count": 506,
+      "published_recorded_at": 1797859839,
+      "metrics": {},
+      "background": [
+        {
+          "clip_id": "commons-137140549",
+          "creator": "Kingdivine",
+          "source_url": "https://commons.wikimedia.org/wiki/File:A_cloudy_sky_during_a_rain_fall_in_Abuja.webm",
+          "license": "CC BY-SA 4.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:A_cloudy_sky_during_a_rain_fall_in_Abuja.webm",
+          "categories": [
+            "general",
+            "workplace"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons"
+          ],
+          "usage_count": 7,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Kingdivine, \"A cloudy sky during a rain fall in Abuja.webm\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:A_cloudy_sky_during_a_rain_fall_in_Abuja.webm",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_title": "File:A cloudy sky during a rain fall in Abuja.webm",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-92787574",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_05.ogv",
+          "license": "CC0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_05.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 7,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Ocean surface waves 05.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_05.ogv",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source_title": "File:Ocean surface waves 05.ogv",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-92787573",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_04.ogv",
+          "license": "CC0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_04.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 7,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Ocean surface waves 04.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_04.ogv",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source_title": "File:Ocean surface waves 04.ogv",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-92787580",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_08.ogv",
+          "license": "CC0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_08.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 7,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Ocean surface waves 08.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_08.ogv",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source_title": "File:Ocean surface waves 08.ogv",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-188960240",
+          "creator": "Serenity In sand",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Very_soothing_and_relaxing_｜_Oddly_Satisfying_kineticsand_421.webm",
+          "license": "CC BY 3.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Very_soothing_and_relaxing_｜_Oddly_Satisfying_kineticsand_421.webm",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 7,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Serenity In sand, \"Very soothing and relaxing ｜ Oddly Satisfying kineticsand 421.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:Very_soothing_and_relaxing_｜_Oddly_Satisfying_kineticsand_421.webm",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "source_title": "File:Very soothing and relaxing ｜ Oddly Satisfying kineticsand 421.webm",
+          "selection_status": "open_license_registry"
+        }
+      ]
     }
   }
 }
