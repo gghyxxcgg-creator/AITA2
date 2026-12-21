@@ -614,7 +614,7 @@ def new_story():
     if len(used_names) > prompt_name_limit:
         used_names_text += f", and {len(used_names) - prompt_name_limit} additional protected names"
     recent_history_review = [
-        {"story": index + 1, "distinctive_details": re.sub(r"\s+", " ", story)[:260]}
+        {"story": index + 1, "distinctive_details": re.sub(r"\\s+", " ", story)[:260]}
         for index, story in enumerate(recent_history)
     ]
     variants = [
@@ -1314,7 +1314,7 @@ def post_to_buffer(video_url, story, background_metadata=None):
     for platform, channel_id in targets:
         caption = base_caption
         if platform == "YouTube Shorts":
-            caption += "\\n#Shorts"
+            caption += "\n#Shorts"
             youtube_title = youtube_title_from_story(story)
             # YouTube requires title and category metadata for automatic publishing.
             youtube_metadata = f"""
