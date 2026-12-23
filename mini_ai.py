@@ -22,7 +22,7 @@ def _number(value):
 def performance_score(metrics, has_follow_data=True):
     """Score normalized outcomes; never mistake raw reach for conversion."""
     views = _number(metrics.get("views"))
-    if views <= 0:
+    if views <= 0 or (has_follow_data and "follows" not in metrics):
         return None
     per_1k = 1000.0 / views
     likes = _number(metrics.get("likes", metrics.get("reactions"))) * per_1k
