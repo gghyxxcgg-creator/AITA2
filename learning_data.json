@@ -5702,6 +5702,134 @@
           "selection_status": "open_license_registry"
         }
       ]
+    },
+    "6b2b2ca0e4cc67a486da9c98": {
+      "story": "The smell of burnt popcorn wafted through the hallway, and my neighbor’s smoke alarm blared just as I was about to leave for my shift.  \n\nI’m 31, a night‑shift bartender at the downtown speakeasy, living in a two‑bedroom duplex on Pinecrest Lane with my elderly aunt, Maya, who moved in after her husband passed. Our building shares a single laundry room down the hall, and for the past month Maya has been using the industrial‑strength dryer to dry the blankets she inherited. The dryer is older than the building, humming louder than a freight train, and it vents into the shared hallway instead of outside. Yesterday, the vent clogged, the dryer overheated, and the fire alarm went off, forcing us to evacuate the entire floor.  \n\nMaya swears the dryer “works fine” and says she can’t afford a new one; the blankets are the only thing keeping her husband’s memory alive. I offered to split the cost of a proper vent upgrade, but she flat‑out refused, insisting the landlord promised to fix it “next spring” and that I was overreacting. I’ve already spoken to the landlord, Mr. Kline, who admitted the vent is a known issue but claims the building’s budget won’t allow repairs until the end of the year. He suggested I either move my aunt to a different unit or find another dryer elsewhere.  \n\nLast night, after the alarm, I stayed late to clean the soot from the hallway and found the dryer’s fuse melted. I called a licensed technician, who quoted $850 for a new vent and a safer dryer model. I handed Maya the estimate, hoping she’d see the danger, but she shouted that I was trying to “force her out” and that I should have asked her before even looking into it. She threatened to move out and take the small stipend she receives from her social security, which would leave me covering the whole rent on my own.  \n\nNow I’m stuck between paying $850 out of pocket to protect us both and risking Maya’s homelessness, or accepting the landlord’s timeline and living with a fire hazard that could ruin everything. Am I the asshole for pushing for an immediate fix and essentially forcing my aunt to choose between her cherished blankets and a safe home?  \n\nFollow Verdict Vault for more daily dilemmas and verdicts.",
+      "category": "money",
+      "hook_style": "direct_confession",
+      "structure": "confrontation_build",
+      "length_bucket": "long",
+      "quality_score": 8.0,
+      "word_count": 405,
+      "published_recorded_at": 1797991584,
+      "metrics": {},
+      "background": [
+        {
+          "clip_id": "commons-83498418",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Carpentry_05.ogv",
+          "license": "CC BY-SA 4.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Carpentry_05.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 8,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Carpentry 05.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_05.ogv",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_title": "File:Carpentry 05.ogv",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-83498425",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Carpentry_06.ogv",
+          "license": "CC BY-SA 4.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Carpentry_06.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 8,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Carpentry 06.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_06.ogv",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_title": "File:Carpentry 06.ogv",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-83498413",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Carpentry_02.ogv",
+          "license": "CC BY-SA 4.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Carpentry_02.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 8,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Carpentry 02.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_02.ogv",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_title": "File:Carpentry 02.ogv",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-92787549",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_02.ogv",
+          "license": "CC0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_02.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 8,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Ocean surface waves 02.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_02.ogv",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source_title": "File:Ocean surface waves 02.ogv",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-92787576",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_09.ogv",
+          "license": "CC0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_09.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 8,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Ocean surface waves 09.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_09.ogv",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source_title": "File:Ocean surface waves 09.ogv",
+          "selection_status": "open_license_registry"
+        }
+      ]
     }
   }
 }
