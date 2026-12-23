@@ -17,6 +17,7 @@ import whisperx
 from footage_engine import choose_backgrounds
 from video_engine import render_video
 from retention_engine import extract_hook, hook_quality_score
+from mini_ai import score_format
 
 
 # ============================================================
@@ -693,9 +694,21 @@ Return only the story.
             quality = story_quality_score(story)
             learned_bonus = candidate_learning_bonus(story)
             hook_score = hook_quality_score(story)
-            total = quality + learned_bonus + hook_score
-            candidates.append({"story": story, "quality": quality, "bonus": learned_bonus, "hook_score": hook_score, "total": total})
-            log(f"Candidate {variant_index} passed: quality {quality:.1f}/9, hook {hook_score}/4, learning bonus {learned_bonus:.2f}.")
+            mini_ai_bonus = score_format(
+                detect_hook_style(story),
+                detect_structure(story),
+                load_learning_data().get("posts", {})
+            )
+            total = quality + learned_bonus + hook_score + mini_ai_bonus
+            candidates.append({
+                "story": story, "quality": quality, "bonus": learned_bonus,
+                "hook_score": hook_score, "mini_ai_bonus": mini_ai_bonus, "total": total
+            })
+            log(
+                f"Candidate {variant_index} passed: quality {quality:.1f}/9, "
+                f"hook {hook_score}/4, existing learning bonus {learned_bonus:.2f}, "
+                f"local mini-AI bonus {mini_ai_bonus:.2f}."
+            )
         except GroqRateLimitError:
             raise
         except Exception as error:
@@ -714,7 +727,8 @@ Return only the story.
 
     log(
         f"Selected story: quality {selected['quality']:.1f}/9, "
-        f"learning bonus {selected['bonus']:.2f}, hook score {selected['hook_score']}/4, "
+        f"learning bonus {selected['bonus']:.2f}, local mini-AI bonus {selected.get('mini_ai_bonus', 0):.2f}, "
+        f"hook score {selected['hook_score']}/4, "
         f"hook={detect_hook_style(selected['story'])}, "
         f"structure={detect_structure(selected['story'])}, "
         f"length={length_bucket(selected['story'])}."
