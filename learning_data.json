@@ -3928,7 +3928,16 @@
       "quality_score": 8.0,
       "word_count": 435,
       "published_recorded_at": 1797727742,
-      "metrics": {},
+      "metrics": {
+        "reactions": 0.0,
+        "comments": 0.0,
+        "engagementRate": 0.0,
+        "views": 0.0,
+        "shares": 0.0,
+        "reach": 0.0,
+        "totalTimeWatched": 0.0,
+        "averageTimeWatched": 0.0
+      },
       "background": [
         {
           "clip_id": "commons-90145499",
@@ -4044,7 +4053,8 @@
           "source_title": "File:Very soothing and relaxing ｜ Oddly Satisfying kineticsand 421.webm",
           "selection_status": "open_license_registry"
         }
-      ]
+      ],
+      "metrics_updated_at": "2026-12-20T00:49:02.174Z"
     },
     "6b2770e7cdca2b4c2a639244": {
       "story": "“Did you just hand the client the prototype without the safety checklist?” I snapped, watching the sleek drone hover over the testing bay.  \n\nI’m 33, the lead hardware engineer at AeroPulse, a small startup building delivery drones in Denver. My teammate, Priya, 29, is the senior firmware specialist who’s been with the company since day one. Yesterday, we received an urgent request from a big retail client: they needed a demo unit by Friday to lock in a $1.2 million contract. The deadline was tight, but we both knew the pre‑flight safety protocol was non‑negotiable—especially after the near‑miss incident three months ago when a prototype lost altitude and crashed into a wall.\n\nPriya had been working overtime for a week, eyes bloodshot, coffee‑stained shirts becoming the norm. On Thursday night, she sent a quick Slack message: “I’ve got the firmware flash done, battery calibrated, and the client’s demo video ready. I’ll ship it first thing tomorrow. We can’t afford another delay.” I replied with a brief, “Sounds good,” trusting she’d run the final checklist.\n\nWhen I arrived at the lab Friday morning, I saw the drone already boxed, a shipping label affixed, and Priya loading it onto the courier’s cart. The safety checklist sat on my desk, half‑filled, its last line—“Final flight test completed and logged”—blank. My heart pounded. “Priya, we can’t send this without that test,” I said, trying to keep my voice level.\n\nShe sighed, shoulders slumping. “We’ve already promised the client. If we hold it up now, they’ll pull the deal and we lose the funding for the next round. I’ve double‑checked the firmware; the only thing missing is the paperwork. It’s just a form.”\n\nI could feel the weight of the upcoming contract pressing on both of us. If I insisted on the test, we’d likely miss the deadline, jeopardizing the company’s cash flow and possibly laying off two technicians. If we shipped as‑is and something went wrong during the client’s demo, we’d risk a serious safety incident, potential lawsuits, and a damaged reputation that could close doors forever.\n\nAfter a tense five‑minute back‑and‑forth, I made a call to our CFO, who told me the client’s legal team required a signed safety compliance certificate. That meant we’d have to delay at least a day to run the test and generate the paperwork. I told Priya we’d ship the drone with a note explaining the brief delay and offering a complimentary extra flight hour for the client’s internal testing.\n\nNow the client’s reps are fuming about the postponement, and Priya is visibly upset, feeling I’ve undermined her hard work. I’ve also been warned that missing the contract could force us to cut back development on future projects.  \n\nAm I the jerk for insisting on the safety checklist and putting the deadline at risk?  \n\nFollow Verdict Vault for more daily dilemmas and verdicts.",
@@ -5955,6 +5965,260 @@
           "credit_line": "Mostafameraji, \"Ocean surface waves 10.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_10.ogv",
           "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
           "source_title": "File:Ocean surface waves 10.ogv",
+          "selection_status": "open_license_registry"
+        }
+      ]
+    },
+    "6b2bfbc7dd84ee16c209ac33": {
+      "story": "The moment my new roommate’s vintage upright piano rolled into our tiny studio, the floorboards started groaning louder than our late‑night Netflix binge.  \n\nI’m 27, a freelance illustrator living in a converted loft on 5th Street, and Maya—my roommate of six months—bought the instrument on a whim after a “spontaneous” trip to a flea market. She swore it would “bring character” to the place, and I, eager to avoid a fight, let her set it up in the corner by the window. The first night she practiced a Chop‑Chop‑Pop‑Rock progression at 2 a.m., and the whole building seemed to shiver. My downstairs neighbor, Mr. Patel, a retired schoolteacher, knocked on our door at 2:30, eyes bloodshot, asking politely if we could keep the volume down because his wife’s arthritis made any vibration painful.\n\nI apologized, offered to move the piano to the hallway, and even bought a cheap set of felt pads to dampen the sound. Maya, however, claimed the pads ruined the instrument’s tone and that moving it would “kill the vibe” she was trying to create for her upcoming open‑mic performance at the local coffee shop. She started practicing even later, arguing that “the city never sleeps, and neither should art.” I tried to compromise by scheduling her practice between 7–9 p.m., but she said her creative flow didn’t adhere to a clock.\n\nTwo weeks later, the building’s maintenance crew knocked on our door with a notice: the structural engineer had flagged the floor as unsafe for concentrated weight in that spot. They demanded we either relocate the piano to a reinforced area or remove it entirely within ten days, or risk a costly repair bill that would be split among all tenants. Maya’s eyes widened; she told me she’d already booked the coffee shop gig and that canceling would ruin her chances of getting a regular slot. I suggested we sell the piano and split the money, but she said the instrument was “her soul’s voice,” not a commodity.\n\nNow I’m stuck between two uneasy choices. I could call the landlord, have the piano removed, and risk Maya moving out—leaving me to cover her share of the rent and lose a friend. Or I could keep the piano, hope the floor holds, and keep the peace with Mr. Patel, who has started leaving passive‑aggressive notes about “respecting shared spaces.” Am I being unreasonable for insisting on safety, or am I the jerk for threatening Maya’s dream?\n\nIf you enjoy these daily dilemmas, follow Verdict Vault for more.",
+      "category": "money",
+      "hook_style": "dialogue_open",
+      "structure": "confrontation_build",
+      "length_bucket": "long",
+      "quality_score": 9.0,
+      "word_count": 444,
+      "published_recorded_at": 1798044616,
+      "metrics": {},
+      "background": [
+        {
+          "clip_id": "commons-128239897",
+          "creator": "National Portrait Gallery",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Spaces_between_movement_and_stillness_by_Harriet_Schwarzrock.webm",
+          "license": "CC BY 3.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Spaces_between_movement_and_stillness_by_Harriet_Schwarzrock.webm",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 8,
+          "provider": "Wikimedia Commons",
+          "credit_line": "National Portrait Gallery, \"Spaces between movement and stillness by Harriet Schwarzrock.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:Spaces_between_movement_and_stillness_by_Harriet_Schwarzrock.webm",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "source_title": "File:Spaces between movement and stillness by Harriet Schwarzrock.webm",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-194583974",
+          "creator": "Oliversamson1",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Flowing_stream_with_rippling_water_in_Bidibidi_Refugee_Settlement_Zone_1,_Uganda.webm",
+          "license": "CC BY-SA 4.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Flowing_stream_with_rippling_water_in_Bidibidi_Refugee_Settlement_Zone_1,_Uganda.webm",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons"
+          ],
+          "usage_count": 8,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Oliversamson1, \"Flowing stream with rippling water in Bidibidi Refugee Settlement Zone 1, Uganda.webm\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Flowing_stream_with_rippling_water_in_Bidibidi_Refugee_Settlement_Zone_1,_Uganda.webm",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_title": "File:Flowing stream with rippling water in Bidibidi Refugee Settlement Zone 1, Uganda.webm",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-83498423",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Carpentry_07.ogv",
+          "license": "CC BY-SA 4.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Carpentry_07.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 8,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Carpentry 07.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_07.ogv",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_title": "File:Carpentry 07.ogv",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-92787573",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_04.ogv",
+          "license": "CC0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_04.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 8,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Ocean surface waves 04.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_04.ogv",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source_title": "File:Ocean surface waves 04.ogv",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-83498427",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Carpentry_08.ogv",
+          "license": "CC BY-SA 4.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Carpentry_08.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 8,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Carpentry 08.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_08.ogv",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_title": "File:Carpentry 08.ogv",
+          "selection_status": "open_license_registry"
+        }
+      ]
+    },
+    "6b2bfbc8fc91ca55f4201064": {
+      "story": "The moment my new roommate’s vintage upright piano rolled into our tiny studio, the floorboards started groaning louder than our late‑night Netflix binge.  \n\nI’m 27, a freelance illustrator living in a converted loft on 5th Street, and Maya—my roommate of six months—bought the instrument on a whim after a “spontaneous” trip to a flea market. She swore it would “bring character” to the place, and I, eager to avoid a fight, let her set it up in the corner by the window. The first night she practiced a Chop‑Chop‑Pop‑Rock progression at 2 a.m., and the whole building seemed to shiver. My downstairs neighbor, Mr. Patel, a retired schoolteacher, knocked on our door at 2:30, eyes bloodshot, asking politely if we could keep the volume down because his wife’s arthritis made any vibration painful.\n\nI apologized, offered to move the piano to the hallway, and even bought a cheap set of felt pads to dampen the sound. Maya, however, claimed the pads ruined the instrument’s tone and that moving it would “kill the vibe” she was trying to create for her upcoming open‑mic performance at the local coffee shop. She started practicing even later, arguing that “the city never sleeps, and neither should art.” I tried to compromise by scheduling her practice between 7–9 p.m., but she said her creative flow didn’t adhere to a clock.\n\nTwo weeks later, the building’s maintenance crew knocked on our door with a notice: the structural engineer had flagged the floor as unsafe for concentrated weight in that spot. They demanded we either relocate the piano to a reinforced area or remove it entirely within ten days, or risk a costly repair bill that would be split among all tenants. Maya’s eyes widened; she told me she’d already booked the coffee shop gig and that canceling would ruin her chances of getting a regular slot. I suggested we sell the piano and split the money, but she said the instrument was “her soul’s voice,” not a commodity.\n\nNow I’m stuck between two uneasy choices. I could call the landlord, have the piano removed, and risk Maya moving out—leaving me to cover her share of the rent and lose a friend. Or I could keep the piano, hope the floor holds, and keep the peace with Mr. Patel, who has started leaving passive‑aggressive notes about “respecting shared spaces.” Am I being unreasonable for insisting on safety, or am I the jerk for threatening Maya’s dream?\n\nIf you enjoy these daily dilemmas, follow Verdict Vault for more.",
+      "category": "money",
+      "hook_style": "dialogue_open",
+      "structure": "confrontation_build",
+      "length_bucket": "long",
+      "quality_score": 9.0,
+      "word_count": 444,
+      "published_recorded_at": 1798044616,
+      "metrics": {},
+      "background": [
+        {
+          "clip_id": "commons-128239897",
+          "creator": "National Portrait Gallery",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Spaces_between_movement_and_stillness_by_Harriet_Schwarzrock.webm",
+          "license": "CC BY 3.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Spaces_between_movement_and_stillness_by_Harriet_Schwarzrock.webm",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 8,
+          "provider": "Wikimedia Commons",
+          "credit_line": "National Portrait Gallery, \"Spaces between movement and stillness by Harriet Schwarzrock.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:Spaces_between_movement_and_stillness_by_Harriet_Schwarzrock.webm",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "source_title": "File:Spaces between movement and stillness by Harriet Schwarzrock.webm",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-194583974",
+          "creator": "Oliversamson1",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Flowing_stream_with_rippling_water_in_Bidibidi_Refugee_Settlement_Zone_1,_Uganda.webm",
+          "license": "CC BY-SA 4.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Flowing_stream_with_rippling_water_in_Bidibidi_Refugee_Settlement_Zone_1,_Uganda.webm",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons"
+          ],
+          "usage_count": 8,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Oliversamson1, \"Flowing stream with rippling water in Bidibidi Refugee Settlement Zone 1, Uganda.webm\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Flowing_stream_with_rippling_water_in_Bidibidi_Refugee_Settlement_Zone_1,_Uganda.webm",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_title": "File:Flowing stream with rippling water in Bidibidi Refugee Settlement Zone 1, Uganda.webm",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-83498423",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Carpentry_07.ogv",
+          "license": "CC BY-SA 4.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Carpentry_07.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 8,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Carpentry 07.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_07.ogv",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_title": "File:Carpentry 07.ogv",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-92787573",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_04.ogv",
+          "license": "CC0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_04.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 8,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Ocean surface waves 04.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_04.ogv",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source_title": "File:Ocean surface waves 04.ogv",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-83498427",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Carpentry_08.ogv",
+          "license": "CC BY-SA 4.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Carpentry_08.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 8,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Carpentry 08.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_08.ogv",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_title": "File:Carpentry 08.ogv",
           "selection_status": "open_license_registry"
         }
       ]
