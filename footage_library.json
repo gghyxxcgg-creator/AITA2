@@ -565,12 +565,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 8,
+      "usage_count": 9,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Carpentry 06.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_06.ogv",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source_title": "File:Carpentry 06.ogv",
-      "last_used_at": 1797991490
+      "last_used_at": 1798152111
     },
     {
       "clip_id": "commons-83498423",
@@ -597,12 +597,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 8,
+      "usage_count": 9,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Carpentry 07.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_07.ogv",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source_title": "File:Carpentry 07.ogv",
-      "last_used_at": 1798044465
+      "last_used_at": 1798152111
     },
     {
       "clip_id": "commons-83498427",
@@ -693,12 +693,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 8,
+      "usage_count": 9,
       "provider": "Wikimedia Commons",
       "credit_line": "Decorative Concrete Kingdom, \"Pressure washing concrete driveway.webm\", CC BY 2.0, https://commons.wikimedia.org/wiki/File:Pressure_washing_concrete_driveway.webm",
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "source_title": "File:Pressure washing concrete driveway.webm",
-      "last_used_at": 1798015567
+      "last_used_at": 1798152111
     },
     {
       "clip_id": "commons-154789213",
@@ -757,12 +757,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 8,
+      "usage_count": 9,
       "provider": "Wikimedia Commons",
       "credit_line": "Brigitte Norman, \"Industrial production in a chocolate factory.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:Industrial_production_in_a_chocolate_factory.webm",
       "license_url": "https://creativecommons.org/licenses/by/3.0",
       "source_title": "File:Industrial production in a chocolate factory.webm",
-      "last_used_at": 1797962813
+      "last_used_at": 1798152111
     },
     {
       "clip_id": "commons-188971681",
@@ -853,12 +853,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 8,
+      "usage_count": 9,
       "provider": "Wikimedia Commons",
       "credit_line": "Brian Otto, \"2012 - Hand-Sanding A Carved Wood Pole.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:2012_-_Hand-Sanding_A_Carved_Wood_Pole.webm",
       "license_url": "https://creativecommons.org/licenses/by/3.0",
       "source_title": "File:2012 - Hand-Sanding A Carved Wood Pole.webm",
-      "last_used_at": 1798015568
+      "last_used_at": 1798152111
     },
     {
       "clip_id": "commons-128239897",
@@ -894,6 +894,6 @@
     }
   ],
   "instructions": "Add only footage with explicit written permission covering TikTok and the intended monetization. See FOOTAGE_LIBRARY.md.",
-  "last_selected_clip_id": "commons-92787571",
-  "last_selection_at": 1798132562
+  "last_selected_clip_id": "commons-60079915",
+  "last_selection_at": 1798152111
 }
