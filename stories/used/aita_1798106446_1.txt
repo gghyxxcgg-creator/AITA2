@@ -1,0 +1,17 @@
+“Did you just move the client’s prototype to the conference room without telling anyone?” I asked, staring at the sleek white drone perched on the glossy table.  
+
+I’m Maya—no, not that Maya, the 29‑year‑old project lead at Orion Labs, a small R&D firm that builds custom drones for corporate events. My team of five, including Leo, the senior hardware engineer, and Priya, our meticulous QA specialist, shares a cramped open‑plan lab on the third floor of a renovated warehouse. Yesterday, our biggest client, a tech startup called NovaWave, dropped a last‑minute request: they needed the prototype fully functional for a live demo tomorrow morning.  
+
+Leo, who’s been working on the prototype for weeks, was exhausted. He’d been pulling double shifts, and when I suggested we move the unit to the conference room for a final power‑check, he snapped, “I’m not moving it. It’s calibrated here, and the lab’s the only place it won’t get bumped.” He paced around the table, rubbing his temples.  
+
+Priya, ever the peacekeeper, tried to mediate. “Maybe we can set up a temporary station in the conference room, then bring it back for the final test?” She pulled out a whiteboard and sketched a quick layout, her marker squeaking. I could see the fatigue in Leo’s eyes, but the client’s email was crystal clear: “Need live demo at 9 am, no delays.”  
+
+I decided to compromise: I’d ask the facilities manager to lock the conference room for an hour, let us run the demo, then return the drone. I sent a quick Slack to the building admin, but before I could hit send, Leo shouted, “You’re not even asking me if that’s okay! You’re just going to hijack the room because the client’s a big deal?” The tension rose, and a few of the other engineers glanced over, uneasy.  
+
+Later that night, after a long call with NovaWave’s CEO, I received an email from Leo: “I’m sorry for losing my cool. I just don’t want to risk the calibration. If we mess this up, the client could pull future contracts, and we’d all be on thin ice.” He attached a spreadsheet showing projected revenue from NovaWave’s upcoming projects—numbers that could keep us all employed through the quarter.  
+
+Now I’m stuck. Should I stick to the original plan, keep the prototype in the lab, and risk the client’s dissatisfaction, or should I concede to Leo’s request, risk a possible technical glitch, and preserve team morale?  
+
+AITA for forcing the conference room move despite Leo’s concerns?  
+
+Follow Verdict Vault for more daily dilemmas and verdicts.

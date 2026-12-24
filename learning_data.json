@@ -4065,7 +4065,16 @@
       "quality_score": 9.0,
       "word_count": 513,
       "published_recorded_at": 1797746919,
-      "metrics": {},
+      "metrics": {
+        "reactions": 0.0,
+        "comments": 0.0,
+        "engagementRate": 0.0,
+        "views": 0.0,
+        "shares": 0.0,
+        "reach": 0.0,
+        "totalTimeWatched": 0.0,
+        "averageTimeWatched": 0.0
+      },
       "background": [
         {
           "clip_id": "commons-92787549",
@@ -4182,7 +4191,8 @@
           "source_title": "File:Carpentry 06.ogv",
           "selection_status": "open_license_registry"
         }
-      ]
+      ],
+      "metrics_updated_at": "2026-12-20T06:08:39.335Z"
     },
     "6b27c446cdca2b4c2a810e55": {
       "story": "The night I left a half‑filled trash bin on the shared hallway, my neighbor’s cat strutted out of his apartment and knocked over the lid, spilling garbage onto the floor.  \n\nI’m 27, a freelance copywriter living in a three‑unit walk‑up on Willow Street, and my downstairs neighbor, 55‑year‑old Raj, has been a quiet, friendly guy who always greets me with a “good morning” and occasionally offers homemade samosas when I’m swamped. For the past six months I’ve been working late on a big client pitch, and the building’s garbage chute is constantly jammed, so I started taking my kitchen waste to the hallway bin to avoid the smell in my tiny kitchen. I make sure to tie the bag tightly and keep it upright, but last Tuesday I was exhausted, the bin was already full, and I barely managed to slam the lid shut before the elevator dinged.  \n\nThe next morning I heard a muffled meow and then a crash. I opened my front door to see Raj standing with a horrified expression, a cat perched on his shoe, and a trail of crumpled trash leading to my door. “You left this out again,” he said, voice tight. “My cat gets scared, and the hallway smells. I’ve asked the building manager to put a lock on the bin, but they said it’s not allowed. I’m trying to keep the place clean for everyone, especially the kids downstairs.”\n\nI apologized, offered to clean it up, and suggested we both put a small sign reminding residents to close the lid properly. Raj accepted, but later that week he posted a note on the hallway board: “Please do not leave trash in the hallway. It creates pests and hazards.” I felt singled out because the note didn’t mention any other units, and I wondered if he was overreacting. I considered moving the bin to my own balcony, but the building’s fire code forbids storing trash there. I also thought about confronting Raj directly, telling him I’m already taking steps, but I didn’t want to cause tension in a building where we all rely on each other.\n\nNow I’m stuck between two uncomfortable options: keep my habit that saves me a trip to the chute and risk further complaints, or change my routine and spend extra time hauling trash down the stairs, which will cut into my already tight work schedule. Did I overstep by leaving the bin out, or is Raj being unreasonable about a minor inconvenience?  \n\nLet me know if I’m the asshole here, and feel free to follow Verdict Vault for more daily dilemmas and verdicts.",
@@ -6346,6 +6356,260 @@
           "credit_line": "Mostafameraji, \"Ocean surface waves 02.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_02.ogv",
           "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
           "source_title": "File:Ocean surface waves 02.ogv",
+          "selection_status": "open_license_registry"
+        }
+      ]
+    },
+    "6b2cee5ef3f624c49fd32572": {
+      "story": "“Did you just move the client’s prototype to the conference room without telling anyone?” I asked, staring at the sleek white drone perched on the glossy table.  \n\nI’m Maya—no, not that Maya, the 29‑year‑old project lead at Orion Labs, a small R&D firm that builds custom drones for corporate events. My team of five, including Leo, the senior hardware engineer, and Priya, our meticulous QA specialist, shares a cramped open‑plan lab on the third floor of a renovated warehouse. Yesterday, our biggest client, a tech startup called NovaWave, dropped a last‑minute request: they needed the prototype fully functional for a live demo tomorrow morning.  \n\nLeo, who’s been working on the prototype for weeks, was exhausted. He’d been pulling double shifts, and when I suggested we move the unit to the conference room for a final power‑check, he snapped, “I’m not moving it. It’s calibrated here, and the lab’s the only place it won’t get bumped.” He paced around the table, rubbing his temples.  \n\nPriya, ever the peacekeeper, tried to mediate. “Maybe we can set up a temporary station in the conference room, then bring it back for the final test?” She pulled out a whiteboard and sketched a quick layout, her marker squeaking. I could see the fatigue in Leo’s eyes, but the client’s email was crystal clear: “Need live demo at 9 am, no delays.”  \n\nI decided to compromise: I’d ask the facilities manager to lock the conference room for an hour, let us run the demo, then return the drone. I sent a quick Slack to the building admin, but before I could hit send, Leo shouted, “You’re not even asking me if that’s okay! You’re just going to hijack the room because the client’s a big deal?” The tension rose, and a few of the other engineers glanced over, uneasy.  \n\nLater that night, after a long call with NovaWave’s CEO, I received an email from Leo: “I’m sorry for losing my cool. I just don’t want to risk the calibration. If we mess this up, the client could pull future contracts, and we’d all be on thin ice.” He attached a spreadsheet showing projected revenue from NovaWave’s upcoming projects—numbers that could keep us all employed through the quarter.  \n\nNow I’m stuck. Should I stick to the original plan, keep the prototype in the lab, and risk the client’s dissatisfaction, or should I concede to Leo’s request, risk a possible technical glitch, and preserve team morale?  \n\nAITA for forcing the conference room move despite Leo’s concerns?  \n\nFollow Verdict Vault for more daily dilemmas and verdicts.",
+      "category": "workplace",
+      "hook_style": "dialogue_open",
+      "structure": "delayed_reveal",
+      "length_bucket": "long",
+      "quality_score": 9.0,
+      "word_count": 459,
+      "published_recorded_at": 1798106718,
+      "metrics": {},
+      "background": [
+        {
+          "clip_id": "commons-202887352",
+          "creator": "Jan Kranendonk (https://www.jankranendonk.nl)",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Waves_at_Hikkaduwa_beach,_Sri_Lanka.webm",
+          "license": "CC BY-SA 4.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Waves_at_Hikkaduwa_beach,_Sri_Lanka.webm",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 9,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Jan Kranendonk (https://www.jankranendonk.nl), \"Waves at Hikkaduwa beach, Sri Lanka.webm\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Waves_at_Hikkaduwa_beach,_Sri_Lanka.webm",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_title": "File:Waves at Hikkaduwa beach, Sri Lanka.webm",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-92787574",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_05.ogv",
+          "license": "CC0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_05.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 9,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Ocean surface waves 05.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_05.ogv",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source_title": "File:Ocean surface waves 05.ogv",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-92787550",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_03.ogv",
+          "license": "CC0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_03.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 9,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Ocean surface waves 03.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_03.ogv",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source_title": "File:Ocean surface waves 03.ogv",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-137140549",
+          "creator": "Kingdivine",
+          "source_url": "https://commons.wikimedia.org/wiki/File:A_cloudy_sky_during_a_rain_fall_in_Abuja.webm",
+          "license": "CC BY-SA 4.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:A_cloudy_sky_during_a_rain_fall_in_Abuja.webm",
+          "categories": [
+            "general",
+            "workplace"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons"
+          ],
+          "usage_count": 9,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Kingdivine, \"A cloudy sky during a rain fall in Abuja.webm\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:A_cloudy_sky_during_a_rain_fall_in_Abuja.webm",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_title": "File:A cloudy sky during a rain fall in Abuja.webm",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-128239897",
+          "creator": "National Portrait Gallery",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Spaces_between_movement_and_stillness_by_Harriet_Schwarzrock.webm",
+          "license": "CC BY 3.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Spaces_between_movement_and_stillness_by_Harriet_Schwarzrock.webm",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 9,
+          "provider": "Wikimedia Commons",
+          "credit_line": "National Portrait Gallery, \"Spaces between movement and stillness by Harriet Schwarzrock.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:Spaces_between_movement_and_stillness_by_Harriet_Schwarzrock.webm",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "source_title": "File:Spaces between movement and stillness by Harriet Schwarzrock.webm",
+          "selection_status": "open_license_registry"
+        }
+      ]
+    },
+    "6b2cee5eb187c1e57cb29d04": {
+      "story": "“Did you just move the client’s prototype to the conference room without telling anyone?” I asked, staring at the sleek white drone perched on the glossy table.  \n\nI’m Maya—no, not that Maya, the 29‑year‑old project lead at Orion Labs, a small R&D firm that builds custom drones for corporate events. My team of five, including Leo, the senior hardware engineer, and Priya, our meticulous QA specialist, shares a cramped open‑plan lab on the third floor of a renovated warehouse. Yesterday, our biggest client, a tech startup called NovaWave, dropped a last‑minute request: they needed the prototype fully functional for a live demo tomorrow morning.  \n\nLeo, who’s been working on the prototype for weeks, was exhausted. He’d been pulling double shifts, and when I suggested we move the unit to the conference room for a final power‑check, he snapped, “I’m not moving it. It’s calibrated here, and the lab’s the only place it won’t get bumped.” He paced around the table, rubbing his temples.  \n\nPriya, ever the peacekeeper, tried to mediate. “Maybe we can set up a temporary station in the conference room, then bring it back for the final test?” She pulled out a whiteboard and sketched a quick layout, her marker squeaking. I could see the fatigue in Leo’s eyes, but the client’s email was crystal clear: “Need live demo at 9 am, no delays.”  \n\nI decided to compromise: I’d ask the facilities manager to lock the conference room for an hour, let us run the demo, then return the drone. I sent a quick Slack to the building admin, but before I could hit send, Leo shouted, “You’re not even asking me if that’s okay! You’re just going to hijack the room because the client’s a big deal?” The tension rose, and a few of the other engineers glanced over, uneasy.  \n\nLater that night, after a long call with NovaWave’s CEO, I received an email from Leo: “I’m sorry for losing my cool. I just don’t want to risk the calibration. If we mess this up, the client could pull future contracts, and we’d all be on thin ice.” He attached a spreadsheet showing projected revenue from NovaWave’s upcoming projects—numbers that could keep us all employed through the quarter.  \n\nNow I’m stuck. Should I stick to the original plan, keep the prototype in the lab, and risk the client’s dissatisfaction, or should I concede to Leo’s request, risk a possible technical glitch, and preserve team morale?  \n\nAITA for forcing the conference room move despite Leo’s concerns?  \n\nFollow Verdict Vault for more daily dilemmas and verdicts.",
+      "category": "workplace",
+      "hook_style": "dialogue_open",
+      "structure": "delayed_reveal",
+      "length_bucket": "long",
+      "quality_score": 9.0,
+      "word_count": 459,
+      "published_recorded_at": 1798106718,
+      "metrics": {},
+      "background": [
+        {
+          "clip_id": "commons-202887352",
+          "creator": "Jan Kranendonk (https://www.jankranendonk.nl)",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Waves_at_Hikkaduwa_beach,_Sri_Lanka.webm",
+          "license": "CC BY-SA 4.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Waves_at_Hikkaduwa_beach,_Sri_Lanka.webm",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 9,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Jan Kranendonk (https://www.jankranendonk.nl), \"Waves at Hikkaduwa beach, Sri Lanka.webm\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Waves_at_Hikkaduwa_beach,_Sri_Lanka.webm",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_title": "File:Waves at Hikkaduwa beach, Sri Lanka.webm",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-92787574",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_05.ogv",
+          "license": "CC0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_05.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 9,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Ocean surface waves 05.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_05.ogv",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source_title": "File:Ocean surface waves 05.ogv",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-92787550",
+          "creator": "Mostafameraji",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_03.ogv",
+          "license": "CC0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_03.ogv",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 9,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Mostafameraji, \"Ocean surface waves 03.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_03.ogv",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source_title": "File:Ocean surface waves 03.ogv",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-137140549",
+          "creator": "Kingdivine",
+          "source_url": "https://commons.wikimedia.org/wiki/File:A_cloudy_sky_during_a_rain_fall_in_Abuja.webm",
+          "license": "CC BY-SA 4.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:A_cloudy_sky_during_a_rain_fall_in_Abuja.webm",
+          "categories": [
+            "general",
+            "workplace"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons"
+          ],
+          "usage_count": 9,
+          "provider": "Wikimedia Commons",
+          "credit_line": "Kingdivine, \"A cloudy sky during a rain fall in Abuja.webm\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:A_cloudy_sky_during_a_rain_fall_in_Abuja.webm",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_title": "File:A cloudy sky during a rain fall in Abuja.webm",
+          "selection_status": "open_license_registry"
+        },
+        {
+          "clip_id": "commons-128239897",
+          "creator": "National Portrait Gallery",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Spaces_between_movement_and_stillness_by_Harriet_Schwarzrock.webm",
+          "license": "CC BY 3.0",
+          "permission_reference": "https://commons.wikimedia.org/wiki/File:Spaces_between_movement_and_stillness_by_Harriet_Schwarzrock.webm",
+          "categories": [
+            "general",
+            "relationship"
+          ],
+          "tags": [
+            "asmr",
+            "ambient",
+            "commons",
+            "auto_sourced"
+          ],
+          "usage_count": 9,
+          "provider": "Wikimedia Commons",
+          "credit_line": "National Portrait Gallery, \"Spaces between movement and stillness by Harriet Schwarzrock.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:Spaces_between_movement_and_stillness_by_Harriet_Schwarzrock.webm",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "source_title": "File:Spaces between movement and stillness by Harriet Schwarzrock.webm",
           "selection_status": "open_license_registry"
         }
       ]
