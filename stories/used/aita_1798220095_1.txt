@@ -1,0 +1,15 @@
+“Did you just sign off on the new vendor without checking the contract first?” Maya shouted, slamming her laptop shut as the conference room lights flickered.
+
+I’m 34, the procurement lead at LumenTech, a midsize SaaS company that just landed a $3 million partnership with a cloud‑services firm. Maya, our senior product manager, has been spearheading the integration for months. Yesterday, after a rushed lunch meeting with the vendor’s rep, I approved the final purchase order to lock in a discounted rate. The contract was a one‑page PDF with the price, service levels, and a 90‑day termination clause. I skimmed the fine print, saw the numbers matched our budget, and clicked “Approve.” 
+
+Maya stormed into my office this morning, her face a mix of frustration and disbelief. “You can’t just ignore the 30‑day notice period! If we need to pull out, we’ll be on the hook for the full year’s fees.” She thrust the printed contract at me, pointing to a clause in bold that I’d missed: a non‑cancellation fee equal to 80 % of the contract value if we terminate within 180 days.
+
+I tried to explain my rationale. “The discount we got is 15 % off the standard rate. If we wait for a proper review, we lose it, and the vendor might walk away. We need to move fast to meet the rollout deadline next quarter.” Maya countered, “But we’re committing to a massive spend without the safety net we usually require. Our legal team would never sign off on that clause, and now we’re stuck.”
+
+Our disagreement escalated over the next two days. I consulted with finance, who said the discount would save us $180 k, while legal warned of the termination penalty. Maya organized a quick poll of the product team; 70 % voted to keep the contract because the integration timeline is critical, but 30 % echoed my concerns about the inflexibility.
+
+Yesterday, the vendor sent a revised contract removing the penalty, but it increased the price by 7 %. I told Maya I’d accept the new terms, but she replied, “If we pay more now, we’ll have less runway for the next feature set. I think we should walk away and look for another provider.”
+
+Now I’m stuck. I can either push the team to accept the pricier, but safer contract and risk missing the launch window, or I can honor Maya’s push to cancel the original deal and start a longer search, potentially delaying the product release and upsetting senior leadership. Am I being unreasonable for insisting on the original agreement, or am I the one jeopardizing a critical timeline?  
+
+Let me know what you think, and follow Verdict Vault for more daily dilemmas and verdicts.
