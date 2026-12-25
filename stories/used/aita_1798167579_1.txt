@@ -1,0 +1,13 @@
+“Did you really just move the entire client demo to the break room?” I asked, watching the sleek VR headset glint under the fluorescent lights.  
+
+I’m 31, a product manager at NovaTech, a midsize hardware startup that just landed a $2 million contract with a major telecom firm. My team’s been polishing the prototype for weeks, and the demo was scheduled for Friday’s board meeting in the conference suite. Our senior engineer, Priya, had been the point person for the hardware integration, while I coordinated the presentation flow.
+
+Yesterday, Priya slipped into the break room during lunch, set the headset on the counter, and started running the demo for a few coworkers. I walked in, saw the device on the coffee maker, and asked why she’d moved it. She shrugged, “I needed a quiet spot to troubleshoot the latency bug. The conference room’s always buzzing, and I didn’t want to waste the board’s time if it still crashed.” I felt my stomach drop; the headset was the only functional unit left, and the board meeting was only two days away.
+
+I told her I needed it back immediately. She replied, “I’ll finish in an hour, then bring it over. If I’m honest, the board will probably notice the glitch anyway, so why risk it now?” I tried to stay calm, explaining that the client had already seen a rough version and any further hiccup could jeopardize the entire contract. Priya argued that the board’s expectations were unrealistic and that a rushed demo would look worse than a slightly delayed one. She also mentioned she’d been working 60‑hour weeks, and the break room was the only place she felt she could focus.
+
+The next morning, the break room was empty, and the headset was missing. I sent a group chat message asking for its whereabouts. Priya responded, “I left it in the storage closet because the break room’s fridge leaked again. I’ll bring it tomorrow morning.” I was already on the phone with the client’s technical liaison, trying to confirm we could still meet the Friday deadline. When I finally got the headset back, I discovered the latency issue was still present, and I had to scramble to fix it overnight.
+
+Now the board meeting is tomorrow, the prototype is still glitchy, and Priya is exhausted. I’m considering pulling the demo entirely and presenting a slide deck instead, which would disappoint the client but might save us from looking incompetent. Priya thinks I should go ahead with the demo and risk the board’s reaction, while I feel responsible for the contract’s future. Am I being unreasonable for wanting to replace the demo with a safer presentation?  
+
+Follow Verdict Vault for more daily dilemmas and verdicts.
