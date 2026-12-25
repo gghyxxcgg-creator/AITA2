@@ -1,0 +1,15 @@
+“Did you just replace the entire budget spreadsheet with a handwritten list?” I asked, watching the neon sign of the coffee bar flicker above our cramped open‑plan office.
+
+I’m 32, a senior analyst at GreenPulse Energy, a midsize renewable‑tech firm. My team of six has been preparing for the quarterly audit for weeks, and our CFO, Priya, gave us a hard deadline: the final numbers must be uploaded to the corporate server by Friday 5 p.m. Everyone’s been pulling double shifts, and I’ve been double‑checking formulas in the Excel model for days.
+
+Two days ago, Maya—our project manager and the one who coordinates the audit paperwork—handed me a stack of printed sheets. “I thought it would be easier for the auditors to see the raw numbers,” she said, smiling. “They hate the color‑coded cells.” I stared at the pages: totals were the same, but the formatting was gone, the formulas were replaced with static values, and a few rows were missing because she’d combined categories to “simplify” things.
+
+“Can we just keep the Excel file?” I replied, trying to stay calm. “If we need to explain any variance, the audit trail is gone.” Maya’s face hardened. “I already spent three hours re‑typing everything. If we switch back now, we’ll miss the deadline. Plus, the auditors love a clean paper copy.”
+
+The next morning, Priya called a quick huddle. “I need the final file on the server by 5 p.m. today,” she said. “If it’s not there, we’ll have to push the audit to next month, and that could affect our bonus pool.” I glanced at Maya, who was already loading the printed packets onto a cart. I suggested, “Let me upload the Excel version and we can attach the paper summary as an appendix.” She shook her head. “We agreed on the paper version. Changing now will look unprofessional.”
+
+I spent the afternoon trying to recreate the spreadsheet from the handwritten sheets, but a few formulas didn’t line up, and I realized I’d have to ask Maya to redo her work. I could either push the Excel file through, risking Priya’s wrath and a possible audit delay, or I could concede to Maya’s paper version, sacrificing the audit trail and potentially jeopardizing the bonus for the whole team.
+
+I ended up sending the paper packet to Priya, and she approved it—though later she mentioned she’d be flagging the missing audit trail in her report. Maya thanked me for “going with the flow,” but later that evening a colleague whispered that the CFO was already drafting a memo about tightening data‑submission protocols.
+
+AITA for insisting on the Excel file and creating tension, or was I wrong to push back against Maya’s well‑intentioned but risky shortcut? Let me know, and follow Verdict Vault for more daily dilemmas and verdicts.
