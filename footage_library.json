@@ -149,12 +149,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 9,
+      "usage_count": 10,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Ocean surface waves 02.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_02.ogv",
       "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source_title": "File:Ocean surface waves 02.ogv",
-      "last_used_at": 1798063111
+      "last_used_at": 1798238492
     },
     {
       "clip_id": "commons-92787550",
@@ -245,12 +245,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 9,
+      "usage_count": 10,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Ocean surface waves 05.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_05.ogv",
       "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source_title": "File:Ocean surface waves 05.ogv",
-      "last_used_at": 1798106544
+      "last_used_at": 1798238492
     },
     {
       "clip_id": "commons-92787571",
@@ -373,12 +373,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 9,
+      "usage_count": 10,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Ocean surface waves 09.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_09.ogv",
       "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source_title": "File:Ocean surface waves 09.ogv",
-      "last_used_at": 1798132562
+      "last_used_at": 1798238493
     },
     {
       "clip_id": "commons-92787583",
@@ -597,12 +597,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 9,
+      "usage_count": 10,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Carpentry 07.ogv\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carpentry_07.ogv",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source_title": "File:Carpentry 07.ogv",
-      "last_used_at": 1798152111
+      "last_used_at": 1798238492
     },
     {
       "clip_id": "commons-83498427",
@@ -725,12 +725,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 9,
+      "usage_count": 10,
       "provider": "Wikimedia Commons",
       "credit_line": "ObserveOwl, \"Pressure washing screamer.webm\", CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Pressure_washing_screamer.webm",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source_title": "File:Pressure washing screamer.webm",
-      "last_used_at": 1798167711
+      "last_used_at": 1798238492
     },
     {
       "clip_id": "commons-62031330",
@@ -894,6 +894,6 @@
     }
   ],
   "instructions": "Add only footage with explicit written permission covering TikTok and the intended monetization. See FOOTAGE_LIBRARY.md.",
-  "last_selected_clip_id": "commons-83498412",
-  "last_selection_at": 1798220197
+  "last_selected_clip_id": "commons-92787576",
+  "last_selection_at": 1798238493
 }
