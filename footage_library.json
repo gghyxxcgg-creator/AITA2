@@ -181,12 +181,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 9,
+      "usage_count": 10,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Ocean surface waves 03.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_03.ogv",
       "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source_title": "File:Ocean surface waves 03.ogv",
-      "last_used_at": 1798106544
+      "last_used_at": 1798253659
     },
     {
       "clip_id": "commons-92787573",
@@ -277,12 +277,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 9,
+      "usage_count": 10,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Ocean surface waves 06.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_06.ogv",
       "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source_title": "File:Ocean surface waves 06.ogv",
-      "last_used_at": 1798132562
+      "last_used_at": 1798253660
     },
     {
       "clip_id": "commons-92787577",
@@ -405,12 +405,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 9,
+      "usage_count": 10,
       "provider": "Wikimedia Commons",
       "credit_line": "Mostafameraji, \"Ocean surface waves 10.ogv\", CC0, https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_10.ogv",
       "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source_title": "File:Ocean surface waves 10.ogv",
-      "last_used_at": 1798063111
+      "last_used_at": 1798253659
     },
     {
       "clip_id": "commons-202887352",
@@ -661,12 +661,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 9,
+      "usage_count": 10,
       "provider": "Wikimedia Commons",
       "credit_line": "PondguruEdited down from the original by Veikk0.ma, \"K\u00e4rcher K3.550 pressure washing using a Dirtblaster wand attachment.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:K\u00e4rcher_K3.550_pressure_washing_using_a_Dirtblaster_wand_attachment.webm",
       "license_url": "https://creativecommons.org/licenses/by/3.0",
       "source_title": "File:K\u00e4rcher K3.550 pressure washing using a Dirtblaster wand attachment.webm",
-      "last_used_at": 1798193209
+      "last_used_at": 1798253659
     },
     {
       "clip_id": "commons-64299522",
@@ -757,12 +757,12 @@
         "commons",
         "auto_sourced"
       ],
-      "usage_count": 9,
+      "usage_count": 10,
       "provider": "Wikimedia Commons",
       "credit_line": "Brigitte Norman, \"Industrial production in a chocolate factory.webm\", CC BY 3.0, https://commons.wikimedia.org/wiki/File:Industrial_production_in_a_chocolate_factory.webm",
       "license_url": "https://creativecommons.org/licenses/by/3.0",
       "source_title": "File:Industrial production in a chocolate factory.webm",
-      "last_used_at": 1798152111
+      "last_used_at": 1798253659
     },
     {
       "clip_id": "commons-188971681",
@@ -894,6 +894,6 @@
     }
   ],
   "instructions": "Add only footage with explicit written permission covering TikTok and the intended monetization. See FOOTAGE_LIBRARY.md.",
-  "last_selected_clip_id": "commons-92787576",
-  "last_selection_at": 1798238493
+  "last_selected_clip_id": "commons-92787571",
+  "last_selection_at": 1798253660
 }
