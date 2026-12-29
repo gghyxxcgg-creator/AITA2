@@ -1,0 +1,17 @@
+“Did you really sign off on the new inventory system without asking the warehouse team first?” I asked, watching the blinking red light on the forklift console flicker in the dim back‑room.  
+
+I’m 32, operations coordinator at a boutique outdoor‑gear retailer called TrailForge. We’ve been growing fast, and last month our CEO, Maya—no relation to the earlier story—pushed a cloud‑based inventory platform to replace our legacy spreadsheets. I was tasked with training the floor staff, but the rollout was rushed: the software went live on a Friday evening, and the warehouse crew, led by veteran loader Luis, got a half‑hour walkthrough at 5 p.m. before the doors closed.  
+
+Luis, a 45‑year‑old who’s been with us since the shop opened in a cramped garage, muttered, “We’ll just keep using the old tags until the next shipment.” I tried to reassure him, saying the new system would cut down on stock‑outs and make his job easier. He nodded, but his eyes stayed on the stack of paper bins he’d already organized.  
+
+The next morning, the first order went out. The system flagged a discrepancy: a batch of carbon‑fiber trekking poles was marked “out of stock” even though the physical pallets sat untouched. Luis and his crew spent three hours digging through the backroom, manually cross‑referencing the old paper logs with the new digital entries. By noon, we missed the shipping deadline, and a long‑time client, Alpine Outfitters, threatened to cancel their repeat order.  
+
+I called Maya, who calmly said, “We can’t keep doing this manual double‑check. The software is the future; the warehouse has to adapt.” She offered to schedule a full‑day training session next week, but also hinted that if the errors continued, we’d have to consider reassigning Luis to the storefront, where the tech demands are lighter.  
+
+Luis came to my desk after my call, his hands stained with grease. “I’m not trying to be difficult,” he said, voice low. “I’ve been counting boxes by hand for twenty‑seven years. I’m scared this thing will make me obsolete. If they move me, I won’t have the same pay or schedule.” I felt torn—my job depends on the system working, but I also respect Luis’s loyalty and the years he’s put into the company.  
+
+Tonight I’m drafting an email to Maya proposing a compromise: a two‑day on‑site boot camp with a dedicated tech support rep, plus a temporary “dual‑track” period where we keep the paper logs until the crew is comfortable. Luis has asked me not to send it, fearing it will look like I’m siding with management.  
+
+Am I being the asshole for pushing a solution that could ultimately push Luis out, or should I back the rollout and let the warehouse figure it out on their own?  
+
+Follow Verdict Vault for more daily dilemmas and verdicts.
