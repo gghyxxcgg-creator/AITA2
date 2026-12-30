@@ -1,0 +1,13 @@
+“Did you really move the client demo to the break‑room without telling anyone?” I asked, watching the VR headset glint under the fluorescent lights.
+
+I’m 31, lead UX researcher at NovaTech, a midsize hardware startup that just landed a $2 million contract for a new AR training platform. My team of five has been rehearsing the demo for weeks, fine‑tuning the flow in the conference room where the projector, sound system, and whiteboard are all calibrated. Yesterday, Maya, our product manager, announced that the demo would be run in the break‑room because “the conference room is booked for a vendor lunch.” She didn’t send a calendar update, didn’t ask the rest of us, and she set up the headset on the small table by the coffee machine.
+
+I tried to keep my cool. “Maya, the break‑room’s Wi‑Fi is on a different subnet. The headset can’t connect, and we’ve already printed handouts with the conference room layout.” She shrugged, “It’s only for today, and the client—TechCore—will be impressed by the casual vibe.” I could feel the tension rise as a few teammates glanced over, unsure whether to intervene.
+
+The next morning the demo went live. The client’s CTO, Priya, walked in, looked around the mismatched chairs, and asked, “Where’s the whiteboard?” I fumbled with the headset, lost the connection, and the whole presentation stalled for three minutes while Maya scrambled to find a spare router. Priya smiled politely but clearly was unimpressed. After the call, she emailed me: “We appreciated the effort, but the technical glitches made it hard to evaluate the product’s readiness.”
+
+Maya called me into her office. “I’m sorry you felt blindsided. I thought moving it would be a fun, low‑pressure setting. I didn’t realize the network issue, and I didn’t want to waste the conference room slot.” I explained that my role is to ensure the research data is presented flawlessly, and that any last‑minute change jeopardizes that. She replied, “I get it, but we’re all stretched thin. I just wanted to keep the schedule moving.”
+
+Now I’m stuck. I could write a formal complaint to HR, risk souring my working relationship with Maya and possibly being labeled a troublemaker, or I could let it slide, hoping we’ll get a proper room next time and risk the client’s confidence fading. Am I being unreasonable for demanding a proper venue, or should I have just rolled with the break‑room chaos?
+
+If you’ve got thoughts, drop a comment, and follow Verdict Vault for more daily dilemmas and verdicts.
